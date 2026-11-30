@@ -3194,6 +3194,304 @@ If you recognize your business in at least two of the points above, an <a href="
       },
     },
   },
+
+  // ─────────────────────────────────────────────────────────────────────────
+  // ARTICOL 11
+  // ─────────────────────────────────────────────────────────────────────────
+  {
+    slug: "viteza-site-core-web-vitals-seo-moldova",
+    date: "2026-11-30",
+    readTime: 7,
+    category: "seo",
+    image: "https://pub-bc5d8e0529324fd4a08614212ba4438b.r2.dev/15aa11d6-bb73-492b-9afc-232379327057.jpg",
+    translations: {
+      ro: {
+        title: "Core Web Vitals 2026: de ce viteza site-ului îți fură clienți în Moldova",
+        description: "Ce sunt LCP, INP și CLS, de ce Google te penalizează pentru un site lent și cum repari concret viteza unui site din Moldova, cu exemple și prețuri.",
+        content: `
+## 3 secunde care îți costă clienți, în fiecare zi
+
+Ai investit în SEO local, în Google Business, poate și într-un chatbot AI. Dar dacă site-ul tău se încarcă în 5-6 secunde pe telefon, **jumătate din vizitatori pleacă înainte să vadă ceva**. Nu e o presupunere — e felul în care funcționează astăzi Google și comportamentul oamenilor de pe mobil.
+
+Viteza nu mai e un "nice to have" tehnic. E un factor direct de clasare în Google și, mai important, un factor direct de vânzări.
+
+## Ce sunt Core Web Vitals, pe scurt
+
+Google măsoară experiența reală a vizitatorilor pe site-ul tău prin trei metrici, numite **Core Web Vitals**:
+
+### LCP (Largest Contentful Paint)
+Cât timp durează până apare pe ecran cel mai mare element vizibil — de obicei imaginea principală sau titlul. Ideal: sub 2,5 secunde.
+
+### INP (Interaction to Next Paint)
+Cât de rapid reacționează site-ul când cineva apasă un buton sau un link. Ideal: sub 200 milisecunde. (Această metrică a înlocuit în 2024 vechiul FID.)
+
+### CLS (Cumulative Layout Shift)
+Cât "sare" conținutul pe ecran în timp ce pagina se încarcă — de exemplu, apeși un buton și, pentru că se încarcă o imagine, butonul "fuge" mai jos. Ideal: sub 0,1.
+
+**Dacă site-ul tău pică la unul din aceste trei teste, Google îl vede ca pe o experiență slabă** — indiferent cât de bun e conținutul tău.
+
+## De ce contează special pentru afacerile din Moldova
+
+### Majoritatea traficului e pe mobil, pe rețele mai lente
+În Moldova, peste 65-70% din traficul unui site tipic de afacere locală vine de pe telefon, nu de pe laptop acasă pe fibră optică. Conexiunile mobile 4G variază mult ca viteză în funcție de zonă — ce funcționează "suficient de rapid" în centrul Chișinăului poate fi inacceptabil de lent la periferie sau în alt oraș.
+
+### Fiecare secundă în plus = clienți pierduți
+Studiile Google arată că rata de abandon crește cu până la **32% când timpul de încărcare trece de la 1 la 3 secunde**, și continuă să crească brusc după aceea. Pentru o afacere locală, asta înseamnă pur și simplu bani lăsați pe masă, în fiecare zi.
+
+### Google te clasează mai jos
+Core Web Vitals sunt parte din algoritmul oficial de ranking Google încă din 2021. Doi concurenți cu conținut similar, unul cu site rapid și unul lent — cel rapid are avantaj real în poziționare, mai ales pe mobil.
+
+## Cele mai frecvente probleme întâlnite la site-uri din Moldova
+
+Din auditurile pe care le facem la TINKA AI pentru afaceri locale, aceleași probleme apar constant:
+
+- **Imagini neoptimizate** — poze de 3-5 MB încărcate direct de pe telefon, necompresate, în format greșit (JPEG în loc de WebP/AVIF)
+- **Hosting ieftin partajat** — server lent, partajat cu sute de alte site-uri, fără CDN
+- **Prea multe plugin-uri WordPress** — fiecare plugin adaugă cod JavaScript care încarcă pagina, chiar dacă nu e folosit pe acea pagină
+- **Fonturi și widget-uri externe** — chat-uri, hărți sau fonturi încărcate de pe servere terțe, care încetinesc totul dacă acel server e lent
+- **Fără caching** — browserul descarcă de la zero toate resursele la fiecare vizită, în loc să le păstreze local
+
+## Cum îți verifici propriul scor, gratuit, în 2 minute
+
+1. Deschide **PageSpeed Insights** (pagespeed.web.dev)
+2. Introdu adresa site-ului tău
+3. Alege testul pentru "Mobile" (cel mai relevant pentru Moldova)
+4. Verifică scorurile LCP, INP și CLS — verde e bine, galben și roșu înseamnă probleme reale
+
+## Soluții practice, cu impact rapid
+
+- **Comprimă și convertește imaginile** în WebP sau AVIF — reduce dimensiunea cu 60-80% fără pierdere vizibilă de calitate
+- **Activează un CDN** — serverul cel mai apropiat de vizitator răspunde, nu cel din altă țară
+- **Elimină plugin-urile neutilizate** — fiecare plugin inactiv e balast care încarcă cod inutil
+- **Rezervă spațiu fix pentru imagini și reclame** — elimină "saltul" vizual (CLS) care deranjează vizitatorii
+- **Încarcă scripturile neesențiale mai târziu** (lazy loading) — chat-ul live sau harta Google nu trebuie să blocheze încărcarea restului paginii
+
+## Impactul vitezei asupra conversiilor — pe scurt
+
+| Timp de încărcare mobil | Rată de abandon estimată | Impact pe vânzări |
+|--------------------------|---------------------------|---------------------|
+| sub 2 secunde | ~9% | Normal, fără pierderi notabile |
+| 3 secunde | ~32% | Pierzi aproximativ 1 din 3 vizitatori |
+| 5 secunde | ~70%+ (cumulat) | Majoritatea vizitatorilor abandonează |
+| 10+ secunde | peste 90% (cumulat) | Site practic nefuncțional pentru mobil |
+
+## Cost de reparare vs. cost de a ignora problema — un scenariu ilustrativ
+
+Exemplul de mai jos e un scenariu tipic, nu un client real, dar reflectă ce vedem frecvent la audituri.
+
+**Un magazin online local (ipotetic):** 2.000 de vizitatori/lună pe mobil, timp de încărcare de 5,5 secunde, rată de conversie de 1%.
+
+**După optimizare tehnică de viteză (imagini, CDN, caching), în scenariul tipic:**
+- Timp de încărcare: de la 5,5 secunde la ~1,8 secunde
+- Rată de conversie: crește de la 1% la 1,6-1,8% (abandon mai mic = mai mulți cumpărători care rămân)
+- Cost de implementare: o singură dată, nu un abonament lunar
+
+Diferența dintre a repara viteza și a o ignora nu e cosmetică — e literalmente numărul de clienți care ajung să plaseze o comandă.
+
+## Cum începi
+
+Dacă vrei un site nou, construit corect de la zero — rapid din prima zi, nu "reparat" ulterior — vezi și <a href="/solutions/website-uri" class="text-sky-400 hover:text-sky-300 underline">serviciul nostru de website-uri</a>, unde performanța face parte din livrare, nu e un extra.
+
+1. Ne scrii la office@tinka.md cu adresa site-ului tău
+2. Facem un audit gratuit de viteză și SEO tehnic în 24-48 de ore
+3. Îți trimitem un raport clar: ce probleme are site-ul și cât costă repararea
+4. Implementare în 3-10 zile, în funcție de complexitate
+
+**Sună acum:** +373 68 333 899
+        `,
+      },
+      ru: {
+        title: "Core Web Vitals 2026: почему скорость сайта ворует у вас клиентов в Молдове",
+        description: "Что такое LCP, INP и CLS, почему Google понижает медленные сайты в выдаче и как реально ускорить сайт в Молдове — с примерами и ценами.",
+        content: `
+## 3 секунды, которые ежедневно стоят вам клиентов
+
+Вы вложились в локальное SEO, в Google Business, может быть даже в AI-чатбот. Но если сайт загружается 5-6 секунд на телефоне — **половина посетителей уходит, не увидев ничего**. Это не предположение — именно так сегодня работает Google и поведение людей на мобильных устройствах.
+
+Скорость — это больше не техническая деталь «было бы неплохо». Это прямой фактор ранжирования в Google и, что важнее, прямой фактор продаж.
+
+## Что такое Core Web Vitals, коротко
+
+Google измеряет реальный опыт посетителей вашего сайта через три метрики — **Core Web Vitals**:
+
+### LCP (Largest Contentful Paint)
+Сколько времени проходит, прежде чем на экране появится самый крупный видимый элемент — обычно главное изображение или заголовок. Норма: до 2,5 секунд.
+
+### INP (Interaction to Next Paint)
+Насколько быстро сайт реагирует, когда кто-то нажимает кнопку или ссылку. Норма: до 200 миллисекунд. (Эта метрика заменила в 2024 году старый FID.)
+
+### CLS (Cumulative Layout Shift)
+Насколько «прыгает» контент на экране во время загрузки страницы — например, вы нажимаете кнопку, а она «убегает» вниз из-за загружающейся картинки. Норма: до 0,1.
+
+**Если ваш сайт проваливает хотя бы один из этих трёх тестов, Google видит это как плохой опыт** — независимо от того, насколько хороший у вас контент.
+
+## Почему это особенно важно для бизнеса в Молдове
+
+### Большая часть трафика — мобильная, на более медленных сетях
+В Молдове более 65-70% трафика типичного сайта локального бизнеса приходит с телефона, а не с ноутбука дома по оптике. Скорость мобильных сетей 4G сильно отличается по районам — то, что «достаточно быстро» в центре Кишинёва, может быть недопустимо медленным на окраине или в другом городе.
+
+### Каждая лишняя секунда = потерянные клиенты
+Исследования Google показывают, что показатель отказов растёт на до **32% при увеличении времени загрузки с 1 до 3 секунд**, и продолжает резко расти дальше. Для локального бизнеса это просто деньги, оставленные на столе, каждый день.
+
+### Google понижает вас в выдаче
+Core Web Vitals входят в официальный алгоритм ранжирования Google с 2021 года. Два конкурента с похожим контентом — один с быстрым сайтом, другой с медленным — быстрый получает реальное преимущество в позициях, особенно на мобильных.
+
+## Самые частые проблемы на сайтах в Молдове
+
+По аудитам, которые мы делаем в TINKA AI для локального бизнеса, одни и те же проблемы встречаются постоянно:
+
+- **Неоптимизированные изображения** — фото по 3-5 МБ, загруженные прямо с телефона, без сжатия, в неправильном формате (JPEG вместо WebP/AVIF)
+- **Дешёвый общий хостинг** — медленный сервер, разделённый с сотнями других сайтов, без CDN
+- **Слишком много плагинов WordPress** — каждый плагин добавляет JavaScript-код, который загружает страницу, даже если не используется на ней
+- **Внешние шрифты и виджеты** — чаты, карты или шрифты, загружаемые с серверов третьих сторон, которые замедляют всё, если тот сервер медленный
+- **Отсутствие кэширования** — браузер загружает все ресурсы с нуля при каждом визите, вместо того чтобы хранить их локально
+
+## Как бесплатно проверить свой результат за 2 минуты
+
+1. Откройте **PageSpeed Insights** (pagespeed.web.dev)
+2. Введите адрес вашего сайта
+3. Выберите тест для «Mobile» (наиболее актуален для Молдовы)
+4. Проверьте показатели LCP, INP и CLS — зелёный цвет хорошо, жёлтый и красный означают реальные проблемы
+
+## Практические решения с быстрым эффектом
+
+- **Сжимайте и конвертируйте изображения** в WebP или AVIF — уменьшение размера на 60-80% без заметной потери качества
+- **Включите CDN** — отвечает сервер, ближайший к посетителю, а не находящийся в другой стране
+- **Удалите неиспользуемые плагины** — каждый неактивный плагин — это балласт, загружающий ненужный код
+- **Зарезервируйте фиксированное место для изображений и реклам** — устраняет визуальный «прыжок» (CLS), который раздражает посетителей
+- **Откладывайте загрузку несущественных скриптов** (lazy loading) — живой чат или карта Google не должны блокировать загрузку остальной страницы
+
+## Влияние скорости на конверсии — коротко
+
+| Время загрузки на мобильном | Примерный показатель отказов | Влияние на продажи |
+|-------------------------------|-------------------------------|----------------------|
+| до 2 секунд | ~9% | Нормально, без заметных потерь |
+| 3 секунды | ~32% | Теряете примерно 1 из 3 посетителей |
+| 5 секунд | ~70%+ (накопительно) | Большинство посетителей уходят |
+| 10+ секунд | более 90% (накопительно) | Сайт практически не работает на мобильных |
+
+## Стоимость исправления против стоимости игнорирования — иллюстративный сценарий
+
+Пример ниже — типичный сценарий, а не реальный клиент, но он отражает то, что мы часто видим на аудитах.
+
+**Локальный интернет-магазин (гипотетически):** 2 000 посетителей/месяц с мобильных, время загрузки 5,5 секунд, конверсия 1%.
+
+**После технической оптимизации скорости (изображения, CDN, кэширование), в типичном сценарии:**
+- Время загрузки: с 5,5 секунд до ~1,8 секунд
+- Конверсия: растёт с 1% до 1,6-1,8% (меньше отказов = больше покупателей, которые остаются)
+- Стоимость внедрения: единоразово, не ежемесячная подписка
+
+Разница между исправлением скорости и её игнорированием не косметическая — это буквально количество клиентов, которые доходят до оформления заказа.
+
+## Как начать
+
+Если хотите новый сайт, построенный правильно с нуля — быстрый с первого дня, а не «отремонтированный» позже — посмотрите нашу <a href="/ru/solutions/website-uri" class="text-sky-400 hover:text-sky-300 underline">услугу по созданию сайтов</a>, где производительность — часть пакета, а не дополнительная опция.
+
+1. Напишите на office@tinka.md с адресом вашего сайта
+2. Проведём бесплатный аудит скорости и технического SEO за 24-48 часов
+3. Отправим понятный отчёт: какие проблемы у сайта и сколько стоит их исправление
+4. Внедрение за 3-10 дней, в зависимости от сложности
+
+**Звоните сейчас:** +373 68 333 899
+        `,
+      },
+      en: {
+        title: "Core Web Vitals 2026: why your site's speed is stealing customers in Moldova",
+        description: "What LCP, INP and CLS actually are, why Google ranks slow sites lower, and how to actually fix site speed in Moldova — with real examples and pricing.",
+        content: `
+## 3 seconds that cost you customers, every single day
+
+You've invested in local SEO, in Google Business, maybe even in an AI chatbot. But if your site takes 5-6 seconds to load on mobile, **half your visitors leave before they see anything**. That's not a guess — it's simply how Google and mobile user behavior work today.
+
+Speed is no longer a technical "nice to have." It's a direct Google ranking factor and, more importantly, a direct sales factor.
+
+## What Core Web Vitals actually are
+
+Google measures the real experience your visitors have on your site through three metrics, called **Core Web Vitals**:
+
+### LCP (Largest Contentful Paint)
+How long it takes for the largest visible element to appear on screen — usually the main image or headline. Target: under 2.5 seconds.
+
+### INP (Interaction to Next Paint)
+How quickly the site responds when someone taps a button or link. Target: under 200 milliseconds. (This metric replaced the old FID in 2024.)
+
+### CLS (Cumulative Layout Shift)
+How much content "jumps" on screen while the page loads — for example, you tap a button, and because an image is still loading, the button shifts down before you can tap it. Target: under 0.1.
+
+**If your site fails even one of these three tests, Google treats it as a poor experience** — no matter how good your content is.
+
+## Why this matters especially for businesses in Moldova
+
+### Most traffic is mobile, on slower networks
+In Moldova, over 65-70% of a typical local business site's traffic comes from a phone, not a laptop on home fiber. Mobile 4G speeds vary a lot by area — what feels "fast enough" in central Chișinău can be unacceptably slow on the outskirts or in another town.
+
+### Every extra second = lost customers
+Google's own research shows bounce rate increases by up to **32% when load time goes from 1 to 3 seconds**, and keeps climbing sharply after that. For a local business, that's simply money left on the table, every single day.
+
+### Google ranks you lower
+Core Web Vitals have been part of Google's official ranking algorithm since 2021. Two competitors with similar content — one with a fast site, one with a slow one — the fast one has a real advantage in rankings, especially on mobile.
+
+## The most common problems we find on sites in Moldova
+
+From the audits we run at TINKA AI for local businesses, the same issues come up again and again:
+
+- **Unoptimized images** — 3-5 MB photos uploaded straight from a phone, uncompressed, in the wrong format (JPEG instead of WebP/AVIF)
+- **Cheap shared hosting** — a slow server shared with hundreds of other sites, with no CDN
+- **Too many WordPress plugins** — every plugin adds JavaScript that loads on the page, even when it's not used there
+- **External fonts and widgets** — chat tools, maps or fonts loaded from third-party servers, which slow everything down if that server is slow
+- **No caching** — the browser re-downloads every resource from scratch on every visit, instead of keeping it locally
+
+## How to check your own score for free, in 2 minutes
+
+1. Open **PageSpeed Insights** (pagespeed.web.dev)
+2. Enter your site's address
+3. Choose the "Mobile" test (most relevant for Moldova)
+4. Check the LCP, INP and CLS scores — green is good, yellow and red mean real problems
+
+## Practical fixes with fast impact
+
+- **Compress and convert images** to WebP or AVIF — cuts file size by 60-80% with no visible quality loss
+- **Enable a CDN** — the server closest to the visitor responds, not one sitting in another country
+- **Remove unused plugins** — every inactive plugin is dead weight loading unnecessary code
+- **Reserve fixed space for images and ads** — eliminates the visual "jump" (CLS) that annoys visitors
+- **Defer non-essential scripts** (lazy loading) — a live chat widget or Google Map shouldn't block the rest of the page from loading
+
+## How speed affects conversions — in short
+
+| Mobile load time | Estimated bounce rate | Impact on sales |
+|--------------------|------------------------|-------------------|
+| under 2 seconds | ~9% | Normal, no notable losses |
+| 3 seconds | ~32% | You lose roughly 1 in 3 visitors |
+| 5 seconds | ~70%+ (cumulative) | Most visitors abandon the page |
+| 10+ seconds | over 90% (cumulative) | Site is practically unusable on mobile |
+
+## Cost of fixing it vs. cost of ignoring it — an illustrative scenario
+
+The example below is a typical scenario, not a real client, but it reflects what we often see in audits.
+
+**A local online store (hypothetical):** 2,000 mobile visitors/month, 5.5-second load time, 1% conversion rate.
+
+**After technical speed optimization (images, CDN, caching), in a typical scenario:**
+- Load time: from 5.5 seconds down to ~1.8 seconds
+- Conversion rate: rises from 1% to 1.6-1.8% (lower bounce = more buyers who stick around)
+- Implementation cost: one-time, not a monthly subscription
+
+The difference between fixing speed and ignoring it isn't cosmetic — it's literally the number of customers who actually end up placing an order.
+
+## How to get started
+
+If you want a new site built right from scratch — fast from day one, not "patched" later — check out our <a href="/en/solutions/website-uri" class="text-sky-400 hover:text-sky-300 underline">website service</a>, where performance is part of the delivery, not an add-on.
+
+1. Email us at office@tinka.md with your site's address
+2. We run a free speed and technical SEO audit within 24-48 hours
+3. You get a clear report: what's wrong with the site and how much fixing it costs
+4. Implementation in 3-10 days, depending on complexity
+
+**Call now:** +373 68 333 899
+        `,
+      },
+    },
+  },
 ]
 
 export const categories = {
