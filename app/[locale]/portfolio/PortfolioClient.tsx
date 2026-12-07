@@ -226,6 +226,37 @@ export default function PortfolioClient() {
             </div>
           </div>
           </Reveal>
+
+          {/* Virtual QR Ghid — ghid local de muzeu, activare prin QR, fără internet */}
+          <Reveal delay={0.16}>
+          <div className="rounded-2xl border border-cyan-500/20 bg-gradient-to-br from-cyan-500/5 to-transparent overflow-hidden flex flex-col">
+            <div className="relative aspect-video flex items-center justify-center bg-cyan-500/5">
+              <span className="text-6xl" aria-hidden="true">📲</span>
+            </div>
+            <div className="p-6 flex flex-col gap-4 flex-1">
+              <div className="flex items-start justify-between">
+                <div>
+                  <h3 className="font-bold text-white text-lg">Virtual QR Ghid</h3>
+                  <p className="text-xs text-cyan-400 mt-0.5">
+                    <T path="portfolioPage.qrGuideTag" />
+                  </p>
+                </div>
+                <span className="text-xs rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 px-2 py-0.5 shrink-0 ml-2">
+                  <T path="portfolioPage.demoProjectBadge" />
+                </span>
+              </div>
+              <p className="text-sm text-gray-400 flex-1">
+                <T path="portfolioPage.qrGuideDesc" />
+              </p>
+              <Link
+                href="/contact"
+                className="text-center rounded-lg border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-sm py-2 hover:bg-cyan-500/20 transition-colors"
+              >
+                <T path="portfolioPage.discussProjectBtn" />
+              </Link>
+            </div>
+          </div>
+          </Reveal>
         </div>
       </div>
 

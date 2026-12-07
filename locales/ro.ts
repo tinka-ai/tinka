@@ -631,6 +631,8 @@ export const ro = {
     planetWeightDesc: "Un cântar conectat la un ecran care arată, în timp real, cât ai cântări pe fiecare planetă din sistemul solar — o aplicație interactivă construită pentru evenimente și spații expoziționale.",
     colorXArTag: "Exponat interactiv AR",
     colorXArDesc: "Copilul colorează o planșă pe hârtie, o fotografiază cu o tabletă, iar desenul lui devine eroul unui joc 3D pe ecranul mare — tableta devine consolă, totul rulează offline, fără internet.",
+    qrGuideTag: "Ghid digital de muzeu",
+    qrGuideDesc: "Vizitatorii scanează un cod QR primit la recepție și primesc pe telefon un ghid al traseului, în limba aleasă, cu hartă, audio și descrieri pentru fiecare exponat — totul rulează local, în rețeaua instituției, fără conexiune la internet.",
     discussProjectBtn: "Discută un proiect similar",
 
     customServicesTitle: "Servicii de dezvoltare personalizată",

@@ -764,6 +764,8 @@ export const en = {
     planetWeightDesc: "A scale connected to a screen that shows, in real time, how much you'd weigh on each planet in the solar system — an interactive app built for events and exhibition spaces.",
     colorXArTag: "Interactive AR exhibit",
     colorXArDesc: "A child colors a paper template, photographs it with a tablet, and the drawing becomes the hero of a 3D game on the big screen — the tablet becomes the controller, everything runs offline, no internet needed.",
+    qrGuideTag: "Digital museum guide",
+    qrGuideDesc: "Visitors scan a QR code received at the reception desk and get a phone-based tour guide in their chosen language, with a map, audio and descriptions for every exhibit — everything runs locally on the venue's own network, with no internet connection required.",
     discussProjectBtn: "Discuss a similar project",
 
     customServicesTitle: "Custom development services",
