@@ -190,6 +190,42 @@ export default function PortfolioClient() {
             </div>
           </div>
           </Reveal>
+
+          {/* Color-X-Ar — exponat AR pentru muzeu */}
+          <Reveal delay={0.08}>
+          <div className="rounded-2xl border border-fuchsia-500/20 bg-gradient-to-br from-fuchsia-500/5 to-transparent overflow-hidden flex flex-col">
+            <div className="relative aspect-video">
+              <Image
+                src="/image/color-x-ar-icon.png"
+                alt="Color-X-Ar"
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div className="p-6 flex flex-col gap-4 flex-1">
+              <div className="flex items-start justify-between">
+                <div>
+                  <h3 className="font-bold text-white text-lg">Color-X-Ar</h3>
+                  <p className="text-xs text-fuchsia-400 mt-0.5">
+                    <T path="portfolioPage.colorXArTag" />
+                  </p>
+                </div>
+                <span className="text-xs rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 text-fuchsia-400 px-2 py-0.5 shrink-0 ml-2">
+                  <T path="portfolioPage.demoProjectBadge" />
+                </span>
+              </div>
+              <p className="text-sm text-gray-400 flex-1">
+                <T path="portfolioPage.colorXArDesc" />
+              </p>
+              <Link
+                href="/contact"
+                className="text-center rounded-lg border border-fuchsia-500/30 bg-fuchsia-500/10 text-fuchsia-400 text-sm py-2 hover:bg-fuchsia-500/20 transition-colors"
+              >
+                <T path="portfolioPage.discussProjectBtn" />
+              </Link>
+            </div>
+          </div>
+          </Reveal>
         </div>
       </div>
 

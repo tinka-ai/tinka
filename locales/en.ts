@@ -762,6 +762,8 @@ export const en = {
     demoProjectBadge: "Demo project",
     planetWeightTag: "Interactive exhibit",
     planetWeightDesc: "A scale connected to a screen that shows, in real time, how much you'd weigh on each planet in the solar system — an interactive app built for events and exhibition spaces.",
+    colorXArTag: "Interactive AR exhibit",
+    colorXArDesc: "A child colors a paper template, photographs it with a tablet, and the drawing becomes the hero of a 3D game on the big screen — the tablet becomes the controller, everything runs offline, no internet needed.",
     discussProjectBtn: "Discuss a similar project",
 
     customServicesTitle: "Custom development services",
