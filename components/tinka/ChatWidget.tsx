@@ -329,6 +329,23 @@ export default function ChatWidget() {
 
   const COMPACT_W = 272
   const COMPACT_H = 320
+  const COMPACT_GAP = 14 // spațiu liber între mascotă și bulă — nu trebuie s-o acopere
+
+  // Bula stă ALĂTURI de mascotă (ca un dialog), niciodată peste ea: încercăm
+  // întâi în stânga ei (poziția ei implicită e jos-dreapta, deci stânga e
+  // direcția naturală cu loc); dacă mascota a fost trasă prea aproape de
+  // marginea stângă și nu mai încape acolo, trecem bula în dreapta ei.
+  const compactPos = (() => {
+    if (!petPos) return null
+    const leftSide = petPos.x - COMPACT_GAP - COMPACT_W
+    const left =
+      leftSide >= 8 ? leftSide : Math.min(petPos.x + petPos.width + COMPACT_GAP, window.innerWidth - COMPACT_W - 8)
+    const top = Math.max(
+      8,
+      Math.min(petPos.y + petPos.height / 2 - COMPACT_H / 2, window.innerHeight - COMPACT_H - 8)
+    )
+    return { left, top }
+  })()
 
   return (
     <>
@@ -361,13 +378,13 @@ export default function ChatWidget() {
             <Pencil size={14} />
           </button>
 
-          {compactOpen && (
+          {compactOpen && compactPos && (
             <div
               className="fixed z-[51] flex flex-col bg-slate-950/95 border border-sky-400/40
                 rounded-2xl shadow-2xl overflow-hidden animate-[fadeIn_0.2s_ease-out]"
               style={{
-                left: Math.max(8, Math.min(petPos.x + petPos.width - 20 - COMPACT_W, window.innerWidth - COMPACT_W - 8)),
-                top: Math.max(8, Math.min(petPos.y + petPos.height - COMPACT_H, window.innerHeight - COMPACT_H - 8)),
+                left: compactPos.left,
+                top: compactPos.top,
                 width: COMPACT_W,
                 height: COMPACT_H,
               }}
