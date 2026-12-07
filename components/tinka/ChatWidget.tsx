@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useRef, createElement } from "react"
 import Script from "next/script"
-import { Send, X, Globe } from "lucide-react"
+import { Send, X, Globe, Pencil } from "lucide-react"
 
 // Mascota animată Tinka (Web Component, fără dependențe — vezi
 // public/tinka/README.md). Folosim React.createElement cu un nume de tag
@@ -63,6 +63,13 @@ export default function ChatWidget() {
   const [consentChecked, setConsentChecked] = useState(false)
   const [leadSending, setLeadSending] = useState(false)
 
+  // Poziția curentă a mascotei flotante (stânga/sus în viewport), ca să putem
+  // ancora butonul-creion și mini-compunerea lângă ea oriunde ar fi mutată —
+  // mascota e liberă (drag cu mouse/deget), nu fixă într-un colț.
+  const [petPos, setPetPos] = useState<{ x: number; y: number; width: number; height: number } | null>(null)
+  const [composerOpen, setComposerOpen] = useState(false)
+  const [quickInput, setQuickInput] = useState("")
+
   const messagesEndRef = useRef<HTMLDivElement>(null)
   const petLauncherRef = useRef<any>(null)
   const petHeaderRef = useRef<any>(null)
@@ -75,23 +82,52 @@ export default function ChatWidget() {
     scrollToBottom()
   }, [messages, typing, showLanguageSelector, pendingLead])
 
-  // Mascota flotantă se ascunde cât timp fereastra de chat e deschisă (ca
-  // vechiul buton, care dispărea prin scale-0), folosind API-ul real
-  // show()/hide() al componentei în loc de un truc CSS.
-  useEffect(() => {
-    if (open) petLauncherRef.current?.hide?.()
-    else petLauncherRef.current?.show?.()
-  }, [open])
+  // Mascota rămâne mereu vizibilă și se poate muta liber (drag, inclusiv pe
+  // telefon) — nu o mai ascundem când se deschide chatul. Butonul-creion și
+  // mini-compunerea trebuie însă să o urmărească oriunde ajunge, așa că îi
+  // măsurăm poziția reală din DOM: o dată după ce elementul se înregistrează,
+  // din nou după fiecare tragere ("tinka-move") și la redimensionarea
+  // ferestrei (poziția implicită e right/bottom, deci se mișcă și ea la resize).
+  const measurePetPos = () => {
+    const el = petLauncherRef.current
+    if (!el) return
+    const rect = el.getBoundingClientRect()
+    setPetPos({ x: rect.left, y: rect.top, width: rect.width, height: rect.height })
+  }
 
-  // Click pe mascotă deschide chatul. "tinka-click" e un CustomEvent cu
-  // cratimă în nume — React nu îl poate lega automat printr-un prop
-  // onTinkaClick (ar asculta greșit "tinkaclick"), de asta addEventListener
-  // direct pe nodul real al elementului personalizat.
+  useEffect(() => {
+    let cancelled = false
+    customElements.whenDefined("tinka-pet").then(() => {
+      if (!cancelled) measurePetPos()
+    })
+    window.addEventListener("resize", measurePetPos)
+    return () => {
+      cancelled = true
+      window.removeEventListener("resize", measurePetPos)
+    }
+  }, [])
+
   useEffect(() => {
     const el = petLauncherRef.current
     if (!el) return
-    el.addEventListener("tinka-click", handleOpen)
-    return () => el.removeEventListener("tinka-click", handleOpen)
+    el.addEventListener("tinka-move", measurePetPos)
+    return () => el.removeEventListener("tinka-move", measurePetPos)
+  }, [])
+
+  // Salt la trecerea cursorului peste mascotă — nu vine din fabrică (acolo
+  // clicul produce salutul, nu hover-ul saltul), așa că îl adăugăm noi.
+  // Strict pentru mouse: event.pointerType e 'mouse' doar când input-ul
+  // real e un mouse (inclusiv pe tabletă/mobil, dacă are mouse conectat);
+  // pe atingere cu degetul tipul e 'touch' și nu declanșăm nimic, exact ca
+  // urmărirea cursorului din idle, care are deja aceeași gardă în bibliotecă.
+  useEffect(() => {
+    const el = petLauncherRef.current
+    if (!el) return
+    const onEnter = (e: PointerEvent) => {
+      if (e.pointerType === "mouse") petSetState(petLauncherRef, "jumping")
+    }
+    el.addEventListener("pointerenter", onEnter)
+    return () => el.removeEventListener("pointerenter", onEnter)
   }, [])
 
   // Pornește conversația: mesaj de salut, apoi selectorul de limbă.
@@ -135,6 +171,27 @@ export default function ChatWidget() {
     }
   }
 
+  // Trimiterea din mini-compunerea de lângă mascotă (declanșată de butonul-
+  // creion): deschide panoul complet și fie trimite mesajul direct (dacă
+  // limba era deja aleasă dintr-o interacțiune anterioară din aceeași
+  // sesiune), fie pornește conversația normală (salut + selector de limbă)
+  // și lasă textul gata scris în căsuța mare, ca utilizatorul să aleagă
+  // limba și să apese trimite.
+  const submitQuickComposer = () => {
+    const text = quickInput.trim()
+    if (!text) return
+
+    setComposerOpen(false)
+    setQuickInput("")
+    handleOpen()
+
+    if (language) {
+      sendMessage(text)
+    } else {
+      setInput(text)
+    }
+  }
+
   const playSound = (src: string) => {
     const audio = new Audio(src)
     audio.volume = 0.35
@@ -154,13 +211,18 @@ export default function ChatWidget() {
     setMessages(prev => [...prev, { role: "assistant", content: greetings[code] }])
   }
 
-  const sendMessage = async () => {
+  // textOverride permite trimiterea directă a textului scris în mini-
+  // compunerea de lângă mascotă, fără să depindem de starea `input` (care
+  // s-ar actualiza abia la următorul render și ar ajunge "veche" dacă am
+  // apela sendMessage() imediat după setInput()).
+  const sendMessage = async (textOverride?: string) => {
+    const text = textOverride ?? input
     if (!language) return // conversația nu pornește fără limbă
-    if (!input.trim()) return
+    if (!text.trim()) return
 
     playSound(sendSound)
 
-    const newMessages = [...messages, { role: "user", content: input }]
+    const newMessages = [...messages, { role: "user", content: text }]
     setMessages(newMessages)
     setInput("")
     setTyping(true)
@@ -275,16 +337,62 @@ export default function ChatWidget() {
     <>
       <Script src="/tinka/tinka.js" strategy="afterInteractive" />
 
-      {/* Mascota flotantă — înlocuiește vechiul buton static; apăsarea ei
-          declanșează deschiderea chatului (eveniment tinka-click), iar
-          show()/hide() înlocuiesc trucul CSS scale-0 de mai înainte. */}
+      {/* Mascota flotantă — reprezintă chatul în sine, rămâne mereu vizibilă
+          și se poate muta liber prin tragere (mouse sau deget), ca
+          utilizatorul s-o dea la o parte dacă îi stă în cale. Compunerea se
+          deschide din butonul-creion de mai jos, nu din clic pe mascotă
+          (clicul pe ea doar îi declanșează propriul salut animat). */}
       {createElement("tinka-pet", {
         ref: petLauncherRef,
         size: "64",
-        "no-drag": "",
-        label: "Deschide chatul TINKA AI",
+        label: "Tinka AI",
         style: { "--tinka-z-index": 50 } as any,
       })}
+
+      {/* Buton-creion + mini-compunere, ancorate lângă poziția curentă a
+          mascotei (urmărită în petPos). Ascunse când panoul complet e
+          deschis, ca să nu dubleze căsuța de scris de acolo. */}
+      {!open && petPos && (
+        <>
+          <button
+            onClick={() => setComposerOpen(v => !v)}
+            aria-label="Scrie un mesaj către TINKA AI"
+            className="fixed z-[51] w-8 h-8 rounded-full bg-slate-950 border border-sky-400/50
+              text-sky-300 shadow-lg flex items-center justify-center hover:bg-slate-800 transition"
+            style={{ left: petPos.x + petPos.width - 20, top: petPos.y + petPos.height - 20 }}
+          >
+            <Pencil size={14} />
+          </button>
+
+          {composerOpen && (
+            <div
+              className="fixed z-[51] flex items-center gap-1.5 bg-slate-950/95 border border-sky-400/40
+                rounded-full shadow-2xl p-1.5 pl-3 animate-[fadeIn_0.2s_ease-out]"
+              style={{
+                left: Math.max(8, petPos.x + petPos.width - 20 - 240),
+                top: petPos.y + petPos.height / 2 - 20,
+                width: 232,
+              }}
+            >
+              <input
+                autoFocus
+                className="flex-1 bg-transparent text-white text-sm placeholder:text-neutral-400 outline-none min-w-0"
+                value={quickInput}
+                onChange={(e) => setQuickInput(e.target.value)}
+                onKeyDown={(e) => e.key === "Enter" && submitQuickComposer()}
+                placeholder="Scrie-mi ceva..."
+              />
+              <button
+                onClick={submitQuickComposer}
+                aria-label="Trimite"
+                className="shrink-0 bg-sky-500 hover:bg-sky-400 text-white p-1.5 rounded-full transition"
+              >
+                <Send size={14} />
+              </button>
+            </div>
+          )}
+        </>
+      )}
 
       {/* Chat Window */}
       {open && (
@@ -440,7 +548,7 @@ export default function ChatWidget() {
               disabled={!language}
             />
             <button
-              onClick={sendMessage}
+              onClick={() => sendMessage()}
               disabled={!language}
               aria-label="Trimite mesajul"
               className={`bg-sky-500 hover:bg-sky-400 text-white p-2 rounded-lg shadow transition ${
