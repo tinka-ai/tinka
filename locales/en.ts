@@ -744,22 +744,35 @@ export const en = {
 
   portfolioPage: {
     title: "Portfolio",
-    subtitle: "SaaS projects and web applications built by TINKA AI.",
-    note: "The portfolio is hosted on tinkaweb.md and displayed here as an embedded page.",
+    subtitle: "Our own products, demo projects and custom development services from TINKA AI.",
     tinkoraTitle: "Our Products",
     available: "Available",
-    comingSoon: "Coming soon",
     downloadBtn: "Download",
     visitBtn: "Visit",
     transcriberDesc: "Transform any audio file into text with Whisper AI. Works 100% offline, private, no subscription.",
-    tinkaBookDesc: "Online booking system for beauty salons and services. First month free.",
-    comingSoonDesc: "Intelligent AI CRM for small businesses in Moldova. Launching soon.",
     inDevelopment: "In development",
     vialaDesc: "Your health and your family's. Permanent care. VIALA keeps track even when you forget.",
     vialaTease: "✦ Have you ever forgotten something important? VIALA never forgets. Coming soon.",
-    openButton: "Open full portfolio",
-    fallback:
-      "If the portfolio cannot be embedded here (security restrictions), open it directly:",
+
+    pdfReaderTag: "Image & PDF editing · Android",
+    pdfReaderDesc: "Combine images into a PDF, extract or split pages, annotate and add a visual signature — all local, offline, no ads, no account.",
+    playStoreBtn: "View on Google Play",
+
+    demoProjectTitle: "Demo projects",
+    demoProjectBadge: "Demo project",
+    planetWeightTag: "Interactive exhibit",
+    planetWeightDesc: "A scale connected to a screen that shows, in real time, how much you'd weigh on each planet in the solar system — an interactive app built for events and exhibition spaces.",
+    discussProjectBtn: "Discuss a similar project",
+
+    customServicesTitle: "Custom development services",
+    onDemandBadge: "On demand",
+    crmTitle: "Custom CRM",
+    crmDesc: "A customer management system built around your business processes, with visual identity matched to your brand. Hosted in Moldova or Europe, GDPR-compliant.",
+    aiAssistantTitle: "Personal AI Assistant",
+    aiAssistantDesc: "An AI assistant that takes over repetitive work: reads and replies to emails, schedules meetings, sends reminders and tracks tasks — for any team.",
+    moodleTitle: "Moodle e-learning platform",
+    moodleDesc: "Installation, customization and full administration of a Moodle platform tailored to your courses — hosting, maintenance and ongoing technical support.",
+    viewDetailsBtn: "View details",
   },
 
   // ------------------------------------------------------

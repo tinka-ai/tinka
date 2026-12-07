@@ -611,22 +611,35 @@ export const ro = {
 
   portfolioPage: {
     title: "Portofoliu",
-    subtitle: "Proiecte și produse SaaS / aplicații web realizate de TINKA AI.",
-    note: "Portofoliul este găzduit pe tinkaweb.md și este afișat aici încorporat.",
+    subtitle: "Produse proprii, proiecte demonstrative și servicii de dezvoltare personalizată oferite de TINKA AI.",
     tinkoraTitle: "Produsele noastre",
     available: "Disponibil",
-    comingSoon: "În curând",
     downloadBtn: "Descarcă",
     visitBtn: "Vizitează",
     transcriberDesc: "Transformă orice fișier audio în text cu Whisper AI. Funcționează 100% offline, privat, fără abonament.",
-    tinkaBookDesc: "Sistem de programări online pentru saloane și servicii beauty. Prima lună gratuită.",
-    comingSoonDesc: "CRM inteligent cu AI pentru afaceri mici din Moldova. Lansare în curând.",
     inDevelopment: "În dezvoltare",
     vialaDesc: "Sănătatea ta și a familiei tale. Grijă permanentă. VIALA ține cont chiar dacă tu uiți.",
     vialaTease: "✦ Ai uitat vreodată ceva important? VIALA nu uită. Curând.",
-    openButton: "Deschide portofoliul complet",
-    fallback:
-      "Dacă portofoliul nu poate fi afișat aici (restricții de securitate), deschide-l direct:",
+
+    pdfReaderTag: "Editare imagini & PDF · Android",
+    pdfReaderDesc: "Combină imagini în PDF, extrage sau desparte pagini, adnotează și semnează vizual — totul local, offline, fără reclame și fără cont.",
+    playStoreBtn: "Vezi pe Google Play",
+
+    demoProjectTitle: "Proiecte demonstrative",
+    demoProjectBadge: "Proiect demonstrativ",
+    planetWeightTag: "Exponat interactiv",
+    planetWeightDesc: "Un cântar conectat la un ecran care arată, în timp real, cât ai cântări pe fiecare planetă din sistemul solar — o aplicație interactivă construită pentru evenimente și spații expoziționale.",
+    discussProjectBtn: "Discută un proiect similar",
+
+    customServicesTitle: "Servicii de dezvoltare personalizată",
+    onDemandBadge: "La cerere",
+    crmTitle: "CRM personalizat",
+    crmDesc: "Sistem de gestionare a clienților construit pe măsura proceselor afacerii tale, cu identitate vizuală adaptată brandului companiei. Server în Moldova sau Europa, conform GDPR.",
+    aiAssistantTitle: "Asistent AI Personal",
+    aiAssistantDesc: "Un asistent AI care preia sarcinile repetitive: citește și răspunde la emailuri, programează întâlniri, trimite remindere și ține evidența task-urilor — pentru orice echipă.",
+    moodleTitle: "Platformă e-learning Moodle",
+    moodleDesc: "Instalare, personalizare și administrare completă a unei platforme Moodle adaptate cursurilor tale — găzduire, mentenanță și suport tehnic continuu.",
+    viewDetailsBtn: "Vezi detalii",
   },
 
   // ------------------------------------------------------

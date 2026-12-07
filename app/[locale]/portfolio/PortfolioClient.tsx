@@ -6,7 +6,7 @@ import T from "@/components/T";
 import { TRANSCRIBER_ENABLED } from "@/lib/featureFlags";
 import { Reveal } from "@/components/ui/reveal";
 
-const PORTFOLIO_URL = "https://tinkaweb.md";
+const PDF_READER_URL = "https://play.google.com/store/apps/details?id=tinka.imagepdf";
 
 export default function PortfolioClient() {
   return (
@@ -19,42 +19,10 @@ export default function PortfolioClient() {
         <p className="mt-3 text-muted-foreground text-base md:text-lg">
           <T path="portfolioPage.subtitle" />
         </p>
-
-        <div className="mt-5 flex flex-wrap items-center gap-3">
-          <Link
-            href={PORTFOLIO_URL}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center justify-center rounded-xl border border-border bg-card/70 px-4 py-2 text-sm hover:bg-muted/40 transition-colors"
-          >
-            <T path="portfolioPage.openButton" />
-          </Link>
-
-          <p className="text-xs text-muted-foreground leading-5 max-w-2xl">
-            <T path="portfolioPage.note" />
-          </p>
-        </div>
       </Reveal>
 
-      <div className="rounded-2xl border border-border bg-card/40 overflow-hidden">
-        <iframe
-          title="TINKA AI Portfolio"
-          src={PORTFOLIO_URL}
-          className="w-full"
-          style={{ height: "78vh" }}
-          loading="lazy"
-        />
-      </div>
-
-      <p className="mt-4 text-xs text-muted-foreground">
-        <T path="portfolioPage.fallback" />{" "}
-        <Link href={PORTFOLIO_URL} target="_blank" rel="noreferrer" className="underline">
-          {PORTFOLIO_URL}
-        </Link>
-      </p>
-
-      {/* ── TINKORA — Produsele TINKA AI ── */}
-      <div className="mt-16 border-t border-white/5 pt-12">
+      {/* ── Produsele noastre — gata de folosit acum ── */}
+      <div>
         <Reveal className="flex items-center gap-3 mb-8">
           <span className="inline-flex items-center gap-2 rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-xs text-amber-400">
             <span className="h-2 w-2 rounded-full bg-amber-400" />
@@ -102,29 +70,39 @@ export default function PortfolioClient() {
           </Reveal>
           )}
 
-          {/* TinkaBook */}
+          {/* TINKA Image-PDF Editor — aplicație Android, live pe Google Play */}
           <Reveal delay={0.08}>
           <div className="rounded-2xl border border-sky-500/20 bg-gradient-to-br from-sky-500/5 to-transparent p-6 flex flex-col gap-4">
             <div className="flex items-start justify-between">
-              <div>
-                <span className="text-2xl">📅</span>
-                <h3 className="mt-2 font-bold text-white text-lg">TinkaBook</h3>
-                <p className="text-xs text-sky-400 mt-0.5">Programări online</p>
+              <div className="flex items-center gap-3">
+                <Image
+                  src="/image/tinka-imagepdf-icon.webp"
+                  alt="TINKA Image-PDF Editor"
+                  width={40}
+                  height={40}
+                  className="h-10 w-10 rounded-xl"
+                />
+                <div>
+                  <h3 className="font-bold text-white text-lg leading-tight">TINKA Image-PDF Editor</h3>
+                  <p className="text-xs text-sky-400 mt-0.5">
+                    <T path="portfolioPage.pdfReaderTag" />
+                  </p>
+                </div>
               </div>
-              <span className="text-xs rounded-full border border-green-500/30 bg-green-500/10 text-green-400 px-2 py-0.5">
+              <span className="text-xs rounded-full border border-green-500/30 bg-green-500/10 text-green-400 px-2 py-0.5 shrink-0 ml-2">
                 <T path="portfolioPage.available" />
               </span>
             </div>
             <p className="text-sm text-gray-400 flex-1">
-              <T path="portfolioPage.tinkaBookDesc" />
+              <T path="portfolioPage.pdfReaderDesc" />
             </p>
             <Link
-              href="https://tinkabook.md"
+              href={PDF_READER_URL}
               target="_blank"
               rel="noreferrer"
               className="text-center rounded-lg border border-sky-500/30 bg-sky-500/10 text-sky-400 text-sm py-2 hover:bg-sky-500/20 transition-colors"
             >
-              <T path="portfolioPage.visitBtn" />
+              <T path="portfolioPage.playStoreBtn" />
             </Link>
           </div>
           </Reveal>
@@ -163,6 +141,143 @@ export default function PortfolioClient() {
             <div className="rounded-lg border border-cyan-500/15 bg-cyan-500/5 px-3 py-2 text-xs text-cyan-300/70 italic">
               <T path="portfolioPage.vialaTease" />
             </div>
+          </div>
+          </Reveal>
+
+        </div>
+      </div>
+
+      {/* ── Proiecte demonstrative — construite de TINKA AI, nu produse de vânzare ── */}
+      <div className="mt-16 border-t border-white/5 pt-12">
+        <Reveal className="mb-8">
+          <h2 className="text-2xl font-bold text-white">
+            <T path="portfolioPage.demoProjectTitle" />
+          </h2>
+        </Reveal>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <Reveal>
+          <div className="rounded-2xl border border-violet-500/20 bg-gradient-to-br from-violet-500/5 to-transparent overflow-hidden flex flex-col">
+            <div className="relative aspect-video">
+              <Image
+                src="/image/planet-weight-preview.png"
+                alt="Planet Weight"
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div className="p-6 flex flex-col gap-4 flex-1">
+              <div className="flex items-start justify-between">
+                <div>
+                  <h3 className="font-bold text-white text-lg">Planet Weight</h3>
+                  <p className="text-xs text-violet-400 mt-0.5">
+                    <T path="portfolioPage.planetWeightTag" />
+                  </p>
+                </div>
+                <span className="text-xs rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-400 px-2 py-0.5 shrink-0 ml-2">
+                  <T path="portfolioPage.demoProjectBadge" />
+                </span>
+              </div>
+              <p className="text-sm text-gray-400 flex-1">
+                <T path="portfolioPage.planetWeightDesc" />
+              </p>
+              <Link
+                href="/contact"
+                className="text-center rounded-lg border border-violet-500/30 bg-violet-500/10 text-violet-400 text-sm py-2 hover:bg-violet-500/20 transition-colors"
+              >
+                <T path="portfolioPage.discussProjectBtn" />
+              </Link>
+            </div>
+          </div>
+          </Reveal>
+        </div>
+      </div>
+
+      {/* ── Servicii de dezvoltare personalizată — la cerere, nu produse gata făcute ── */}
+      <div className="mt-16 border-t border-white/5 pt-12">
+        <Reveal className="mb-8">
+          <h2 className="text-2xl font-bold text-white">
+            <T path="portfolioPage.customServicesTitle" />
+          </h2>
+        </Reveal>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          {/* CRM personalizat */}
+          <Reveal>
+          <div className="rounded-2xl border border-emerald-500/20 bg-gradient-to-br from-emerald-500/5 to-transparent p-6 flex flex-col gap-4">
+            <div className="flex items-start justify-between">
+              <div>
+                <span className="text-2xl">🗂️</span>
+                <h3 className="mt-2 font-bold text-white text-lg">
+                  <T path="portfolioPage.crmTitle" />
+                </h3>
+              </div>
+              <span className="text-xs rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 px-2 py-0.5 shrink-0 ml-2">
+                <T path="portfolioPage.onDemandBadge" />
+              </span>
+            </div>
+            <p className="text-sm text-gray-400 flex-1">
+              <T path="portfolioPage.crmDesc" />
+            </p>
+            <Link
+              href="/solutions/software-personalizat"
+              className="text-center rounded-lg border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-sm py-2 hover:bg-emerald-500/20 transition-colors"
+            >
+              <T path="portfolioPage.viewDetailsBtn" />
+            </Link>
+          </div>
+          </Reveal>
+
+          {/* Asistent AI Personal */}
+          <Reveal delay={0.08}>
+          <div className="rounded-2xl border border-orange-500/20 bg-gradient-to-br from-orange-500/5 to-transparent p-6 flex flex-col gap-4">
+            <div className="flex items-start justify-between">
+              <div>
+                <span className="text-2xl">🤖</span>
+                <h3 className="mt-2 font-bold text-white text-lg">
+                  <T path="portfolioPage.aiAssistantTitle" />
+                </h3>
+              </div>
+              <span className="text-xs rounded-full border border-orange-500/30 bg-orange-500/10 text-orange-400 px-2 py-0.5 shrink-0 ml-2">
+                <T path="portfolioPage.onDemandBadge" />
+              </span>
+            </div>
+            <p className="text-sm text-gray-400 flex-1">
+              <T path="portfolioPage.aiAssistantDesc" />
+            </p>
+            <Link
+              href="/solutions/automatizari-business"
+              className="text-center rounded-lg border border-orange-500/30 bg-orange-500/10 text-orange-400 text-sm py-2 hover:bg-orange-500/20 transition-colors"
+            >
+              <T path="portfolioPage.viewDetailsBtn" />
+            </Link>
+          </div>
+          </Reveal>
+
+          {/* Moodle e-learning */}
+          <Reveal delay={0.16}>
+          <div className="rounded-2xl border border-rose-500/20 bg-gradient-to-br from-rose-500/5 to-transparent p-6 flex flex-col gap-4">
+            <div className="flex items-start justify-between">
+              <div>
+                <span className="text-2xl">🎓</span>
+                <h3 className="mt-2 font-bold text-white text-lg">
+                  <T path="portfolioPage.moodleTitle" />
+                </h3>
+              </div>
+              <span className="text-xs rounded-full border border-rose-500/30 bg-rose-500/10 text-rose-400 px-2 py-0.5 shrink-0 ml-2">
+                <T path="portfolioPage.onDemandBadge" />
+              </span>
+            </div>
+            <p className="text-sm text-gray-400 flex-1">
+              <T path="portfolioPage.moodleDesc" />
+            </p>
+            <Link
+              href="/solutions/elearning"
+              className="text-center rounded-lg border border-rose-500/30 bg-rose-500/10 text-rose-400 text-sm py-2 hover:bg-rose-500/20 transition-colors"
+            >
+              <T path="portfolioPage.viewDetailsBtn" />
+            </Link>
           </div>
           </Reveal>
 
