@@ -1,8 +1,16 @@
 "use client"
 
-import { useEffect, useState, useRef } from "react"
+import { useEffect, useState, useRef, createElement } from "react"
+import Script from "next/script"
 import { Send, X, Globe } from "lucide-react"
-import TinkaAvatar from "@/components/tinka/TinkaAvatar"
+
+// Mascota animată Tinka (Web Component, fără dependențe — vezi
+// public/tinka/README.md). Folosim React.createElement cu un nume de tag
+// generic (nu JSX direct) ca să nu fie nevoie să declarăm un tip JSX nou
+// pentru elementul personalizat <tinka-pet>, exact cum recomandă ghidul ei.
+function petSetState(ref: React.RefObject<any>, state: string, opts?: { loop?: boolean }) {
+  if (typeof ref.current?.setState === "function") ref.current.setState(state, opts)
+}
 
 const sendSound =
   "data:audio/mp3;base64,SUQzAwAAAAAAF1RTU0UAAAAPAAADTGF2ZjU2LjI0LjEwMAAAAAAAAAAAAAAA//tQxAADB..."
@@ -56,6 +64,8 @@ export default function ChatWidget() {
   const [leadSending, setLeadSending] = useState(false)
 
   const messagesEndRef = useRef<HTMLDivElement>(null)
+  const petLauncherRef = useRef<any>(null)
+  const petHeaderRef = useRef<any>(null)
 
   const scrollToBottom = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" })
@@ -65,10 +75,31 @@ export default function ChatWidget() {
     scrollToBottom()
   }, [messages, typing, showLanguageSelector, pendingLead])
 
+  // Mascota flotantă se ascunde cât timp fereastra de chat e deschisă (ca
+  // vechiul buton, care dispărea prin scale-0), folosind API-ul real
+  // show()/hide() al componentei în loc de un truc CSS.
+  useEffect(() => {
+    if (open) petLauncherRef.current?.hide?.()
+    else petLauncherRef.current?.show?.()
+  }, [open])
+
+  // Click pe mascotă deschide chatul. "tinka-click" e un CustomEvent cu
+  // cratimă în nume — React nu îl poate lega automat printr-un prop
+  // onTinkaClick (ar asculta greșit "tinkaclick"), de asta addEventListener
+  // direct pe nodul real al elementului personalizat.
+  useEffect(() => {
+    const el = petLauncherRef.current
+    if (!el) return
+    el.addEventListener("tinka-click", handleOpen)
+    return () => el.removeEventListener("tinka-click", handleOpen)
+  }, [])
+
   // Pornește conversația: mesaj de salut, apoi selectorul de limbă.
   // Folosit atât de auto-deschidere, cât și de deschiderea manuală (dacă
   // widgetul nu a pornit încă nicio conversație în sesiunea curentă).
   const startConversation = () => {
+    petSetState(petHeaderRef, "waving")
+
     setMessages([
       {
         role: "assistant",
@@ -133,6 +164,7 @@ export default function ChatWidget() {
     setMessages(newMessages)
     setInput("")
     setTyping(true)
+    petSetState(petHeaderRef, "waiting")
 
     try {
       const res = await fetch("/api/chat", {
@@ -158,6 +190,7 @@ export default function ChatWidget() {
 
       if (!reply || reply.length === 0) {
         console.error("❌ Empty bot reply:", data)
+        petSetState(petHeaderRef, "failed")
         setMessages([
           ...newMessages,
           {
@@ -175,9 +208,11 @@ export default function ChatWidget() {
       }
 
       playSound(receiveSound)
+      petSetState(petHeaderRef, "review", { loop: false })
       setMessages([...newMessages, { role: "assistant", content: reply }])
     } catch (error) {
       console.error("❌ Fetch error:", error)
+      petSetState(petHeaderRef, "failed")
       setMessages([
         ...newMessages,
         {
@@ -238,16 +273,18 @@ export default function ChatWidget() {
 
   return (
     <>
-      {/* Floating Avatar Button */}
-      <button
-        onClick={handleOpen}
-        aria-label="Deschide chatul TINKA AI"
-        className={`fixed bottom-6 right-6 z-50 shadow-2xl border border-sky-400/40
-          bg-black/70 dark:bg-black/80 p-[4px] rounded-full w-16 h-16 flex items-center justify-center
-          transition-all duration-300 neon-pulse ${open ? "scale-0" : "scale-100"}`}
-      >
-        <TinkaAvatar className="w-14 h-14" />
-      </button>
+      <Script src="/tinka/tinka.js" strategy="afterInteractive" />
+
+      {/* Mascota flotantă — înlocuiește vechiul buton static; apăsarea ei
+          declanșează deschiderea chatului (eveniment tinka-click), iar
+          show()/hide() înlocuiesc trucul CSS scale-0 de mai înainte. */}
+      {createElement("tinka-pet", {
+        ref: petLauncherRef,
+        size: "64",
+        "no-drag": "",
+        label: "Deschide chatul TINKA AI",
+        style: { "--tinka-z-index": 50 } as any,
+      })}
 
       {/* Chat Window */}
       {open && (
@@ -258,8 +295,15 @@ export default function ChatWidget() {
         >
           {/* Header */}
           <div className="bg-slate-950 text-white p-3 flex items-center gap-2 shadow-md">
-            <div className="w-9 h-9 rounded-full overflow-hidden border border-sky-400 shadow-[0_0_8px_#38bdf8]">
-              <TinkaAvatar className="w-full h-full" />
+            <div className="w-11 h-11 flex items-center justify-center shrink-0">
+              {createElement("tinka-pet", {
+                ref: petHeaderRef,
+                inline: "",
+                "no-drag": "",
+                "no-follow": "",
+                size: "44",
+                label: "Tinka AI",
+              })}
             </div>
             <span className="font-semibold text-sm">TINKA AI</span>
 
@@ -417,14 +461,6 @@ export default function ChatWidget() {
         @keyframes fadeIn {
           from { opacity: 0; transform: scale(0.95); }
           to { opacity: 1; transform: scale(1); }
-        }
-        @keyframes neonPulse {
-          0% { box-shadow: 0 0 5px #0ff, 0 0 10px #00eaff; }
-          50% { box-shadow: 0 0 15px #0ff, 0 0 25px #00eaff; transform: scale(1.05); }
-          100% { box-shadow: 0 0 5px #0ff, 0 0 10px #00eaff; }
-        }
-        .neon-pulse {
-          animation: neonPulse 1.8s infinite ease-in-out;
         }
       `}</style>
     </>
