@@ -3492,6 +3492,271 @@ If you want a new site built right from scratch — fast from day one, not "patc
       },
     },
   },
+
+  // ─────────────────────────────────────────────────────────────────────────
+  // ARTICOL 12
+  // ─────────────────────────────────────────────────────────────────────────
+  {
+    slug: "fotografie-produs-ai-magazin-online-moldova",
+    date: "2026-12-07",
+    readTime: 7,
+    category: "ai-content",
+    image: "https://pub-bc5d8e0529324fd4a08614212ba4438b.r2.dev/c9344e83-25c5-4211-9e13-0463ef8cf620.jpg",
+    translations: {
+      ro: {
+        title: "Fotografie de produs cu AI: cum tai costurile de conținut vizual pentru magazinul tău online",
+        description: "Cât costă de fapt o ședință foto profesională pentru un magazin online în Moldova și cum poți genera imagini de produs cu AI la o fracțiune din preț, în câteva minute.",
+        content: `
+## Cât te costă, de fapt, o poză bună de produs?
+
+Dacă vinzi online — pe site propriu, Instagram, Facebook Marketplace sau 999.md — știi deja că o poză slabă îți ucide vânzarea înainte ca clientul să citească descrierea.
+
+Problema e că o ședință foto profesională, cu fotograf, studio și retușare, costă în Moldova **15–40 USD per produs**. Pentru un catalog de 100 de produse, ajungi la 1.500–4.000 USD și 1–2 săptămâni de așteptare — de fiecare dată când aduci o colecție nouă.
+
+**Fotografia de produs generată cu AI** schimbă complet ecuația: aceleași imagini de calitate comercială, la o fracțiune din cost, livrate în minute, nu în săptămâni.
+
+## Problema reală a magazinelor online din Moldova
+
+Majoritatea magazinelor mici și mijlocii din Moldova se confruntă cu același cerc vicios:
+
+- Nu au buget pentru ședințe foto la fiecare colecție nouă, așa că folosesc poze de la furnizor (identice cu ale concurenței)
+- Fotografiile de pe telefon, pe fundal de acasă, scad credibilitatea brandului și rata de conversie
+- Orice variație — fundal de sărbători, machetă pentru reducere, format pentru Instagram vs. site — înseamnă o ședință foto nouă
+- Hainele și accesoriile au nevoie de modele umane, ceea ce ridică și mai mult costul (model, styling, locație)
+
+Rezultatul: cataloage sărace vizual, conversie mică și conținut care nu ține pasul cu ritmul rețelelor sociale.
+
+## Cum funcționează fotografia de produs generată cu AI
+
+### Fundal și scenă generate automat
+Încarci o poză simplă a produsului — chiar făcută cu telefonul, pe fundal alb — și AI-ul generează scene profesionale: masă de bucătărie pentru produse alimentare, birou modern pentru electronice, decor de sezon pentru campanii de Crăciun sau Black Friday.
+
+### Modele virtuale pentru haine și accesorii
+Pentru fashion, AI-ul poate genera modele sintetice care "poartă" produsul, în poziții și cadre naturale — fără costul unei ședințe cu model real, fotograf și styling, și fără problemele legale legate de imaginea unei persoane reale.
+
+### Variante nelimitate pentru rețele sociale
+Din aceeași poză sursă, obții variante pentru postare pe Instagram (format pătrat), story (vertical), banner site (orizontal) și reclamă Facebook — fără să refaci ședința foto pentru fiecare canal.
+
+## Tradițional vs. AI generat: cost și timp
+
+| Aspect | Ședință foto tradițională | Fotografie generată cu AI |
+|--------|---------------------------|----------------------------|
+| Cost per produs | 15–40 USD | 1–3 USD |
+| Timp de livrare | 1–2 săptămâni | Minute – ore |
+| Variante de fundal/scenă | Plătești separat pentru fiecare | Incluse, generate instant |
+| Model uman pentru haine | 50–150 USD/ședință | Nu e necesar |
+| Actualizare pentru sezon/reducere | Ședință foto nouă | Regenerare din aceeași sursă |
+
+## Scenariu ilustrativ: un brand local de haine din Chișinău
+
+Exemplul de mai jos e un scenariu ipotetic, nu un client real — arată tipul de impact pe care îl are, de obicei, trecerea la conținut vizual generat cu AI, pentru o afacere cu profilul descris mai jos.
+
+**Înainte (ipotetic):** catalog de 150 de produse, ședință foto nouă la fiecare 2 luni, cost anual pe fotografie ~2.500 USD, poze de bază, fără variante pentru campanii.
+
+**După trecerea la fotografie AI, într-un scenariu tipic:**
+- Cost anual pe conținut vizual redus cu 70–80%
+- Variante noi pentru fiecare campanie (Black Friday, 8 Martie, Crăciun) generate în aceeași zi
+- Catalog complet actualizat vizual în câteva zile, nu luni
+
+## Când AI nu înlocuiește fotograful — limite reale
+
+Să fim onești: fotografia AI nu e soluție universală.
+
+- Pentru produse unde **textura reală** contează enorm (mobilă fină, bijuterii, materiale premium) — o ședință foto fizică rămâne recomandată pentru imaginile principale
+- Pentru branduri care vor o identitate vizuală 100% autentică, cu produsul fotografiat exact așa cum e, combinăm AI doar pentru variante și fundaluri, nu pentru imaginea de bază
+- AI generează scene și variante — nu înlocuiește un produs fotografiat corect din capul locului
+
+## Cum știi dacă afacerea ta are nevoie de asta
+
+Ia în calcul fotografie de produs cu AI dacă:
+
+- Ai un catalog care se schimbă frecvent (colecții de sezon, stoc rotativ)
+- Postezi des pe Instagram și Facebook și ai nevoie constantă de conținut vizual nou
+- Bugetul pentru ședințe foto e un obstacol real la lansarea de produse noi
+- Vinzi pe mai multe canale (site, marketplace, social) și ai nevoie de formate diferite din aceleași imagini
+
+## Cum începi
+
+1. Ne scrii la office@tinka.md cu câteva poze de bază ale produselor tale
+2. Îți arătăm gratuit cum ar ieși 3–5 imagini generate cu AI pentru catalogul tău
+3. Stabilim un pachet lunar sau per colecție, în funcție de volum
+4. Primești imaginile în format pentru site, social media și marketplace-uri
+
+Vezi și <a href="/solutions/continut-ai-dublaj-avatare" class="text-sky-400 hover:text-sky-300 underline">serviciul nostru de conținut AI, dublaj și avataruri</a> pentru alte formate de conținut generat — de la voci AI pentru reclame, până la avataruri pentru prezentări video.
+
+**Sună acum:** +373 68 333 899
+        `,
+      },
+      ru: {
+        title: "Фотография товара с AI: как сократить расходы на визуальный контент для вашего интернет-магазина",
+        description: "Сколько на самом деле стоит профессиональная фотосъёмка товара в Молдове и как генерировать изображения товаров с помощью AI за долю этой цены, за несколько минут.",
+        content: `
+## Сколько на самом деле стоит хорошее фото товара?
+
+Если вы продаёте онлайн — на своём сайте, в Instagram, на Facebook Marketplace или 999.md — вы уже знаете, что слабое фото убивает продажу ещё до того, как клиент прочитает описание.
+
+Проблема в том, что профессиональная фотосъёмка с фотографом, студией и ретушью стоит в Молдове **15–40 USD за товар**. Для каталога из 100 товаров это 1 500–4 000 USD и 1–2 недели ожидания — и так каждый раз, когда вы завозите новую коллекцию.
+
+**Фотография товара, созданная с помощью AI**, полностью меняет расклад: те же изображения коммерческого качества, за долю стоимости, готовые за минуты, а не недели.
+
+## Реальная проблема интернет-магазинов в Молдове
+
+Большинство малых и средних магазинов в Молдове сталкиваются с одним и тем же порочным кругом:
+
+- Нет бюджета на фотосессию для каждой новой коллекции, поэтому используются фото поставщика (идентичные конкурентам)
+- Фото на телефон на фоне дома дома снижают доверие к бренду и конверсию
+- Любая вариация — праздничный фон, макет для скидки, формат для Instagram против сайта — требует новой фотосессии
+- Одежда и аксессуары нуждаются в живых моделях, что ещё больше повышает стоимость (модель, стилист, локация)
+
+Результат: бедные визуально каталоги, низкая конверсия и контент, не успевающий за темпом соцсетей.
+
+## Как работает фотография товара, созданная AI
+
+### Фон и сцена генерируются автоматически
+Вы загружаете простое фото товара — даже снятое на телефон на белом фоне — и AI создаёт профессиональные сцены: кухонный стол для продуктов питания, современный офис для электроники, сезонный декор для новогодних кампаний или Black Friday.
+
+### Виртуальные модели для одежды и аксессуаров
+Для fashion-брендов AI может сгенерировать синтетические модели, которые «носят» товар в естественных позах и ракурсах — без затрат на фотосессию с живой моделью, фотографом и стилистом, и без юридических вопросов об использовании образа реального человека.
+
+### Неограниченные варианты для соцсетей
+Из одного исходного фото вы получаете варианты для публикации в Instagram (квадратный формат), stories (вертикальный), баннера сайта (горизонтальный) и рекламы в Facebook — без повторной фотосессии для каждого канала.
+
+## Традиционная съёмка против AI: стоимость и время
+
+| Параметр | Традиционная фотосъёмка | Фото, созданное AI |
+|----------|--------------------------|----------------------|
+| Стоимость за товар | 15–40 USD | 1–3 USD |
+| Срок готовности | 1–2 недели | Минуты – часы |
+| Варианты фона/сцены | Платите отдельно за каждый | Включены, генерируются мгновенно |
+| Живая модель для одежды | 50–150 USD/съёмка | Не нужна |
+| Обновление для сезона/скидки | Новая фотосессия | Повторная генерация из того же фото |
+
+## Иллюстративный сценарий: местный бренд одежды в Кишинёве
+
+Пример ниже — гипотетический сценарий, а не реальный клиент. Он показывает, какой эффект обычно даёт переход на визуальный контент, созданный AI, для бизнеса с описанным ниже профилем.
+
+**До (гипотетически):** каталог из 150 товаров, новая фотосессия каждые 2 месяца, ежегодные расходы на фото ~2 500 USD, базовые снимки без вариантов для кампаний.
+
+**После перехода на AI-фотографию, в типичном сценарии:**
+- Годовые расходы на визуальный контент снижены на 70–80%
+- Новые варианты для каждой кампании (Black Friday, 8 марта, Новый год) создаются в тот же день
+- Весь каталог визуально обновлён за несколько дней, а не месяцев
+
+## Когда AI не заменяет фотографа — реальные ограничения
+
+Будем честны: AI-фотография не универсальное решение.
+
+- Для товаров, где **реальная текстура** критически важна (мебель, украшения, премиальные материалы) — физическая фотосъёмка остаётся рекомендованной для главных изображений
+- Для брендов, которым нужна 100% аутентичная визуальная идентичность с товаром, снятым именно так, как он есть, мы используем AI только для вариантов и фонов, а не для базового изображения
+- AI создаёт сцены и вариации — он не заменяет правильно сфотографированный с самого начала товар
+
+## Как понять, что вашему бизнесу это нужно
+
+Стоит рассмотреть AI-фотографию товаров, если:
+
+- У вас часто меняющийся каталог (сезонные коллекции, оборотный склад)
+- Вы часто публикуете контент в Instagram и Facebook и постоянно нуждаетесь в новых изображениях
+- Бюджет на фотосессии — реальное препятствие для запуска новых товаров
+- Вы продаёте на нескольких каналах (сайт, маркетплейс, соцсети) и нуждаетесь в разных форматах из одних и тех же изображений
+
+## Как начать
+
+1. Напишите на office@tinka.md с несколькими базовыми фото ваших товаров
+2. Мы бесплатно покажем, как будут выглядеть 3–5 изображений, созданных AI, для вашего каталога
+3. Договариваемся о ежемесячном пакете или оплате за коллекцию, в зависимости от объёма
+4. Получаете изображения в формате для сайта, соцсетей и маркетплейсов
+
+Также посмотрите нашу <a href="/ru/solutions/continut-ai-dublaj-avatare" class="text-sky-400 hover:text-sky-300 underline">услугу AI-контента, дубляжа и аватаров</a> для других форматов созданного контента — от AI-голосов для реклам до аватаров для видео-презентаций.
+
+**Звоните сейчас:** +373 68 333 899
+        `,
+      },
+      en: {
+        title: "AI product photography: how to cut visual content costs for your online store",
+        description: "What a professional product photoshoot actually costs in Moldova, and how to generate product images with AI at a fraction of the price, in minutes.",
+        content: `
+## What does a good product photo actually cost you?
+
+If you sell online — on your own site, Instagram, Facebook Marketplace or 999.md — you already know a weak photo kills the sale before the customer even reads the description.
+
+The problem is that a professional photoshoot, with a photographer, studio and retouching, costs **15–40 USD per product** in Moldova. For a catalog of 100 products, that's 1,500–4,000 USD and 1–2 weeks of waiting — every single time you bring in a new collection.
+
+**AI-generated product photography** changes the equation completely: the same commercial-quality images, at a fraction of the cost, delivered in minutes, not weeks.
+
+## The real problem for online stores in Moldova
+
+Most small and mid-sized stores in Moldova face the same vicious cycle:
+
+- No budget for a photoshoot with every new collection, so they reuse supplier photos (identical to the competition's)
+- Phone photos on a home background lower brand credibility and conversion rate
+- Any variation — a holiday background, a sale mockup, a format for Instagram vs. the website — means a new photoshoot
+- Clothing and accessories need human models, which raises the cost even further (model, styling, location)
+
+The result: visually poor catalogs, low conversion and content that can't keep up with social media's pace.
+
+## How AI-generated product photography works
+
+### Background and scene generated automatically
+You upload a simple photo of the product — even one taken on a phone against a plain background — and the AI generates professional scenes: a kitchen table for food products, a modern office for electronics, seasonal decor for Christmas or Black Friday campaigns.
+
+### Virtual models for clothing and accessories
+For fashion brands, AI can generate synthetic models that "wear" the product in natural poses and angles — without the cost of a real-model photoshoot, photographer and styling, and without the legal concerns tied to using a real person's likeness.
+
+### Unlimited variants for social media
+From the same source photo, you get variants for Instagram (square), stories (vertical), website banner (horizontal) and Facebook ads — without redoing the photoshoot for every channel.
+
+## Traditional vs. AI-generated: cost and time
+
+| Aspect | Traditional photoshoot | AI-generated photography |
+|--------|------------------------|---------------------------|
+| Cost per product | $15–$40 | $1–$3 |
+| Delivery time | 1–2 weeks | Minutes – hours |
+| Background/scene variants | Pay separately for each | Included, generated instantly |
+| Human model for clothing | $50–$150/session | Not needed |
+| Update for season/sale | New photoshoot | Regenerated from the same source |
+
+## Illustrative scenario: a local clothing brand in Chișinău
+
+The example below is a hypothetical scenario, not a real client — it shows the kind of impact switching to AI-generated visual content typically has, for a business with the profile described below.
+
+**Before (hypothetically):** catalog of 150 products, a new photoshoot every 2 months, annual photo cost of ~$2,500, basic shots with no campaign variants.
+
+**After switching to AI photography, in a typical scenario:**
+- Annual visual content cost reduced by 70–80%
+- New variants for every campaign (Black Friday, March 8, Christmas) generated the same day
+- Entire catalog visually refreshed in days, not months
+
+## When AI doesn't replace a photographer — real limits
+
+Let's be honest: AI photography isn't a universal solution.
+
+- For products where **real texture** matters enormously (fine furniture, jewelry, premium materials) — a physical photoshoot remains recommended for the main images
+- For brands that want a 100% authentic visual identity, with the product photographed exactly as it is, we use AI only for variants and backgrounds, not for the base image
+- AI generates scenes and variations — it doesn't replace a product photographed correctly in the first place
+
+## How to know if your business needs this
+
+Consider AI product photography if:
+
+- You have a catalog that changes often (seasonal collections, rotating stock)
+- You post frequently on Instagram and Facebook and constantly need fresh visual content
+- The budget for photoshoots is a real obstacle when launching new products
+- You sell across multiple channels (website, marketplace, social) and need different formats from the same images
+
+## How to get started
+
+1. Email us at office@tinka.md with a few basic photos of your products
+2. We'll show you for free how 3–5 AI-generated images would look for your catalog
+3. We agree on a monthly package or per-collection pricing, depending on volume
+4. You receive the images formatted for your website, social media and marketplaces
+
+Check out our <a href="/en/solutions/continut-ai-dublaj-avatare" class="text-sky-400 hover:text-sky-300 underline">AI content, dubbing and avatar service</a> for other generated content formats — from AI voices for ads to avatars for video presentations.
+
+**Call now:** +373 68 333 899
+        `,
+      },
+    },
+  },
 ]
 
 export const categories = {
