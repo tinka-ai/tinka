@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useRef, createElement } from "react"
 import Script from "next/script"
-import { Send, X, Globe, Pencil } from "lucide-react"
+import { Send, X, Pencil, Maximize2 } from "lucide-react"
 
 // Mascota animată Tinka (Web Component, fără dependențe — vezi
 // public/tinka/README.md). Folosim React.createElement cu un nume de tag
@@ -18,6 +18,31 @@ const receiveSound =
   "data:audio/mp3;base64,SUQzAwAAAAAAF1RTU0UAAAAPAAADTGF2ZjU2LjI0LjEwMAAAAAAAAAAAAAAA//tQxAADB..."
 
 type Lang = "ro" | "ru" | "en"
+
+function isLang(v: any): v is Lang {
+  return v === "ro" || v === "ru" || v === "en"
+}
+
+const PLACEHOLDER: Record<Lang, string> = {
+  ro: "Scrie un mesaj...",
+  ru: "Введите сообщение...",
+  en: "Type a message...",
+}
+
+const ERROR_TEXT: Record<Lang, { empty: string; network: string }> = {
+  ro: {
+    empty: "A apărut o eroare. Te rog încearcă din nou.",
+    network: "Eroare de conexiune. Încearcă mai târziu.",
+  },
+  ru: {
+    empty: "Произошла ошибка. Попробуйте ещё раз.",
+    network: "Ошибка сети. Попробуйте позже.",
+  },
+  en: {
+    empty: "An error occurred. Please try again.",
+    network: "Network error. Try again later.",
+  },
+}
 
 // Text de consimțământ (bifă) afișat înainte de a trimite datele mai departe.
 // Colectăm strict minimul necesar: emailul e obligatoriu, nume/telefon doar dacă
@@ -54,37 +79,52 @@ const CONSENT_TEXT: Record<
 
 export default function ChatWidget() {
   const [open, setOpen] = useState(false)
-  const [language, setLanguage] = useState<Lang | null>(null)
+  // Limba nu mai e aleasă manual — pornim în română (primul salut e mereu în
+  // română) și se actualizează singură după fiecare răspuns, pe baza limbii
+  // detectate de server din mesajul userului (vezi /api/chat -> data.lang).
+  const [language, setLanguage] = useState<Lang>("ro")
   const [input, setInput] = useState("")
   const [messages, setMessages] = useState<any[]>([])
   const [typing, setTyping] = useState(false)
-  const [showLanguageSelector, setShowLanguageSelector] = useState(false)
   const [pendingLead, setPendingLead] = useState<any | null>(null)
   const [consentChecked, setConsentChecked] = useState(false)
   const [leadSending, setLeadSending] = useState(false)
 
   // Poziția curentă a mascotei flotante (stânga/sus în viewport), ca să putem
-  // ancora butonul-creion și mini-compunerea lângă ea oriunde ar fi mutată —
+  // ancora butonul-creion și chatul compact lângă ea oriunde ar fi mutată —
   // mascota e liberă (drag cu mouse/deget), nu fixă într-un colț.
   const [petPos, setPetPos] = useState<{ x: number; y: number; width: number; height: number } | null>(null)
-  const [composerOpen, setComposerOpen] = useState(false)
+  // Chatul "de un rând" — o mini-conversație ancorată lângă mascotă, cu
+  // posibilitate de extindere la fereastra completă (vezi handleOpen).
+  const [compactOpen, setCompactOpen] = useState(false)
   const [quickInput, setQuickInput] = useState("")
 
   const messagesEndRef = useRef<HTMLDivElement>(null)
+  const compactEndRef = useRef<HTMLDivElement>(null)
   const petLauncherRef = useRef<any>(null)
   const petHeaderRef = useRef<any>(null)
 
-  const scrollToBottom = () => {
+  useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" })
-  }
+  }, [messages, typing, pendingLead, open])
 
   useEffect(() => {
-    scrollToBottom()
-  }, [messages, typing, showLanguageSelector, pendingLead])
+    compactEndRef.current?.scrollIntoView({ behavior: "smooth" })
+  }, [messages, typing, compactOpen])
+
+  // Dacă apare cardul de consimțământ (cere bifă + buton) cât timp suntem în
+  // modul compact, nu încape decent într-o bulă mică — trecem automat la
+  // fereastra completă, unde are loc.
+  useEffect(() => {
+    if (pendingLead && compactOpen) {
+      setOpen(true)
+      setCompactOpen(false)
+    }
+  }, [pendingLead, compactOpen])
 
   // Mascota rămâne mereu vizibilă și se poate muta liber (drag, inclusiv pe
   // telefon) — nu o mai ascundem când se deschide chatul. Butonul-creion și
-  // mini-compunerea trebuie însă să o urmărească oriunde ajunge, așa că îi
+  // chatul compact trebuie însă s-o urmărească oriunde ajunge, așa că îi
   // măsurăm poziția reală din DOM: o dată după ce elementul se înregistrează,
   // din nou după fiecare tragere ("tinka-move") și la redimensionarea
   // ferestrei (poziția implicită e right/bottom, deci se mișcă și ea la resize).
@@ -130,22 +170,14 @@ export default function ChatWidget() {
     return () => el.removeEventListener("pointerenter", onEnter)
   }, [])
 
-  // Pornește conversația: mesaj de salut, apoi selectorul de limbă.
-  // Folosit atât de auto-deschidere, cât și de deschiderea manuală (dacă
-  // widgetul nu a pornit încă nicio conversație în sesiunea curentă).
+  // Pornește conversația cu un singur mesaj de salut, care deja întreabă cu
+  // ce poate ajuta — fără pas separat de alegere a limbii (limba se
+  // detectează din primul răspuns al userului, vezi sendMessage).
   const startConversation = () => {
     petSetState(petHeaderRef, "waving")
-
     setMessages([
-      {
-        role: "assistant",
-        content: "Salut! 👋 Eu sunt Tinka AI, asistentul tău digital."
-      }
+      { role: "assistant", content: "Salut! 👋 Eu sunt Tinka AI. Cu ce te pot ajuta?" }
     ])
-
-    setTimeout(() => {
-      setShowLanguageSelector(true)
-    }, 900)
   }
 
   // ✅ AUTOSTART - se deschide automat după 2 secunde, dar o singură dată per sesiune
@@ -162,34 +194,32 @@ export default function ChatWidget() {
     return () => clearTimeout(timer)
   }, [])
 
+  // Extinde la fereastra completă — folosit atât de butonul de extindere din
+  // chatul compact, cât și (dacă rămâne nevoie) de orice alt punct de intrare.
   const handleOpen = () => {
     setOpen(true)
-    // Dacă widgetul e deschis manual (autostart deja consumat sau conversația
-    // n-a pornit din alt motiv), pornim conversația acum, ca să nu rămână gol.
-    if (messages.length === 0 && !language) {
-      startConversation()
-    }
+    setCompactOpen(false)
+    if (messages.length === 0) startConversation()
   }
 
-  // Trimiterea din mini-compunerea de lângă mascotă (declanșată de butonul-
-  // creion): deschide panoul complet și fie trimite mesajul direct (dacă
-  // limba era deja aleasă dintr-o interacțiune anterioară din aceeași
-  // sesiune), fie pornește conversația normală (salut + selector de limbă)
-  // și lasă textul gata scris în căsuța mare, ca utilizatorul să aleagă
-  // limba și să apese trimite.
+  // Comutatorul creionului: deschide/închide chatul compact de lângă
+  // mascotă. Prima dată când se deschide, pornește conversația (salutul),
+  // exact ca și cum asistentul salută spontan.
+  const toggleCompact = () => {
+    const next = !compactOpen
+    setCompactOpen(next)
+    if (next && messages.length === 0) startConversation()
+  }
+
+  // Trimiterea din chatul compact rămâne în chatul compact — nu mai sare
+  // automat la fereastra extinsă. Extinderea e o alegere separată a
+  // utilizatorului (butonul Maximize2).
   const submitQuickComposer = () => {
     const text = quickInput.trim()
     if (!text) return
-
-    setComposerOpen(false)
     setQuickInput("")
-    handleOpen()
-
-    if (language) {
-      sendMessage(text)
-    } else {
-      setInput(text)
-    }
+    if (messages.length === 0) startConversation()
+    sendMessage(text)
   }
 
   const playSound = (src: string) => {
@@ -198,27 +228,13 @@ export default function ChatWidget() {
     audio.play().catch(() => {})
   }
 
-  const selectLanguage = (code: Lang) => {
-    setLanguage(code)
-    setShowLanguageSelector(false)
-
-    const greetings: Record<Lang, string> = {
-      ro: "Perfect! Spune-mi pe scurt: ce afacere ai? 🙂",
-      ru: "Отлично! Расскажите коротко: какой у вас бизнес? 🙂",
-      en: "Great! Tell me briefly: what's your business? 🙂"
-    }
-
-    setMessages(prev => [...prev, { role: "assistant", content: greetings[code] }])
-  }
-
-  // textOverride permite trimiterea directă a textului scris în mini-
-  // compunerea de lângă mascotă, fără să depindem de starea `input` (care
-  // s-ar actualiza abia la următorul render și ar ajunge "veche" dacă am
-  // apela sendMessage() imediat după setInput()).
+  // textOverride permite trimiterea directă a textului scris în chatul
+  // compact, fără să depindem de starea `input` (care s-ar actualiza abia la
+  // următorul render și ar ajunge "veche" dacă am apela sendMessage() imediat
+  // după setInput()).
   const sendMessage = async (textOverride?: string) => {
-    const text = textOverride ?? input
-    if (!language) return // conversația nu pornește fără limbă
-    if (!text.trim()) return
+    const text = (textOverride ?? input).trim()
+    if (!text) return
 
     playSound(sendSound)
 
@@ -232,14 +248,15 @@ export default function ChatWidget() {
       const res = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          messages: newMessages,
-          lang: language
-        })
+        body: JSON.stringify({ messages: newMessages })
       })
 
       const data = await res.json()
-      console.log("📥 API Response:", data)
+      // Limba conversației vine acum din detectarea server-ului (bazată pe
+      // mesajul userului), nu dintr-un selector — o sincronizăm local pentru
+      // texte statice (placeholder, cardul de consimțământ).
+      const detectedLang: Lang = isLang(data?.lang) ? data.lang : language
+      setLanguage(detectedLang)
 
       const reply = data?.bot?.trim()
 
@@ -253,18 +270,7 @@ export default function ChatWidget() {
       if (!reply || reply.length === 0) {
         console.error("❌ Empty bot reply:", data)
         petSetState(petHeaderRef, "failed")
-        setMessages([
-          ...newMessages,
-          {
-            role: "assistant",
-            content:
-              language === "ru"
-                ? "Произошла ошибка. Попробуйте ещё раз."
-                : language === "en"
-                ? "An error occurred. Please try again."
-                : "A apărut o eroare. Te rog încearcă din nou."
-          }
-        ])
+        setMessages([...newMessages, { role: "assistant", content: ERROR_TEXT[detectedLang].empty }])
         setTyping(false)
         return
       }
@@ -275,18 +281,7 @@ export default function ChatWidget() {
     } catch (error) {
       console.error("❌ Fetch error:", error)
       petSetState(petHeaderRef, "failed")
-      setMessages([
-        ...newMessages,
-        {
-          role: "assistant",
-          content:
-            language === "ru"
-              ? "Ошибка сети. Попробуйте позже."
-              : language === "en"
-              ? "Network error. Try again later."
-              : "Eroare de conexiune. Încearcă mai târziu."
-        }
-      ])
+      setMessages([...newMessages, { role: "assistant", content: ERROR_TEXT[language].network }])
     } finally {
       setTyping(false)
     }
@@ -302,7 +297,6 @@ export default function ChatWidget() {
   // capturate server-side în /api/lead.
   const confirmSendLead = async () => {
     if (!pendingLead || !consentChecked || leadSending) return
-    const lang = language ?? "ro"
     setLeadSending(true)
     try {
       await fetch("/api/lead", {
@@ -314,11 +308,11 @@ export default function ChatWidget() {
           phone: pendingLead.phone,
           offer_final: pendingLead.offer_final,
           conversation: pendingLead.conversation,
-          consentText: CONSENT_TEXT[lang].checkbox,
+          consentText: CONSENT_TEXT[language].checkbox,
           consentGivenAt: new Date().toISOString(),
         })
       })
-      setMessages(prev => [...prev, { role: "assistant", content: CONSENT_TEXT[lang].sent }])
+      setMessages(prev => [...prev, { role: "assistant", content: CONSENT_TEXT[language].sent }])
     } catch (e) {
       console.error("❌ Lead send failed:", e)
     } finally {
@@ -333,13 +327,16 @@ export default function ChatWidget() {
     setConsentChecked(false)
   }
 
+  const COMPACT_W = 272
+  const COMPACT_H = 320
+
   return (
     <>
       <Script src="/tinka/tinka.js" strategy="afterInteractive" />
 
       {/* Mascota flotantă — reprezintă chatul în sine, rămâne mereu vizibilă
           și se poate muta liber prin tragere (mouse sau deget), ca
-          utilizatorul s-o dea la o parte dacă îi stă în cale. Compunerea se
+          utilizatorul s-o dea la o parte dacă îi stă în cale. Chatul se
           deschide din butonul-creion de mai jos, nu din clic pe mascotă
           (clicul pe ea doar îi declanșează propriul salut animat). */}
       {createElement("tinka-pet", {
@@ -349,13 +346,13 @@ export default function ChatWidget() {
         style: { "--tinka-z-index": 50 } as any,
       })}
 
-      {/* Buton-creion + mini-compunere, ancorate lângă poziția curentă a
+      {/* Buton-creion + chat compact, ancorate lângă poziția curentă a
           mascotei (urmărită în petPos). Ascunse când panoul complet e
           deschis, ca să nu dubleze căsuța de scris de acolo. */}
       {!open && petPos && (
         <>
           <button
-            onClick={() => setComposerOpen(v => !v)}
+            onClick={toggleCompact}
             aria-label="Scrie un mesaj către TINKA AI"
             className="fixed z-[51] w-8 h-8 rounded-full bg-slate-950 border border-sky-400/50
               text-sky-300 shadow-lg flex items-center justify-center hover:bg-slate-800 transition"
@@ -364,31 +361,80 @@ export default function ChatWidget() {
             <Pencil size={14} />
           </button>
 
-          {composerOpen && (
+          {compactOpen && (
             <div
-              className="fixed z-[51] flex items-center gap-1.5 bg-slate-950/95 border border-sky-400/40
-                rounded-full shadow-2xl p-1.5 pl-3 animate-[fadeIn_0.2s_ease-out]"
+              className="fixed z-[51] flex flex-col bg-slate-950/95 border border-sky-400/40
+                rounded-2xl shadow-2xl overflow-hidden animate-[fadeIn_0.2s_ease-out]"
               style={{
-                left: Math.max(8, petPos.x + petPos.width - 20 - 240),
-                top: petPos.y + petPos.height / 2 - 20,
-                width: 232,
+                left: Math.max(8, Math.min(petPos.x + petPos.width - 20 - COMPACT_W, window.innerWidth - COMPACT_W - 8)),
+                top: Math.max(8, Math.min(petPos.y + petPos.height - COMPACT_H, window.innerHeight - COMPACT_H - 8)),
+                width: COMPACT_W,
+                height: COMPACT_H,
               }}
             >
-              <input
-                autoFocus
-                className="flex-1 bg-transparent text-white text-sm placeholder:text-neutral-400 outline-none min-w-0"
-                value={quickInput}
-                onChange={(e) => setQuickInput(e.target.value)}
-                onKeyDown={(e) => e.key === "Enter" && submitQuickComposer()}
-                placeholder="Scrie-mi ceva..."
-              />
-              <button
-                onClick={submitQuickComposer}
-                aria-label="Trimite"
-                className="shrink-0 bg-sky-500 hover:bg-sky-400 text-white p-1.5 rounded-full transition"
-              >
-                <Send size={14} />
-              </button>
+              <div className="flex items-center justify-between px-3 py-2 border-b border-white/10 shrink-0">
+                <span className="text-xs font-semibold text-white/90">TINKA AI</span>
+                <div className="flex items-center gap-1">
+                  <button
+                    onClick={handleOpen}
+                    aria-label="Extinde chatul"
+                    className="text-white/60 hover:text-white p-1 rounded transition"
+                  >
+                    <Maximize2 size={13} />
+                  </button>
+                  <button
+                    onClick={() => setCompactOpen(false)}
+                    aria-label="Închide"
+                    className="text-white/60 hover:text-white p-1 rounded transition"
+                  >
+                    <X size={15} />
+                  </button>
+                </div>
+              </div>
+
+              <div className="flex-1 p-2.5 overflow-y-auto space-y-2">
+                {messages.map((msg, i) => (
+                  <div
+                    key={i}
+                    className={`p-1.5 px-2 rounded-lg max-w-[85%] text-xs leading-snug ${
+                      msg.role === "user"
+                        ? "bg-sky-600 text-white ml-auto"
+                        : "bg-white/10 text-white"
+                    }`}
+                  >
+                    {msg.content}
+                  </div>
+                ))}
+                {typing && (
+                  <div className="p-1.5 rounded-lg bg-white/10 w-10 flex justify-center">
+                    <div className="flex gap-1">
+                      <span className="w-1.5 h-1.5 bg-white/60 rounded-full animate-bounce"></span>
+                      <span className="w-1.5 h-1.5 bg-white/60 rounded-full animate-bounce delay-150"></span>
+                      <span className="w-1.5 h-1.5 bg-white/60 rounded-full animate-bounce delay-300"></span>
+                    </div>
+                  </div>
+                )}
+                <div ref={compactEndRef} />
+              </div>
+
+              <div className="p-2 border-t border-white/10 flex gap-1.5 shrink-0">
+                <input
+                  autoFocus
+                  className="flex-1 bg-white/10 text-white text-xs placeholder:text-neutral-400
+                    rounded-lg px-2 py-1.5 outline-none min-w-0"
+                  value={quickInput}
+                  onChange={(e) => setQuickInput(e.target.value)}
+                  onKeyDown={(e) => e.key === "Enter" && submitQuickComposer()}
+                  placeholder={PLACEHOLDER[language]}
+                />
+                <button
+                  onClick={submitQuickComposer}
+                  aria-label="Trimite"
+                  className="shrink-0 bg-sky-500 hover:bg-sky-400 text-white p-1.5 rounded-lg transition"
+                >
+                  <Send size={14} />
+                </button>
+              </div>
             </div>
           )}
         </>
@@ -397,7 +443,7 @@ export default function ChatWidget() {
       {/* Chat Window */}
       {open && (
         <div
-          className="fixed bottom-24 right-6 w-80 h-[480px] bg-white dark:bg-neutral-900 shadow-2xl 
+          className="fixed bottom-24 right-6 w-80 h-[480px] bg-white dark:bg-neutral-900 shadow-2xl
           rounded-2xl flex flex-col overflow-hidden z-50 border border-neutral-200 dark:border-neutral-700
           animate-[slideUp_0.3s_ease-out]"
         >
@@ -435,46 +481,15 @@ export default function ChatWidget() {
               </div>
             ))}
 
-            {/* ✅ Selector de limbă inline (după salut) */}
-            {showLanguageSelector && !language && (
-              <div className="p-3 bg-gradient-to-br from-sky-50 to-blue-50 dark:from-neutral-800 dark:to-neutral-700 rounded-xl border border-sky-200 dark:border-sky-700 animate-[fadeIn_0.3s_ease-out]">
-                <div className="flex items-center gap-2 mb-2">
-                  <Globe size={16} className="text-sky-600 dark:text-sky-400" />
-                  <span className="text-xs font-semibold text-neutral-700 dark:text-neutral-300">
-                    Alege limba conversației:
-                  </span>
-                </div>
-                <div className="grid grid-cols-3 gap-2">
-                  {(
-                    [
-                      ["ro", "🇷🇴 RO"],
-                      ["ru", "🇷🇺 RU"],
-                      ["en", "🇬🇧 EN"]
-                    ] as const
-                  ).map(([code, label]) => (
-                    <button
-                      key={code}
-                      className="bg-white dark:bg-neutral-700 text-neutral-800 dark:text-neutral-200 
-                        py-2 px-1 rounded-lg hover:bg-sky-100 dark:hover:bg-neutral-600 
-                        transition text-xs font-medium shadow-sm"
-                      onClick={() => selectLanguage(code)}
-                    >
-                      {label}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
-
             {/* ✅ Card de consimțământ — apare doar când AI-ul are datele minime (email) și
                 cere confirmare explicită înainte de a trimite orice mai departe. */}
             {pendingLead && (
               <div className="p-3 bg-gradient-to-br from-sky-50 to-blue-50 dark:from-neutral-800 dark:to-neutral-700 rounded-xl border border-sky-200 dark:border-sky-700 animate-[fadeIn_0.3s_ease-out] space-y-2">
                 <div className="text-xs font-semibold text-neutral-700 dark:text-neutral-300">
-                  {CONSENT_TEXT[language ?? "ro"].title}
+                  {CONSENT_TEXT[language].title}
                 </div>
                 <div className="text-[11px] text-neutral-600 dark:text-neutral-400 leading-snug">
-                  {CONSENT_TEXT[language ?? "ro"].note}
+                  {CONSENT_TEXT[language].note}
                 </div>
                 <div className="text-[11px] text-neutral-700 dark:text-neutral-300 bg-white/60 dark:bg-neutral-900/40 rounded-lg px-2 py-1.5">
                   {pendingLead.email && <div>📧 {pendingLead.email}</div>}
@@ -488,14 +503,14 @@ export default function ChatWidget() {
                     onChange={(e) => setConsentChecked(e.target.checked)}
                     className="mt-0.5"
                   />
-                  <span>{CONSENT_TEXT[language ?? "ro"].checkbox}</span>
+                  <span>{CONSENT_TEXT[language].checkbox}</span>
                 </label>
                 <div className="flex gap-2 pt-1">
                   <button
                     onClick={cancelSendLead}
                     className="flex-1 text-[11px] py-1.5 rounded-lg border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 hover:bg-white/50 dark:hover:bg-neutral-600 transition"
                   >
-                    {CONSENT_TEXT[language ?? "ro"].cancel}
+                    {CONSENT_TEXT[language].cancel}
                   </button>
                   <button
                     onClick={confirmSendLead}
@@ -506,7 +521,7 @@ export default function ChatWidget() {
                         : "bg-neutral-300 dark:bg-neutral-600 text-neutral-500 cursor-not-allowed"
                     }`}
                   >
-                    {leadSending ? "…" : CONSENT_TEXT[language ?? "ro"].confirm}
+                    {leadSending ? "…" : CONSENT_TEXT[language].confirm}
                   </button>
                 </div>
               </div>
@@ -525,35 +540,21 @@ export default function ChatWidget() {
             <div ref={messagesEndRef} />
           </div>
 
-          {/* Input - disabled până nu alege limba */}
+          {/* Input */}
           <div className="p-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2">
             <input
-              className={`flex-1 border border-neutral-300 dark:border-neutral-700 
-              bg-white dark:bg-neutral-800 text-neutral-900 dark:text-neutral-200 
-              px-2 py-1 rounded-lg text-sm transition ${
-                !language ? "opacity-50 cursor-not-allowed" : ""
-              }`}
+              className="flex-1 border border-neutral-300 dark:border-neutral-700
+              bg-white dark:bg-neutral-800 text-neutral-900 dark:text-neutral-200
+              px-2 py-1 rounded-lg text-sm transition"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder={
-                !language
-                  ? "Alege limba mai întâi..."
-                  : language === "ro"
-                  ? "Scrie un mesaj..."
-                  : language === "ru"
-                  ? "Введите сообщение..."
-                  : "Type a message..."
-              }
-              disabled={!language}
+              placeholder={PLACEHOLDER[language]}
             />
             <button
               onClick={() => sendMessage()}
-              disabled={!language}
               aria-label="Trimite mesajul"
-              className={`bg-sky-500 hover:bg-sky-400 text-white p-2 rounded-lg shadow transition ${
-                !language ? "opacity-50 cursor-not-allowed" : ""
-              }`}
+              className="bg-sky-500 hover:bg-sky-400 text-white p-2 rounded-lg shadow transition"
             >
               <Send size={18} />
             </button>

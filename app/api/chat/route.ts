@@ -10,12 +10,20 @@ const FALLBACK_MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"
 type Lang = "ro" | "ru" | "en"
 type ChatMessage = { role: "user" | "assistant"; content: string }
 
-function isLang(v: any): v is Lang {
-  return v === "ro" || v === "ru" || v === "en"
-}
-
 function safeString(v: any) {
   return typeof v === "string" ? v : ""
+}
+
+// Detectăm limba direct din ultimul mesaj al userului — nu mai depindem de
+// un selector de limbă în UI. Euristică simplă, nu perfectă, dar suficientă
+// pentru fraze scurte: chirilice → rusă; cuvinte uzuale englezești → engleză;
+// altfel română (limba implicită pentru primul salut și pentru texte ambigue).
+function detectLang(text: string): Lang {
+  if (/[Ѐ-ӿ]/.test(text)) return "ru"
+  const englishWords =
+    /\b(hello|hi|hey|the|price|cost|website|business|yes|no|how|what|please|thanks|thank you|store|shop|need|want|can you|do you)\b/i
+  if (englishWords.test(text)) return "en"
+  return "ro"
 }
 
 function clampText(v: string, max = 12000) {
@@ -79,7 +87,8 @@ export async function POST(req: Request) {
   try {
     const body = await req.json()
     const messages = Array.isArray(body?.messages) ? body.messages : []
-    language = isLang(body?.lang) ? body.lang : "ro"
+    const lastUserMessage = [...messages].reverse().find((m: any) => m?.role === "user")
+    language = lastUserMessage ? detectLang(safeString(lastUserMessage.content)) : "ro"
 
     const greetings: Record<Lang, string> = {
       ro: "Salut! Eu sunt Tinka AI. Cu ce te pot ajuta?",
@@ -230,7 +239,7 @@ userului (bifă de consimțământ) înainte de a trimite orice date — doar in
     // Dacă frontend-ul trimite conversația goală, răspundem cu salutul local
     // direct — nu are rost să plătim un apel la model doar pentru atât.
     if (messages.length === 0) {
-      return NextResponse.json({ bot: greetings[language] })
+      return NextResponse.json({ bot: greetings[language], lang: language })
     }
 
     // Economie de tokeni: trimitem system prompt-ul + doar ultimele N mesaje
@@ -273,7 +282,7 @@ userului (bifă de consimțământ) înainte de a trimite orice date — doar in
         const cleanedBad = botReply
           .replace(/\[SEND_LEAD\][\s\S]*?\[\/SEND_LEAD\]/, "")
           .trim()
-        return NextResponse.json({ bot: cleanedBad })
+        return NextResponse.json({ bot: cleanedBad, lang: language })
       }
 
       // Curățăm markerul din textul afișat utilizatorului
@@ -293,10 +302,11 @@ userului (bifă de consimțământ) înainte de a trimite orice date — doar in
         bot: cleaned,
         action: "send_lead",
         lead: leadPayload,
+        lang: language,
       })
     }
 
-    return NextResponse.json({ bot: botReply })
+    return NextResponse.json({ bot: botReply, lang: language })
   } catch (error: any) {
     return NextResponse.json(
       {
@@ -308,6 +318,7 @@ userului (bifă de consimțământ) înainte de a trimite orice date — doar in
             : "Server error. Try again.",
         error: true,
         details: error?.message,
+        lang: language,
       },
       { status: 500 }
     )
