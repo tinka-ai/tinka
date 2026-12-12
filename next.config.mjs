@@ -13,10 +13,6 @@ const nextConfig = {
     formats: ["image/avif", "image/webp"],
   },
 
-  experimental: {
-    optimizeCss: true,   // 🚀 optimizează CSS, crește scorul în PageSpeed
-  },
-
   // ── Redirecturi 301 pentru URL-uri vechi ──────────────────────────────────
   // Nota: redirecturile care stergeau /en/ si /ru/ (ramase dintr-o incercare
   // veche cu linkuri moarte) au fost eliminate — /en/... si /ru/... sunt acum
