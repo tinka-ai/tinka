@@ -70,7 +70,7 @@ const nextConfig = {
   // Altfel pagina noua va raspunde cu 404 in loc de continut pe URL-ul fara prefix.
   async rewrites() {
     const serviceSlugs = "chatbot-ai|software-personalizat|website-uri|platforme-saas|automatizari-business|continut-ai-dublaj-avatare|elearning|consultanta-digitala|automatizare-social-media"
-    const blogSlugs = "cat-costa-un-site-web-in-moldova|chatbot-ai-pentru-afaceri-mici|seo-local-moldova-ghid|cat-costa-un-crm-personalizat-in-moldova|automatizare-postari-facebook-instagram-ai"
+    const blogSlugs = "cat-costa-un-site-web-in-moldova|chatbot-ai-pentru-afaceri-mici|seo-local-moldova-ghid|cat-costa-un-crm-personalizat-in-moldova|automatizare-postari-facebook-instagram-ai|platforma-cursuri-online-lms-moldova|meniu-digital-audio-restaurant-ai|avatare-ai-dublaj-video-pentru-afaceri-moldova|sistem-programari-online-rezervari-moldova|mentenanta-securitate-site-web-moldova|aplicatie-desktop-offline-gestiune-stoc-moldova|platforma-elearning-instruire-angajati-moldova|viteza-site-core-web-vitals-seo-moldova|fotografie-produs-ai-magazin-online-moldova"
     const PAGES = ["about", "blog", "case-studies", "contact", "cumparare", "download", "portfolio", "privacy", "solutions", "terms"]
 
     return {
