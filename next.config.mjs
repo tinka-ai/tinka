@@ -1,3 +1,19 @@
+import { readFileSync } from "node:fs"
+
+// Slug-urile articolelor de blog sunt citite direct din app/blog/blogData.ts
+// la build, ca un articol nou (adaugat manual sau de rutina saptamanala) sa
+// primeasca automat regula de rescriere /blog/<slug> -> /ro/blog/<slug>.
+// Inainte lista era scrisa de mana aici si ramasese in urma (9 articole
+// romanesti dadeau 404). Daca nu se gaseste niciun slug, build-ul se opreste
+// intentionat, ca sa nu publicam un site cu blogul romanesc stricat.
+const BLOG_SLUGS = [
+  ...readFileSync(new URL("./app/blog/blogData.ts", import.meta.url), "utf8")
+    .matchAll(/^\s+slug:\s*["']([a-z0-9-]+)["']/gm),
+].map((m) => m[1])
+if (BLOG_SLUGS.length === 0) {
+  throw new Error("next.config.mjs: niciun slug gasit in app/blog/blogData.ts")
+}
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   eslint: {
@@ -63,14 +79,14 @@ const nextConfig = {
   // explicit — testat empiric, regula respectiva nu s-a potrivit deloc).
   //
   // ATENTIE la adaugarea de continut nou:
-  // - serviciu nou (services-data.ts) sau articol nou (blogData.ts) → adauga
-  //   slug-ul in lista corespunzatoare de mai jos;
+  // - serviciu nou (services-data.ts) → adauga slug-ul in lista de mai jos
+  //   (articolele noi din blogData.ts sunt preluate automat, vezi BLOG_SLUGS);
   // - sectiune noua de site (folder nou in app/[locale]/, ex. app/[locale]/preturi)
   //   → adauga o linie noua in lista PAGES de mai jos.
   // Altfel pagina noua va raspunde cu 404 in loc de continut pe URL-ul fara prefix.
   async rewrites() {
     const serviceSlugs = "chatbot-ai|software-personalizat|website-uri|platforme-saas|automatizari-business|continut-ai-dublaj-avatare|elearning|consultanta-digitala|automatizare-social-media"
-    const blogSlugs = "cat-costa-un-site-web-in-moldova|chatbot-ai-pentru-afaceri-mici|seo-local-moldova-ghid|cat-costa-un-crm-personalizat-in-moldova|automatizare-postari-facebook-instagram-ai|platforma-cursuri-online-lms-moldova|meniu-digital-audio-restaurant-ai|avatare-ai-dublaj-video-pentru-afaceri-moldova|sistem-programari-online-rezervari-moldova|mentenanta-securitate-site-web-moldova|aplicatie-desktop-offline-gestiune-stoc-moldova|platforma-elearning-instruire-angajati-moldova|viteza-site-core-web-vitals-seo-moldova|fotografie-produs-ai-magazin-online-moldova"
+    const blogSlugs = BLOG_SLUGS.join("|")
     const PAGES = ["about", "blog", "case-studies", "contact", "cumparare", "download", "portfolio", "privacy", "solutions", "terms"]
 
     return {
