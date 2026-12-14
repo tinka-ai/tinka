@@ -3757,6 +3757,273 @@ Check out our <a href="/en/solutions/continut-ai-dublaj-avatare" class="text-sky
       },
     },
   },
+  // ─────────────────────────────────────────────────────────────────────────
+  // ARTICOL 15
+  // ─────────────────────────────────────────────────────────────────────────
+  {
+    slug: "agent-vocal-ai-raspunde-telefon-afaceri-moldova",
+    date: "2026-12-14",
+    readTime: 7,
+    category: "automation",
+    image: "https://pub-bc5d8e0529324fd4a08614212ba4438b.r2.dev/49f0bb2c-03b3-433a-975a-73e38b15ad00.jpg",
+    translations: {
+      ro: {
+        title: "Agent vocal AI care răspunde la telefon non-stop — câți clienți pierzi din apeluri nepreluate",
+        description: "Cum un agent vocal AI preia apelurile afacerii tale 24/7, programează clienți și elimină apelurile pierdute, fără un operator suplimentar angajat.",
+        content: `
+## Telefonul a sunat de 6 ori azi. Ai răspuns la 4.
+
+Restul au închis după 3-4 tonuri și au sunat la următorul rezultat din Google. Nu pentru că nu le-a plăcut afacerea ta — pur și simplu nimeni nu a ridicat receptorul la timp.
+
+Pentru o clinică, un service auto, un salon sau un restaurant din Moldova, fiecare apel nepreluat e un client care, în proporție de peste jumătate, **nu mai sună a doua oară**. Sună direct la concurent.
+
+## De ce rămân apeluri fără răspuns, deși afacerea funcționează bine
+
+Nu e o problemă de organizare proastă. E matematică simplă:
+
+- Recepția/secretara e ocupată cu un client la ghișeu sau la telefon cu altcineva
+- Apelurile vin concentrat dimineața (8:00–10:00) și la prânz — exact când echipa e cea mai ocupată
+- După programul de lucru, în weekend sau de sărbători, telefonul sună în gol
+- Un angajat care răspunde la telefon costă 8.000–12.000 lei/lună, dar nu poate fi disponibil 24/7
+
+Rezultatul: o clinică medie din Chișinău cu 2 linii telefonice pierde, conform estimărilor din sectorul de servicii, **15–30% din apelurile intrate** în orele de vârf, plus aproape tot ce sună în afara programului.
+
+## Ce face, concret, un agent vocal AI
+
+Un agent vocal AI nu e un robot cu meniu "apasă 1 pentru...". Este o voce naturală, în română, care poartă o conversație reală cu apelantul:
+
+### Răspunde instant, 24/7
+Niciun apel nu mai sună în gol — nici la ora 22:00, nici duminică, nici de sărbători.
+
+### Programează clienți direct în calendar
+Agentul întreabă serviciul dorit, verifică disponibilitatea și confirmă o oră, fără să mai fie nevoie ca cineva din echipă să sune înapoi.
+
+### Răspunde la întrebări frecvente
+Program de lucru, adresă, prețuri orientative, dacă acceptă o anumită asigurare sau card — informații pe care altfel le repetă manual recepția de 20 de ori pe zi.
+
+### Transferă apelurile urgente către un om
+Dacă apelantul cere ceva ce depășește scenariul (o urgență medicală, o reclamație, o negociere), agentul transferă imediat apelul către telefonul potrivit din echipă, cu contextul deja rezumat.
+
+### Trimite un rezumat automat după fiecare apel
+Echipa primește pe email sau WhatsApp un rezumat scurt: cine a sunat, ce a cerut, ce programare s-a făcut — fără să mai asculte înregistrări întregi.
+
+## Unde funcționează cel mai bine, în Moldova
+
+- **Clinici și cabinete medicale/stomatologice** — programări fără să ocupe o linie telefonică întreagă dimineața
+- **Service auto** — preluare apeluri pentru programare diagnoză/reparație, inclusiv informații despre piese disponibile
+- **Saloane de înfrumusețare și spa** — confirmare și reprogramare rapidă, fără apeluri ratate seara
+- **Restaurante** — preluare rezervări la telefon, chiar și în orele de vârf din bucătărie
+- **Firme de curierat/mutări** — preluare solicitări de ofertă în afara programului
+
+Agentul se poate conecta și la <a href="/solutions/automatizari-business" class="text-sky-400 hover:text-sky-300 underline">pachetul complet de automatizări pentru business</a> pe care îl construim la TINKA AI, alături de automatizarea altor procese interne (facturare, follow-up clienți, rapoarte).
+
+## Rezultate realiste, pe un exemplu concret
+
+**Clinică stomatologică, Chișinău, 2 medici:**
+- Înainte: aproximativ 20% din apeluri nepreluate în orele de vârf, zero apeluri preluate seara sau weekend
+- După implementare: 100% din apeluri preluate, inclusiv în afara programului
+- Programări noi generate automat din apeluri în afara orelor de lucru: în medie 4-6 pe săptămână
+- Timp economisit la recepție: aproximativ 1,5 ore/zi, redirecționat spre pacienți prezenți fizic la clinică
+
+## Costuri orientative
+
+| Pachet | Preț | Ce include |
+|--------|------|-----------|
+| Starter | 150–250 USD/lună | O linie telefonică, programări simple, program de lucru |
+| Business | 250–450 USD/lună | Integrare calendar/CRM, FAQ personalizat, transfer apeluri urgente |
+| Pro | 450–800 USD/lună | Multi-linie, integrare completă cu sistemul intern, rapoarte lunare |
+
+Pentru comparație, un angajat suplimentar dedicat exclusiv telefonului costă în jur de 10.000 lei/lună, fără acoperire în afara programului și cu concedii, pauze de masă sau zile de boală incluse automat în calcul.
+
+## Ai nevoie de un agent vocal AI dacă:
+
+- Clienții se plâng că nu reușesc să te prindă la telefon
+- Pierzi apeluri constant dimineața sau la prânz, pe orele de vârf
+- Vrei programări și în afara orelor de lucru, fără să ții pe cineva de gardă
+- Ai mai multe locații sau linii telefonice și nu poți acoperi toate simultan
+
+## Cum începi
+
+1. Ne scrii la office@tinka.md cu numărul de telefon actual al afacerii și programul de lucru
+2. Analizăm gratuit volumul de apeluri și scenariile cele mai frecvente
+3. Configurăm agentul cu vocea, informațiile și fluxul de programare potrivite afacerii tale
+4. Agentul preia primele apeluri reale în 7-10 zile lucrătoare
+
+**Sună acum:** +373 68 333 899
+        `,
+      },
+      ru: {
+        title: "Голосовой AI-агент, который отвечает на звонки круглосуточно — сколько клиентов вы теряете из-за пропущенных звонков",
+        description: "Как голосовой AI-агент принимает звонки вашего бизнеса 24/7, записывает клиентов на приём и устраняет пропущенные звонки без найма дополнительного оператора.",
+        content: `
+## Телефон звонил сегодня 6 раз. Вы ответили на 4.
+
+Остальные повесили трубку после 3-4 гудков и позвонили следующему в поисковой выдаче Google. Не потому, что им не понравился ваш бизнес — просто никто не успел взять трубку вовремя.
+
+Для клиники, автосервиса, салона или ресторана в Молдове каждый пропущенный звонок — это клиент, который в более чем половине случаев **больше не перезвонит**. Он звонит прямо конкуренту.
+
+## Почему звонки остаются без ответа, хотя бизнес работает хорошо
+
+Это не проблема плохой организации. Это простая математика:
+
+- Ресепшн/секретарь занята клиентом у стойки или телефонным разговором с кем-то другим
+- Звонки концентрируются утром (8:00–10:00) и в обед — именно когда команда наиболее загружена
+- После рабочего дня, в выходные или праздники телефон звонит впустую
+- Сотрудник, отвечающий на звонки, стоит 8 000–12 000 лей/месяц, но не может быть доступен 24/7
+
+Результат: средняя клиника в Кишинёве с 2 телефонными линиями теряет, по оценкам из сферы услуг, **15–30% входящих звонков** в часы пик, плюс почти всё, что звонит вне рабочего времени.
+
+## Что конкретно делает голосовой AI-агент
+
+Голосовой AI-агент — это не робот с меню «нажмите 1 для...». Это естественный голос на румынском или русском, который ведёт настоящий разговор с позвонившим:
+
+### Отвечает мгновенно, 24/7
+Ни один звонок больше не звонит впустую — ни в 22:00, ни в воскресенье, ни в праздники.
+
+### Записывает клиентов прямо в календарь
+Агент спрашивает нужную услугу, проверяет доступность и подтверждает время — без необходимости перезванивать клиенту.
+
+### Отвечает на частые вопросы
+Часы работы, адрес, ориентировочные цены, принимаете ли вы определённую страховку или карту — информация, которую иначе ресепшн повторяет вручную 20 раз в день.
+
+### Переводит срочные звонки на человека
+Если звонящий просит что-то выходящее за рамки сценария (медицинская срочность, жалоба, переговоры), агент сразу переводит звонок на нужный номер команды, уже с кратким резюме ситуации.
+
+### Отправляет автоматическое резюме после каждого звонка
+Команда получает на email или WhatsApp короткое резюме: кто звонил, что просил, какая запись была сделана — без прослушивания целых записей.
+
+## Где это лучше всего работает в Молдове
+
+- **Клиники и медицинские/стоматологические кабинеты** — запись на приём без занятия телефонной линии всё утро
+- **Автосервисы** — приём звонков для записи на диагностику/ремонт, включая информацию о наличии запчастей
+- **Салоны красоты и спа** — быстрое подтверждение и перенос записи, без пропущенных звонков вечером
+- **Рестораны** — приём бронирований по телефону, даже в часы пик на кухне
+- **Курьерские компании/службы переезда** — приём запросов на расчёт вне рабочего времени
+
+Агент также можно подключить к <a href="/ru/solutions/automatizari-business" class="text-sky-400 hover:text-sky-300 underline">полному пакету бизнес-автоматизации</a>, который мы строим в TINKA AI, вместе с автоматизацией других внутренних процессов (выставление счетов, follow-up с клиентами, отчёты).
+
+## Реальные результаты на конкретном примере
+
+**Стоматологическая клиника, Кишинёв, 2 врача:**
+- До: примерно 20% пропущенных звонков в часы пик, ноль принятых звонков вечером или в выходные
+- После внедрения: 100% принятых звонков, включая нерабочее время
+- Новые записи, созданные автоматически из звонков вне рабочего времени: в среднем 4-6 в неделю
+- Сэкономленное время на ресепшн: примерно 1,5 часа/день, перенаправленное на пациентов, присутствующих физически в клинике
+
+## Ориентировочная стоимость
+
+| Пакет | Цена | Что включает |
+|--------|------|-----------|
+| Starter | 150–250 USD/мес | Одна телефонная линия, простая запись, рабочие часы |
+| Business | 250–450 USD/мес | Интеграция с календарём/CRM, персонализированный FAQ, перевод срочных звонков |
+| Pro | 450–800 USD/мес | Мульти-линия, полная интеграция с внутренней системой, ежемесячные отчёты |
+
+Для сравнения, дополнительный сотрудник, занятый исключительно телефоном, стоит около 10 000 лей/месяц, без покрытия вне рабочего времени и с отпусками, обеденными перерывами или больничными, автоматически включёнными в расчёт.
+
+## Вам нужен голосовой AI-агент, если:
+
+- Клиенты жалуются, что не могут до вас дозвониться
+- Вы постоянно теряете звонки утром или в обед, в часы пик
+- Хотите записи и вне рабочего времени, без дежурного сотрудника
+- У вас несколько локаций или телефонных линий, и вы не успеваете покрыть все одновременно
+
+## Как начать
+
+1. Напишите нам на office@tinka.md с текущим номером телефона бизнеса и рабочим графиком
+2. Мы бесплатно анализируем объём звонков и самые частые сценарии
+3. Настраиваем агента с голосом, информацией и потоком записи, подходящим вашему бизнесу
+4. Агент принимает первые реальные звонки через 7-10 рабочих дней
+
+**Звоните сейчас:** +373 68 333 899
+        `,
+      },
+      en: {
+        title: "AI voice agent that answers your phone 24/7 — how many customers you're losing to missed calls",
+        description: "How an AI voice agent picks up your business calls around the clock, books appointments and eliminates missed calls, without hiring an extra receptionist.",
+        content: `
+## The phone rang 6 times today. You answered 4.
+
+The rest hung up after 3-4 rings and called the next result on Google. Not because they disliked your business — simply because no one picked up in time.
+
+For a clinic, an auto shop, a salon or a restaurant in Moldova, every missed call is a customer who, more than half the time, **never calls back**. They call your competitor instead.
+
+## Why calls go unanswered even when the business is doing fine
+
+It's not a management problem. It's simple math:
+
+- The front desk is busy with a walk-in customer or already on another call
+- Calls cluster in the morning (8:00–10:00) and at lunch — exactly when the team is busiest
+- After hours, on weekends or holidays, the phone just rings into nothing
+- An employee dedicated to answering calls costs 8,000–12,000 MDL/month, but still can't be available 24/7
+
+The result: an average clinic in Chișinău with 2 phone lines loses, by service-industry estimates, **15–30% of incoming calls** during peak hours, plus nearly everything that comes in outside business hours.
+
+## What an AI voice agent actually does
+
+An AI voice agent isn't a robot with a "press 1 for..." menu. It's a natural-sounding voice that holds a real conversation with the caller:
+
+### Answers instantly, 24/7
+No call rings into nothing anymore — not at 10pm, not on a Sunday, not on a holiday.
+
+### Books appointments straight into your calendar
+The agent asks what service is needed, checks availability and confirms a time slot, with no one on the team needing to call back.
+
+### Answers frequently asked questions
+Business hours, address, ballpark prices, whether you accept a certain insurance or card — information the front desk would otherwise repeat manually 20 times a day.
+
+### Transfers urgent calls to a human
+If the caller needs something outside the script (a medical emergency, a complaint, a negotiation), the agent immediately transfers the call to the right person on the team, with the context already summarized.
+
+### Sends an automatic summary after every call
+The team gets a short email or WhatsApp summary: who called, what they asked for, what was booked — without listening to full recordings.
+
+## Where it works best in Moldova
+
+- **Medical and dental clinics** — appointments without tying up a phone line all morning
+- **Auto repair shops** — handling calls to book diagnostics/repairs, including availability of parts
+- **Beauty salons and spas** — quick confirmation and rescheduling, no missed calls in the evening
+- **Restaurants** — taking phone reservations, even during kitchen rush hours
+- **Courier/moving companies** — handling quote requests outside business hours
+
+The agent can also connect to the <a href="/en/solutions/automatizari-business" class="text-sky-400 hover:text-sky-300 underline">full business automation package</a> we build at TINKA AI, alongside automating other internal processes (invoicing, customer follow-up, reporting).
+
+## Realistic results, on a concrete example
+
+**Dental clinic, Chișinău, 2 doctors:**
+- Before: around 20% of calls missed during peak hours, zero calls answered in the evening or on weekends
+- After implementation: 100% of calls answered, including outside business hours
+- New appointments generated automatically from after-hours calls: an average of 4-6 per week
+- Time saved at the front desk: around 1.5 hours/day, redirected to patients physically present at the clinic
+
+## Ballpark pricing
+
+| Package | Price | What's included |
+|--------|------|-----------|
+| Starter | 150–250 USD/month | One phone line, simple bookings, business hours |
+| Business | 250–450 USD/month | Calendar/CRM integration, custom FAQ, urgent call transfer |
+| Pro | 450–800 USD/month | Multi-line, full integration with internal systems, monthly reports |
+
+For comparison, an extra employee dedicated solely to the phone costs around 10,000 MDL/month, with no after-hours coverage and with vacations, lunch breaks or sick days automatically built into the math.
+
+## You need an AI voice agent if:
+
+- Customers complain they can't reach you by phone
+- You consistently lose calls in the morning or at lunch, during peak hours
+- You want bookings outside business hours too, without keeping someone on call
+- You have multiple locations or phone lines and can't cover them all at once
+
+## How to get started
+
+1. Email us at office@tinka.md with your current business phone number and working hours
+2. We'll analyze your call volume and most frequent scenarios for free
+3. We configure the agent with the voice, information and booking flow that fits your business
+4. The agent starts handling real calls within 7-10 business days
+
+**Call now:** +373 68 333 899
+        `,
+      },
+    },
+  },
 ]
 
 export const categories = {
