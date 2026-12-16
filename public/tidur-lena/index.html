@@ -222,7 +222,7 @@ st.mode="wake";
 const save=()=>{try{localStorage.setItem("tinkaSomn",JSON.stringify({lang:st.lang,lat:st.lat,h:st.h,m:st.m,pick:st.pick}))}catch(e){}};
 const $=id=>document.getElementById(id);
 const pad=n=>String(n).padStart(2,"0");
-const fmt=min=>{min=((Math.round(min/5)*5)%1440+1440)%1440;return pad(Math.floor(min/60))+":"+pad(min%60)};
+const fmt=min=>{min=((Math.round(min)%1440)+1440)%1440;return pad(Math.floor(min/60))+":"+pad(min%60)};
 const total=n=>85+96*(n-1);
 const dur=n=>{const t=total(n);return Math.floor(t/60)+"h"+pad(t%60)};
 const nowMin=()=>{const d=new Date();return d.getHours()*60+d.getMinutes()};
@@ -250,7 +250,7 @@ function render(anim){
  $("band").innerHTML=B.map((b,i)=>{const on=i<=p,go=on&&(anim||i>prevP);return `<div class="blk${on?" on":""}"${on?` style="color:${TX[i]}"`:""}>${on?`<i class="f${go?" go":""}" style="background:${C[i]};animation-delay:${anim?i*45:Math.max(0,i-prevP-1)*45}ms"></i>`:""}<span>${b[0]||"●"}</span></div>`}).join("");
  $("latb").textContent=st.lat+"′";
  $("resT").textContent=st.mode==="wake"?t.resWake:t.resNow;
- const order=[0,1,2,3,4,5];
+ const order=[5,4,3,2,1,0];
  const rows=order.map(i=>`<li><button data-i="${i}" aria-pressed="${i===p}"><span class="s">${B[i][0]||'<i class="moon"></i>'}</span><span class="n">${B[i][1]}<span class="d">${dur(i+1)} ${t.sleep}</span></span><span class="t">${ts[i]}</span></button></li>`).join("");
  if(anim||lastMode!==st.mode){$("rows").innerHTML=rows}
  else{$("rows").querySelectorAll("button").forEach(b=>{const i=+b.dataset.i;b.setAttribute("aria-pressed",i===p);b.querySelector(".t").textContent=ts[i];b.querySelector(".d").textContent=dur(i+1)+" "+t.sleep})}
