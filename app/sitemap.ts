@@ -61,6 +61,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.3,
   }
 
+  // /tidur-lena — pagina statica autonoma (calculator de somn), trilingva in
+  // interiorul ei prin JS, fara meniu si fara layout-ul app/[locale] — un
+  // singur URL, la fel ca /app-privacy mai sus.
+  const tidurLenaEntry = {
+    url: `${baseUrl}/tidur-lena`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.5,
+  }
+
   // Fiecare pagina statica exista acum ca URL real si distinct in toate cele
   // 3 limbi (romana fara prefix, engleza/rusa cu /en, /ru) — cate o intrare
   // per limba, cu hreflang catre celelalte variante reale (nu mai e nevoie
@@ -98,5 +108,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   )
 
-  return [...staticEntries, appPrivacyEntry, ...blogEntries, ...serviceEntries]
+  return [...staticEntries, appPrivacyEntry, tidurLenaEntry, ...blogEntries, ...serviceEntries]
 }

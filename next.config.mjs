@@ -95,6 +95,10 @@ const nextConfig = {
         { source: `/solutions/:slug(${serviceSlugs})`, destination: "/ro/solutions/:slug" },
         { source: `/blog/:slug(${blogSlugs})`, destination: "/ro/blog/:slug" },
         ...PAGES.map((page) => ({ source: `/${page}`, destination: `/ro/${page}` })),
+        // /tidur-lena — pagina statica autonoma (public/tidur-lena/index.html),
+        // trilingva in interiorul ei (JS), fara meniu si fara layout-ul
+        // app/[locale] — nu intra deci in lista PAGES de mai sus.
+        { source: "/tidur-lena", destination: "/tidur-lena/index.html" },
       ],
       fallback: [
         { source: "/", destination: "/ro" },
