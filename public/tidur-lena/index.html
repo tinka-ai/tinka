@@ -72,7 +72,8 @@ header .w{display:flex;justify-content:space-between;align-items:center;gap:12px
 .clock{display:flex;align-items:center;gap:6px}
 .unit{display:flex;align-items:center;border:1px solid var(--line);border-radius:16px}
 .unit button{border:0;background:none;width:44px;height:72px;font-size:22px;color:var(--mute)}
-.unit output{font-size:clamp(44px,8vw,64px);font-weight:600;letter-spacing:-.03em;width:1.25em;text-align:center;line-height:1}
+.unit input{font-size:clamp(44px,8vw,64px);font-weight:600;letter-spacing:-.03em;width:1.25em;text-align:center;line-height:1;border:0;background:none;color:inherit;font-family:inherit;padding:0;-moz-appearance:textfield}
+.unit input::-webkit-outer-spin-button,.unit input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .colon{font-size:44px;color:var(--mute);font-weight:500}
 .nowv{font-size:clamp(44px,8vw,64px);font-weight:600;letter-spacing:-.03em;line-height:1}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -102,9 +103,9 @@ header .w{display:flex;justify-content:space-between;align-items:center;gap:12px
    <div style="margin-top:20px" id="wakeF">
     <p class="lbl" data-t="wakeAt">Ora de trezire</p>
     <div class="clock">
-     <div class="unit"><button id="hDn" aria-label="-1 h">−</button><output id="hO">07</output><button id="hUp" aria-label="+1 h">+</button></div>
+     <div class="unit"><button id="hDn" aria-label="-1 h">−</button><input id="hO" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="2" value="07" aria-label="Ora"><button id="hUp" aria-label="+1 h">+</button></div>
      <span class="colon">:</span>
-     <div class="unit"><button id="mDn" aria-label="-5 min">−</button><output id="mO">00</output><button id="mUp" aria-label="+5 min">+</button></div>
+     <div class="unit"><button id="mDn" aria-label="-5 min">−</button><input id="mO" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="2" value="00" aria-label="Minutul"><button id="mUp" aria-label="+5 min">+</button></div>
     </div>
    </div>
    <div style="margin-top:20px" id="nowF" hidden>
@@ -235,7 +236,7 @@ function render(anim){
  document.querySelectorAll("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===st.lang));
  $("tabs").dataset.m=st.mode;$("tWake").setAttribute("aria-selected",st.mode==="wake");$("tNow").setAttribute("aria-selected",st.mode==="now");
  $("wakeF").hidden=st.mode!=="wake";$("nowF").hidden=st.mode!=="now";
- $("hO").textContent=pad(st.h);$("mO").textContent=pad(st.m);
+ if(document.activeElement!==$("hO"))$("hO").value=pad(st.h);if(document.activeElement!==$("mO"))$("mO").value=pad(st.m);
  const n0=nowMin();$("nowV").textContent=pad(Math.floor(n0/60))+":"+pad(n0%60);
  document.querySelectorAll("#lat button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===st.lat));
  const base=st.mode==="wake"?st.h*60+st.m:n0;
@@ -259,6 +260,8 @@ function render(anim){
 const step=(k,d)=>{if(k==="h")st.h=(st.h+d+24)%24;else{let m=st.m+d;if(m>=60){m=0;st.h=(st.h+1)%24}if(m<0){m=55;st.h=(st.h+23)%24}st.m=m}save();blurPulse();render()};
 let hold;const rep=(id,k,d)=>{const b=$(id);b.addEventListener("pointerdown",()=>{step(k,d);hold=setTimeout(function r(){step(k,d);hold=setTimeout(r,90)},420)});["pointerup","pointerleave","pointercancel"].forEach(ev=>b.addEventListener(ev,()=>clearTimeout(hold)));b.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();step(k,d)}})};
 rep("hDn","h",-1);rep("hUp","h",1);rep("mDn","m",-5);rep("mUp","m",5);
+const editUnit=(id,k,max)=>{const el=$(id);el.addEventListener("input",()=>{el.value=el.value.replace(/[^0-9]/g,"").slice(0,2)});el.addEventListener("focus",()=>el.select());const commit=()=>{let v=parseInt(el.value,10);if(isNaN(v))v=st[k];v=Math.max(0,Math.min(max,v));st[k]=v;save();render()};el.addEventListener("blur",commit);el.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();el.blur()}})};
+editUnit("hO","h",23);editUnit("mO","m",59);
 $("langs").onclick=e=>{const b=e.target.closest("button");if(b){st.lang=b.dataset.l;save();render(true)}};
 $("tWake").onclick=()=>{if(st.mode!=="wake"){st.mode="wake";render(true)}};
 $("tNow").onclick=()=>{if(st.mode!=="now"){st.mode="now";render(true)}};
