@@ -257,6 +257,39 @@ export default function PortfolioClient() {
             </div>
           </div>
           </Reveal>
+
+          {/* Tidur Lena — calculator de somn, pagina autonoma /tidur-lena */}
+          <Reveal delay={0.24}>
+          <div className="rounded-2xl border border-amber-500/20 bg-gradient-to-br from-amber-500/5 to-transparent overflow-hidden flex flex-col">
+            <div className="relative aspect-video flex items-center justify-center bg-amber-500/5">
+              <span className="text-6xl" aria-hidden="true">🌙</span>
+            </div>
+            <div className="p-6 flex flex-col gap-4 flex-1">
+              <div className="flex items-start justify-between">
+                <div>
+                  <h3 className="font-bold text-white text-lg">Tidur Lena</h3>
+                  <p className="text-xs text-amber-400 mt-0.5">
+                    <T path="portfolioPage.tidurLenaTag" />
+                  </p>
+                </div>
+                <span className="text-xs rounded-full border border-amber-500/30 bg-amber-500/10 text-amber-400 px-2 py-0.5 shrink-0 ml-2">
+                  <T path="portfolioPage.demoProjectBadge" />
+                </span>
+              </div>
+              <p className="text-sm text-gray-400 flex-1">
+                <T path="portfolioPage.tidurLenaDesc" />
+              </p>
+              <a
+                href="https://tinka.md/tidur-lena"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-center rounded-lg border border-amber-500/30 bg-amber-500/10 text-amber-400 text-sm py-2 hover:bg-amber-500/20 transition-colors"
+              >
+                <T path="portfolioPage.tryProjectBtn" />
+              </a>
+            </div>
+          </div>
+          </Reveal>
         </div>
       </div>
 

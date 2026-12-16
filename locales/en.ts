@@ -766,7 +766,10 @@ export const en = {
     colorXArDesc: "A child colors a paper template, photographs it with a tablet, and the drawing becomes the hero of a 3D game on the big screen — the tablet becomes the controller, everything runs offline, no internet needed.",
     qrGuideTag: "Digital museum guide",
     qrGuideDesc: "Visitors scan a QR code received at the reception desk and get a phone-based tour guide in their chosen language, with a map, audio and descriptions for every exhibit — everything runs locally on the venue's own network, with no internet connection required.",
+    tidurLenaTag: "Sleep calculator",
+    tidurLenaDesc: "Pick your wake-up time or \"going to bed now\", and the app shows the best moment to go to bed or wake up rested, based on sleep cycles — a trilingual (RO/RU/EN) page, live on tinka.md.",
     discussProjectBtn: "Discuss a similar project",
+    tryProjectBtn: "Try the app",
 
     customServicesTitle: "Custom development services",
     onDemandBadge: "On demand",
