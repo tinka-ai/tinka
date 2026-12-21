@@ -4024,6 +4024,286 @@ For comparison, an extra employee dedicated solely to the phone costs around 10,
       },
     },
   },
+
+  // ─────────────────────────────────────────────────────────────────────────
+  // ARTICOL 16
+  // ─────────────────────────────────────────────────────────────────────────
+  {
+    slug: "portal-self-service-clienti-platforma-saas-moldova",
+    date: "2026-12-21",
+    readTime: 7,
+    category: "custom-software",
+    image: "https://pub-bc5d8e0529324fd4a08614212ba4438b.r2.dev/7609a4c7-a840-4328-83d5-066b19eb5c0e.jpg",
+    translations: {
+      ro: {
+        title: "De câte ori pe zi răspunzi la aceeași întrebare? Portalul self-service care scoate clienții din telefonul tău",
+        description: "Cât costă o platformă SaaS cu portal self-service pentru clienți în Moldova în 2026 și cum elimină orele pierdute zilnic cu \"a ajuns comanda?\" sau \"la ce oră sunteți deschiși?\"",
+        content: `
+## Câte din mesajele de azi sunt, de fapt, aceeași întrebare?
+
+"A ajuns comanda mea?" "La ce oră sunteți mâine?" "Mai am ședințe plătite din abonament?" "Unde e factura de luna trecută?"
+
+Dacă recunoști cel puțin două dintre aceste mesaje în WhatsApp-ul sau telefonul firmei tale — de mai multe ori pe zi, de la clienți diferiți — nu ai o problemă de comunicare. Ai o problemă de **lipsă de acces**. Clientul nu are de unde să-și verifice singur informația, așa că te sună pe tine.
+
+Soluția nu e un angajat în plus la telefon. E un **portal self-service**: o mini-platformă unde clientul își vede singur statusul, stocul, programările sau abonamentul — fără să mai aștepte un răspuns de la tine.
+
+## Ce este, de fapt, un portal self-service
+
+Nu vorbim de un site de prezentare cu informații statice. Vorbim de o platformă de tip SaaS, cu cont individual pentru fiecare client, conectată live la datele reale ale afacerii tale.
+
+### Cont client cu status în timp real
+Clientul se loghează și vede exact ce îl interesează: stadiul comenzii, data următoarei programări, câte ședințe mai are din abonament, istoricul facturilor. Fără să te sune.
+
+### Notificări automate la fiecare schimbare
+Când comanda e gata, programarea se apropie sau abonamentul expiră în curând, clientul primește automat email sau SMS — nu mai trebuie să verifice manual, iar tu nu mai trebuie să-i anunți unul câte unul.
+
+### Întrebări frecvente rezolvate automat, 24/7
+Program de lucru, politica de retur, prețuri standard, locații — toate răspunsurile repetitive sunt disponibile oricând, inclusiv noaptea și în weekend, fără să implice un om.
+
+### Acces multi-tenant, marcă albă — dacă vrei să vinzi mai departe
+Dacă afacerea ta deservește alte firme sau francize, portalul poate fi construit multi-tenant: fiecare client al tău primește propriul spațiu, separat și securizat, sub brandul tău. Practic, transformi un sistem intern într-un produs pe care îl poți vinde ca abonament altor afaceri din domeniul tău.
+
+## De ce contează asta în cifre, nu doar în confort
+
+Un angajat part-time dedicat exclusiv răspunsurilor repetitive la telefon sau WhatsApp costă în Moldova, de regulă, în jur de **8.000–12.000 MDL/lună** — fără concedii, pauze de masă sau zile de boală scoase din calcul. Un portal self-service costă o singură dată la construcție, plus o mentenanță minimă, și răspunde non-stop, inclusiv duminică la ora 23:00.
+
+**Beneficii directe, măsurabile:**
+- Reducere de până la 70% a apelurilor și mesajelor repetitive către linia de suport
+- Timp de răspuns pentru client: instant, în loc de ore sau zile
+- Zero informație pierdută între angajați care își predau tura
+- Imagine de brand mult mai profesionistă față de competiția care încă răspunde manual pe WhatsApp
+
+## Cât costă o platformă SaaS self-service în Moldova în 2026
+
+| Tip platformă | Preț estimativ | Potrivit pentru |
+|----------------|----------------|------------------|
+| Portal self-service de bază (cont client + status) | 1.500–3.000 USD | Ateliere, service-uri, cabinete, firme mici cu clienți recurenți |
+| Portal cu plăți online și abonamente recurente | 3.000–6.000 USD | Săli de sport, saloane, firme cu membership sau pachete de servicii |
+| Platformă multi-tenant, marcă albă, vândută mai departe | 6.000–15.000+ USD | Afaceri care vor să revândă accesul ca produs SaaS altor firme |
+| Mentenanță și găzduire (opțional) | 40–120 USD/lună | Toate variantele de mai sus |
+
+## Portal self-service vs. angajat suplimentar pentru suport
+
+| Criteriu | Angajat part-time pentru suport | Portal self-service |
+|----------|----------------------------------|----------------------|
+| Cost lunar | 8.000–12.000 MDL | Doar mentenanță, 40–120 USD |
+| Disponibilitate | Program de lucru, cu pauze | 24/7, inclusiv weekend |
+| Risc de eroare umană | Da — informație greșită, uitare | Minim — date trase direct din sistem |
+| Scalabilitate | Fiecare client nou = mai multă muncă manuală | Mii de clienți, același cost |
+| Poate fi revândut ca produs | Nu | Da, dacă îl construiești multi-tenant |
+
+## Scenariu ilustrativ: un service auto cu 3 mecanici
+
+Exemplul de mai jos e un scenariu ipotetic, nu un client real — arată tipul de impact pe care îl are, de obicei, un portal self-service pentru o afacere cu profilul descris mai jos.
+
+**Înainte (ipotetic):** recepția service-ului primea zilnic 15-20 de telefoane doar cu întrebarea "e gata mașina?", majoritatea în timpul orelor de vârf, când mecanicii aveau nevoie de atenția recepției pentru piese și programări noi.
+
+**După implementarea unui portal self-service, într-un scenariu tipic:**
+- Clienții verifică singuri statusul reparației din contul lor, fără telefon
+- SMS automat trimis exact când mașina e gata de ridicat
+- Recepția rămâne liberă pentru programări noi și situații reale de urgență
+
+## Cum știi dacă afacerea ta are nevoie de un portal self-service
+
+Ia în calcul această soluție dacă:
+
+- Primești zilnic aceleași 3-4 întrebări, de la clienți diferiți, pe telefon sau WhatsApp
+- Ai clienți recurenți (abonamente, programări, comenzi repetate) care vor să știe "unde sunt" în proces
+- Vrei să arăți mai profesionist și mai digitalizat decât concurența din domeniul tău
+- Te gândești să transformi un proces intern într-un produs pe care să-l vinzi mai departe altor afaceri
+
+Dacă recunoști afacerea ta în cel puțin două dintre punctele de mai sus, o <a href="/solutions/platforme-saas" class="text-sky-400 hover:text-sky-300 underline">platformă SaaS construită pe măsura ta</a> elimină problema la rădăcină, nu doar o reduce temporar.
+
+## Cum începi
+
+1. Ne scrii la office@tinka.md cu cele mai frecvente 3-5 întrebări pe care le primești de la clienți
+2. Facem un audit gratuit de 30 de minute și stabilim exact ce trebuie să vadă clientul în portal
+3. Primești o ofertă cu preț fix, nu o estimare vagă
+4. Livrare în 4–8 săptămâni, în funcție de complexitate
+
+**Sună acum:** +373 68 333 899
+        `,
+      },
+      ru: {
+        title: "Сколько раз в день вы отвечаете на один и тот же вопрос? Self-service портал, который избавит ваш телефон от клиентов",
+        description: "Сколько стоит SaaS-платформа с self-service порталом для клиентов в Молдове в 2026 году и как она устраняет часы, теряемые ежедневно на «пришёл ли заказ?» или «во сколько вы открыты?»",
+        content: `
+## Сколько из сегодняшних сообщений — на самом деле один и тот же вопрос?
+
+«Пришёл ли мой заказ?» «Во сколько вы завтра открыты?» «Сколько сеансов у меня осталось по абонементу?» «Где счёт за прошлый месяц?»
+
+Если вы узнаёте хотя бы два из этих сообщений в WhatsApp или на телефоне компании — причём несколько раз в день, от разных клиентов — у вас не проблема с коммуникацией. У вас проблема **отсутствия доступа**. Клиенту негде самостоятельно проверить информацию, поэтому он звонит вам.
+
+Решение — не ещё один сотрудник на телефоне. Это **self-service портал**: мини-платформа, где клиент сам видит статус, остаток, записи или абонемент — не дожидаясь вашего ответа.
+
+## Что на самом деле представляет собой self-service портал
+
+Речь не о сайте-визитке со статичной информацией. Речь о SaaS-платформе с индивидуальным аккаунтом для каждого клиента, подключённой в реальном времени к данным вашего бизнеса.
+
+### Аккаунт клиента со статусом в реальном времени
+Клиент заходит в систему и видит именно то, что ему нужно: статус заказа, дату следующей записи, сколько сеансов осталось по абонементу, историю счетов. Без звонка вам.
+
+### Автоматические уведомления при каждом изменении
+Когда заказ готов, приближается запись или скоро истекает абонемент, клиент автоматически получает email или SMS — не нужно проверять вручную, а вам не нужно оповещать каждого по отдельности.
+
+### Частые вопросы решаются автоматически, 24/7
+Часы работы, политика возврата, стандартные цены, адреса — все повторяющиеся ответы доступны в любое время, включая ночь и выходные, без участия человека.
+
+### Мультитенантный доступ под собственным брендом — если хотите перепродавать
+Если ваш бизнес обслуживает другие компании или франшизы, портал можно построить мультитенантно: каждый ваш клиент получает собственное, отдельное и защищённое пространство под вашим брендом. По сути, вы превращаете внутреннюю систему в продукт, который можно продавать по подписке другим компаниям в вашей нише.
+
+## Почему это важно в цифрах, а не только для удобства
+
+Сотрудник на неполный день, занятый исключительно повторяющимися ответами по телефону или в WhatsApp, обычно стоит в Молдове около **8 000–12 000 MDL/месяц** — без учёта отпусков, обеденных перерывов или больничных. Self-service портал стоит один раз при создании, плюс минимальная поддержка, и отвечает круглосуточно, включая воскресенье в 23:00.
+
+**Прямые, измеримые преимущества:**
+- Снижение до 70% повторяющихся звонков и сообщений в службу поддержки
+- Время ответа клиенту: мгновенно, вместо часов или дней
+- Ноль потерянной информации между сотрудниками при смене
+- Гораздо более профессиональный имидж бренда по сравнению с конкурентами, которые всё ещё отвечают вручную в WhatsApp
+
+## Сколько стоит self-service SaaS-платформа в Молдове в 2026 году
+
+| Тип платформы | Ориентировочная цена | Подходит для |
+|----------------|----------------------|--------------|
+| Базовый self-service портал (аккаунт + статус) | 1 500–3 000 USD | Мастерские, сервисы, кабинеты, небольшие компании с постоянными клиентами |
+| Портал с онлайн-оплатой и регулярными абонементами | 3 000–6 000 USD | Спортзалы, салоны, компании с членством или пакетами услуг |
+| Мультитенантная платформа под брендом, для перепродажи | 6 000–15 000+ USD | Компании, желающие перепродавать доступ как SaaS-продукт другим фирмам |
+| Поддержка и хостинг (опционально) | 40–120 USD/месяц | Все варианты выше |
+
+## Self-service портал против дополнительного сотрудника поддержки
+
+| Критерий | Сотрудник на неполный день | Self-service портал |
+|----------|------------------------------|------------------------|
+| Ежемесячная стоимость | 8 000–12 000 MDL | Только поддержка, 40–120 USD |
+| Доступность | Рабочие часы, с перерывами | 24/7, включая выходные |
+| Риск человеческой ошибки | Да — неверная информация, забывчивость | Минимальный — данные берутся напрямую из системы |
+| Масштабируемость | Каждый новый клиент = больше ручной работы | Тысячи клиентов, та же стоимость |
+| Можно перепродать как продукт | Нет | Да, если построить мультитенантно |
+
+## Иллюстративный сценарий: автосервис с 3 механиками
+
+Пример ниже — гипотетический сценарий, а не реальный клиент. Он показывает, какой эффект обычно даёт self-service портал для бизнеса с описанным ниже профилем.
+
+**До (гипотетически):** ресепшн автосервиса ежедневно принимал 15-20 звонков только с вопросом «готова ли машина?», большинство — в часы пик, когда механикам требовалось внимание ресепшн для заказа деталей и новых записей.
+
+**После внедрения self-service портала, в типичном сценарии:**
+- Клиенты сами проверяют статус ремонта в своём аккаунте, без звонка
+- Автоматическое SMS отправляется ровно тогда, когда машину можно забрать
+- Ресепшн остаётся свободным для новых записей и реальных срочных ситуаций
+
+## Как понять, что вашему бизнесу нужен self-service портал
+
+Стоит рассмотреть такое решение, если:
+
+- Вы ежедневно получаете одни и те же 3-4 вопроса от разных клиентов по телефону или в WhatsApp
+- У вас есть постоянные клиенты (абонементы, записи, повторяющиеся заказы), которые хотят знать «на каком этапе» их запрос
+- Вы хотите выглядеть более профессионально и цифровизированно, чем конкуренты в вашей сфере
+- Вы думаете превратить внутренний процесс в продукт, который можно продать другим компаниям
+
+Если вы узнали свой бизнес хотя бы в двух из перечисленных пунктов, <a href="/ru/solutions/platforme-saas" class="text-sky-400 hover:text-sky-300 underline">SaaS-платформа, построенная под вас</a>, решает проблему в корне, а не просто временно её снижает.
+
+## Как начать
+
+1. Напишите на office@tinka.md с 3-5 самыми частыми вопросами, которые вы получаете от клиентов
+2. Проведём бесплатный аудит за 30 минут и определим, что именно клиент должен видеть в портале
+3. Получите предложение с фиксированной ценой, а не расплывчатой оценкой
+4. Срок реализации: 4–8 недель, в зависимости от сложности
+
+**Звоните сейчас:** +373 68 333 899
+        `,
+      },
+      en: {
+        title: "How many times a day do you answer the same question? The self-service portal that gets clients off your phone",
+        description: "What a SaaS self-service client portal costs in Moldova in 2026, and how it eliminates the hours lost daily to \"has my order arrived?\" or \"what time are you open?\"",
+        content: `
+## How many of today's messages are actually the same question?
+
+"Has my order arrived?" "What time are you open tomorrow?" "How many sessions do I have left on my package?" "Where's last month's invoice?"
+
+If you recognize at least two of these messages on your business's WhatsApp or phone — several times a day, from different customers — you don't have a communication problem. You have an **access problem**. The customer has nowhere to check the information themselves, so they call you instead.
+
+The fix isn't another employee on the phone. It's a **self-service portal**: a mini SaaS platform where the customer can check their own status, stock, appointments or subscription — without waiting for a reply from you.
+
+## What a self-service portal actually is
+
+This isn't a static landing page with general information. It's a SaaS platform with an individual account for every customer, connected live to your business's real data.
+
+### Customer account with real-time status
+The customer logs in and sees exactly what they need: order status, next appointment date, remaining sessions on their package, invoice history. No call to you required.
+
+### Automatic notifications on every change
+When an order is ready, an appointment is approaching, or a subscription is about to expire, the customer gets an automatic email or SMS — no manual checking, and you don't have to notify people one by one.
+
+### Frequently asked questions answered automatically, 24/7
+Business hours, return policy, standard pricing, locations — every repetitive answer is available anytime, including nights and weekends, with no human involved.
+
+### Multi-tenant, white-label access — if you want to resell it
+If your business serves other companies or franchises, the portal can be built multi-tenant: each of your clients gets their own separate, secure space under your brand. In effect, you turn an internal system into a product you can sell as a subscription to other businesses in your industry.
+
+## Why this matters in numbers, not just convenience
+
+A part-time employee dedicated solely to answering repetitive phone or WhatsApp questions typically costs around **8,000–12,000 MDL/month (roughly $450–$670)** in Moldova — before accounting for vacation, lunch breaks or sick days. A self-service portal is a one-time build cost plus minimal maintenance, and it answers around the clock, including Sunday at 11pm.
+
+**Direct, measurable benefits:**
+- Up to a 70% reduction in repetitive calls and messages to your support line
+- Response time for the customer: instant, instead of hours or days
+- Zero information lost between employees handing off a shift
+- A far more professional brand image compared to competitors still replying manually on WhatsApp
+
+## What a self-service SaaS platform costs in Moldova in 2026
+
+| Platform type | Estimated price | Best for |
+|----------------|------------------|----------|
+| Basic self-service portal (account + status) | $1,500–$3,000 | Workshops, service shops, clinics, small businesses with repeat customers |
+| Portal with online payments and recurring subscriptions | $3,000–$6,000 | Gyms, salons, businesses with memberships or service packages |
+| Multi-tenant, white-label platform, resold further | $6,000–$15,000+ | Businesses that want to resell access as a SaaS product to other companies |
+| Maintenance and hosting (optional) | $40–$120/month | All of the above |
+
+## Self-service portal vs. an extra support employee
+
+| Criteria | Part-time support employee | Self-service portal |
+|----------|------------------------------|------------------------|
+| Monthly cost | 8,000–12,000 MDL | Maintenance only, $40–$120 |
+| Availability | Business hours, with breaks | 24/7, including weekends |
+| Risk of human error | Yes — wrong info, forgetfulness | Minimal — data pulled directly from the system |
+| Scalability | Each new customer = more manual work | Thousands of customers, same cost |
+| Can be resold as a product | No | Yes, if built multi-tenant |
+
+## Illustrative scenario: an auto repair shop with 3 mechanics
+
+The example below is a hypothetical scenario, not a real client — it shows the kind of impact a self-service portal typically has for a business with the profile described below.
+
+**Before (hypothetical):** the shop's front desk received 15-20 calls a day just asking "is my car ready?", mostly during peak hours, when mechanics needed the front desk's attention for parts orders and new bookings.
+
+**After implementing a self-service portal, in a typical scenario:**
+- Customers check their repair status themselves from their account, with no phone call
+- An automatic SMS is sent the moment the car is ready for pickup
+- The front desk stays free for new bookings and real urgent situations
+
+## How to know if your business needs a self-service portal
+
+Consider this solution if:
+
+- You get the same 3-4 questions daily, from different customers, by phone or WhatsApp
+- You have repeat customers (subscriptions, appointments, recurring orders) who want to know "where things stand"
+- You want to look more professional and digitalized than competitors in your field
+- You're considering turning an internal process into a product you could sell to other businesses
+
+If you recognize your business in at least two of the points above, a <a href="/en/solutions/platforme-saas" class="text-sky-400 hover:text-sky-300 underline">SaaS platform built around your business</a> fixes the problem at the root, instead of just reducing it temporarily.
+
+## How to get started
+
+1. Email us at office@tinka.md with the 3-5 most frequent questions you get from customers
+2. We run a free 30-minute audit and define exactly what the customer should see in the portal
+3. You get a fixed-price proposal, not a vague estimate
+4. Delivery in 4–8 weeks, depending on complexity
+
+**Call now:** +373 68 333 899
+        `,
+      },
+    },
+  },
 ]
 
 export const categories = {
