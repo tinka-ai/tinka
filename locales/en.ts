@@ -737,7 +737,7 @@ export const en = {
     phone: "+373 68 333 899",
     hours: "Mon–Sun 10:00–22:00",
     legalEntity: "T.I.N.K.A. AI SRL",
-    idno: "IDNO: 10125600048437",
+    idno: "IDNO: 1025600048437",
     legalAddress: "Chișinău, Republic of Moldova",
     privacy: "Privacy Policy",
     terms: "Terms & Conditions",

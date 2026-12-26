@@ -137,7 +137,7 @@ export default async function LocaleRootLayout({
               telephone: "+37368333899",
               email: "office@tinka.md",
               legalName: "T.I.N.K.A. AI SRL",
-              taxID: "10125600048437",
+              taxID: "1025600048437",
               address: {
                 "@type": "PostalAddress",
                 streetAddress: "Chișinău",
@@ -152,9 +152,9 @@ export default async function LocaleRootLayout({
               },
               openingHoursSpecification: {
                 "@type": "OpeningHoursSpecification",
-                dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                opens: "09:00",
-                closes: "18:00",
+                dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                opens: "10:00",
+                closes: "22:00",
               },
               sameAs: [
                 "https://www.facebook.com/tinka.ai",
@@ -193,24 +193,12 @@ export default async function LocaleRootLayout({
           }}
         />
 
-        {/* JSON-LD BreadcrumbList */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: sd.breadcrumbHome,
-                  item: urlFor(locale),
-                },
-              ],
-            }),
-          }}
-        />
+        {/* Fara BreadcrumbList global aici: fiecare pagina (contact, about,
+            portfolio, blog, privacy, terms, solutions, solutions/[service])
+            isi defineste acum propriul BreadcrumbList corect (Acasa > Pagina
+            reala), in page.tsx-ul ei. Un breadcrumb generic cu un singur item
+            "Acasa" pe toate paginile fie dubla, fie inlocuia gresit acele
+            breadcrumb-uri reale. */}
 
         {/* JSON-LD FAQPage — mutat pe homepage (app/[locale]/page.tsx), unde
             continutul e chiar vizibil in accordion. Aici, in layout-ul

@@ -68,6 +68,49 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
-export default function Page() {
-  return <BlogClient />
+const BREADCRUMB_LABEL: Record<Locale, { home: string; blog: string }> = {
+  ro: { home: "Acasă", blog: "Blog" },
+  en: { home: "Home", blog: "Blog" },
+  ru: { home: "Главная", blog: "Блог" },
+}
+
+function BlogJSONLD({ locale }: { locale: Locale }) {
+  const m = META[locale]
+  const url = urlFor(locale, "/blog")
+  const bc = BREADCRUMB_LABEL[locale]
+  const data = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: bc.home, item: urlFor(locale, "") || urlFor(locale, "/") },
+          { "@type": "ListItem", position: 2, name: bc.blog, item: url },
+        ],
+      },
+      {
+        "@type": "CollectionPage",
+        name: m.title,
+        description: m.description,
+        url,
+        inLanguage: locale,
+        isPartOf: { "@type": "WebSite", name: "TINKA AI", url: "https://tinka.md" },
+      },
+    ],
+  }
+
+  return (
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
+  )
+}
+
+export default async function Page({ params }: Props) {
+  const { locale: raw } = await params
+  const locale = (LOCALES.includes(raw as Locale) ? raw : "ro") as Locale
+  return (
+    <>
+      <BlogJSONLD locale={locale} />
+      <BlogClient />
+    </>
+  )
 }

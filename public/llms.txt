@@ -18,7 +18,7 @@
 
 - **Nume:** TINKA AI (T.I.N.K.A. AI SRL)
 - **Locație:** Chișinău, Republica Moldova
-- **Website:** https://tinka.md
+- **Website:** [tinka.md](https://tinka.md)
 - **Email:** office@tinka.md
 - **Telefon:** +373 68 333 899
 - **Zona de activitate:** Republica Moldova, cu servicii remote pentru Europa de Est
@@ -33,7 +33,7 @@
 
 ## Produse SaaS proprii
 
-- **TinkaBook** (tinkaweb.md) — sistem de programări online pentru saloane de frumusețe, cabinete medicale și liber-profesioniști din Moldova, dezvoltat inițial ca soluție personalizată și transformat în produs SaaS
+- [TinkaBook](https://tinkaweb.md) — sistem de programări online pentru saloane de frumusețe, cabinete medicale și liber-profesioniști din Moldova, dezvoltat inițial ca soluție personalizată și transformat în produs SaaS
 
 ## Limbi disponibile
 
@@ -43,22 +43,22 @@ rusă (prefix /ru, ex. tinka.md/ru/about).
 
 ## Pagini de servicii (fiecare cu conținut dedicat)
 
-- Chatbot AI: https://tinka.md/solutions/chatbot-ai
-- Software Personalizat: https://tinka.md/solutions/software-personalizat
-- Website-uri cu AI: https://tinka.md/solutions/website-uri
-- Platforme SaaS & Booking: https://tinka.md/solutions/platforme-saas
-- Automatizări Business: https://tinka.md/solutions/automatizari-business
-- Conținut AI, Dublaj & Avatare: https://tinka.md/solutions/continut-ai-dublaj-avatare
-- Platforme E-learning: https://tinka.md/solutions/elearning
-- Consultanță Digitală: https://tinka.md/solutions/consultanta-digitala
-- Automatizare Social Media (Facebook & Instagram): https://tinka.md/solutions/automatizare-social-media
+- [Chatbot AI](https://tinka.md/solutions/chatbot-ai)
+- [Software Personalizat](https://tinka.md/solutions/software-personalizat)
+- [Website-uri cu AI](https://tinka.md/solutions/website-uri)
+- [Platforme SaaS & Booking](https://tinka.md/solutions/platforme-saas)
+- [Automatizări Business](https://tinka.md/solutions/automatizari-business)
+- [Conținut AI, Dublaj & Avatare](https://tinka.md/solutions/continut-ai-dublaj-avatare)
+- [Platforme E-learning](https://tinka.md/solutions/elearning)
+- [Consultanță Digitală](https://tinka.md/solutions/consultanta-digitala)
+- [Automatizare Social Media (Facebook & Instagram)](https://tinka.md/solutions/automatizare-social-media)
 
 ## Linkuri utile
 
-- Toate soluțiile: https://tinka.md/solutions
-- Blog (articole despre software, AI și digitalizare în Moldova): https://tinka.md/blog
-- Portofoliu: https://tinka.md/portfolio
-- Despre: https://tinka.md/about
-- Contact: https://tinka.md/contact
-- Termeni: https://tinka.md/terms
-- Confidențialitate: https://tinka.md/privacy
+- [Toate soluțiile](https://tinka.md/solutions)
+- [Blog](https://tinka.md/blog): articole despre software, AI și digitalizare în Moldova
+- [Portofoliu](https://tinka.md/portfolio)
+- [Despre](https://tinka.md/about)
+- [Contact](https://tinka.md/contact)
+- [Termeni](https://tinka.md/terms)
+- [Confidențialitate](https://tinka.md/privacy)

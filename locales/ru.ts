@@ -713,7 +713,7 @@ export const ru = {
     phone: "+373 68 333 899",
     hours: "Пн–Вс 10:00–22:00",
     legalEntity: "T.I.N.K.A. AI SRL",
-    idno: "IDNO: 10125600048437",
+    idno: "IDNO: 1025600048437",
     legalAddress: "Кишинёв, Республика Молдова",
     privacy: "Политика конфиденциальности",
     terms: "Условия использования",

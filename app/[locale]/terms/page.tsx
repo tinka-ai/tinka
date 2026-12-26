@@ -69,16 +69,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
+const BREADCRUMB_LABEL: Record<Locale, { home: string; terms: string }> = {
+  ro: { home: "Acasă", terms: "Termeni și Condiții" },
+  en: { home: "Home", terms: "Terms and Conditions" },
+  ru: { home: "Главная", terms: "Условия использования" },
+}
+
 function TermsJSONLD({ locale }: { locale: Locale }) {
   const m = META[locale]
+  const url = urlFor(locale, "/terms")
+  const bc = BREADCRUMB_LABEL[locale]
   const data = {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    name: m.title,
-    url: urlFor(locale, "/terms"),
-    inLanguage: locale,
-    isPartOf: { "@type": "WebSite", name: "TINKA AI", url: "https://tinka.md" },
-    publisher: { "@id": "https://tinka.md/#business" },
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: bc.home, item: urlFor(locale, "") || urlFor(locale, "/") },
+          { "@type": "ListItem", position: 2, name: bc.terms, item: url },
+        ],
+      },
+      {
+        "@type": "WebPage",
+        name: m.title,
+        url,
+        inLanguage: locale,
+        isPartOf: { "@type": "WebSite", name: "TINKA AI", url: "https://tinka.md" },
+        publisher: { "@id": "https://tinka.md/#business" },
+      },
+    ],
   }
 
   return (

@@ -73,21 +73,40 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
+const BREADCRUMB_LABEL: Record<Locale, { home: string; faq: string }> = {
+  ro: { home: "Acasă", faq: "Întrebări frecvente" },
+  en: { home: "Home", faq: "FAQ" },
+  ru: { home: "Главная", faq: "Частые вопросы" },
+}
+
 // Schema FAQPage construita din exact aceleasi 8 intrebari/raspunsuri
 // (dict.faq.question1..question8) care sunt randate vizibil mai jos de
 // FaqClient, ca schema sa corespunda mereu cu ce se vede pe pagina.
 function FaqJSONLD({ locale }: { locale: Locale }) {
   const dict = DICTS[locale]
   const questions = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => (dict.faq as any)[`question${n}`] as { q: string; a: string })
+  const url = urlFor(locale, "/faq")
+  const bc = BREADCRUMB_LABEL[locale]
 
   const data = {
     "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: questions.map(({ q, a }) => ({
-      "@type": "Question",
-      name: q,
-      acceptedAnswer: { "@type": "Answer", text: a },
-    })),
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: bc.home, item: urlFor(locale, "") || urlFor(locale, "/") },
+          { "@type": "ListItem", position: 2, name: bc.faq, item: url },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: questions.map(({ q, a }) => ({
+          "@type": "Question",
+          name: q,
+          acceptedAnswer: { "@type": "Answer", text: a },
+        })),
+      },
+    ],
   }
 
   return (

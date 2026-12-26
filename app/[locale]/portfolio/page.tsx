@@ -74,16 +74,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+const BREADCRUMB_LABEL: Record<Locale, { home: string; portfolio: string }> = {
+  ro: { home: "Acasă", portfolio: "Portofoliu" },
+  en: { home: "Home", portfolio: "Portfolio" },
+  ru: { home: "Главная", portfolio: "Портфолио" },
+};
+
 function PortfolioJSONLD({ locale }: { locale: Locale }) {
   const m = META[locale];
+  const url = urlFor(locale, "/portfolio");
+  const bc = BREADCRUMB_LABEL[locale];
   const data = {
     "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    url: urlFor(locale, "/portfolio"),
-    name: m.ogTitle,
-    description: m.description,
-    inLanguage: locale,
-    isPartOf: { "@type": "WebSite", name: "TINKA AI", url: "https://tinka.md" },
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: bc.home, item: urlFor(locale, "") || urlFor(locale, "/") },
+          { "@type": "ListItem", position: 2, name: bc.portfolio, item: url },
+        ],
+      },
+      {
+        "@type": "CollectionPage",
+        url,
+        name: m.ogTitle,
+        description: m.description,
+        inLanguage: locale,
+        isPartOf: { "@type": "WebSite", name: "TINKA AI", url: "https://tinka.md" },
+      },
+    ],
   };
 
   return (

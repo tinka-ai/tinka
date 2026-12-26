@@ -65,6 +65,29 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
+const BREADCRUMB_LABEL: Record<Locale, { home: string; solutions: string }> = {
+  ro: { home: "Acasă", solutions: "Soluții" },
+  en: { home: "Home", solutions: "Solutions" },
+  ru: { home: "Главная", solutions: "Решения" },
+}
+
+function SolutionsBreadcrumbJSONLD({ locale }: { locale: Locale }) {
+  const url = urlFor(locale, "/solutions")
+  const bc = BREADCRUMB_LABEL[locale]
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: bc.home, item: urlFor(locale, "") || urlFor(locale, "/") },
+      { "@type": "ListItem", position: 2, name: bc.solutions, item: url },
+    ],
+  }
+
+  return (
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
+  )
+}
+
 function SolutionsJSONLD({ locale }: { locale: Locale }) {
   const url = urlFor(locale, "/solutions")
   const dict = DICTS[locale] ?? DICTS.ro
@@ -100,6 +123,7 @@ export default async function SolutionsPage({ params }: Props) {
   const locale = (LOCALES.includes(raw as Locale) ? raw : "ro") as Locale
   return (
     <>
+      <SolutionsBreadcrumbJSONLD locale={locale} />
       <SolutionsJSONLD locale={locale} />
       <SolutionsClient />
     </>

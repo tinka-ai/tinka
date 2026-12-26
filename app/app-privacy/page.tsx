@@ -424,7 +424,7 @@ export default function AppPrivacyPage() {
 
           <div className="mt-4 rounded-lg border border-border p-4 text-sm text-muted-foreground">
             <p>
-              Legal: T.I.N.K.A. AI SRL · IDNO 10125600048437 · Chișinău, Republica Moldova ·{" "}
+              Legal: T.I.N.K.A. AI SRL · IDNO 1025600048437 · Chișinău, Republica Moldova ·{" "}
               <a href="mailto:office@tinka.md" className="text-info hover:underline">
                 office@tinka.md
               </a>
