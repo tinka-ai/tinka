@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: Date
   }[] = [
     // ── Core pages ────────────────────────────────────────────
-    { path: "",             priority: 1.0, changeFrequency: "weekly",  lastModified: new Date("2026-09-24") },
+    { path: "",             priority: 1.0, changeFrequency: "weekly",  lastModified: new Date("2026-12-26") },
     { path: "/solutions",   priority: 0.9, changeFrequency: "monthly", lastModified: new Date("2026-09-24") },
     { path: "/about",       priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-11-12") },
     { path: "/contact",     priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-09-24") },

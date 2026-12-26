@@ -212,21 +212,12 @@ export default async function LocaleRootLayout({
           }}
         />
 
-        {/* JSON-LD FAQPage — citit de Google și AI-uri (ChatGPT, Perplexity, Gemini) */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              mainEntity: sd.faq.map(({ q, a }) => ({
-                "@type": "Question",
-                name: q,
-                acceptedAnswer: { "@type": "Answer", text: a },
-              })),
-            }),
-          }}
-        />
+        {/* JSON-LD FAQPage — mutat pe homepage (app/[locale]/page.tsx), unde
+            continutul e chiar vizibil in accordion. Aici, in layout-ul
+            partajat de toate paginile, randarea acelorasi 11 intrebari
+            despre TINKA AI pe pagini fara acel continut vizibil (contact,
+            blog, servicii etc.) incalca cerinta Google de a marca doar date
+            structurate care corespund continutului afisat. */}
 
         {/* Google Analytics (GA4) — tinka.md, stream "TINKA AI" */}
         <Script

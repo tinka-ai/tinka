@@ -24,6 +24,8 @@ import T from "@/components/T";
 import AiPortraitHero from "@/components/sections/AiPortraitHero";
 import { Reveal } from "@/components/ui/reveal";
 import { TRANSCRIBER_ENABLED } from "@/lib/featureFlags";
+import { useLocale } from "@/contexts/locale-context";
+import { getStructuredData } from "./structured-data";
 
 const EASE_OUT = [0.23, 1, 0.32, 1] as const;
 
@@ -41,6 +43,8 @@ const TinkaTranscriberSection = dynamic(
 export default function Page() {
   const fx =
     "transition-shadow duration-300 ease-out hover:shadow-[0_0_0_1px_rgba(56,189,248,0.35),0_0_28px_6px_rgba(168,85,247,0.25)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400/70 rounded-md";
+  const { locale } = useLocale();
+  const sd = getStructuredData(locale);
 
   return (
     <>
@@ -78,7 +82,9 @@ export default function Page() {
         {/* TINKA TRANSCRIBER – lazy loading (ascuns temporar, vezi lib/featureFlags.ts) */}
         {TRANSCRIBER_ENABLED && <TinkaTranscriberSection fx={fx} />}
 
-        {/* FAQ */}
+        {/* FAQ — continutul (sd.faq) e sursa unica si pentru accordion-ul
+            vizibil de mai jos si pentru FAQPage JSON-LD, ca schema sa
+            corespunda mereu exact cu ce se vede pe pagina. */}
         <section id="faq" className="py-12 sm:py-16 border-b border-white/5">
           <div className="mx-auto max-w-4xl px-4 sm:px-6">
             <Reveal>
@@ -87,23 +93,33 @@ export default function Page() {
               </h3>
 
               <Accordion type="single" collapsible className="mt-6">
-                <AccordionItem value="f1" className={`border-b border-white/10 ${fx}`}>
-                  <AccordionTrigger><T path="contact.faq.question1.q" /></AccordionTrigger>
-                  <AccordionContent className="text-gray-300">
-                    <T path="contact.faq.question1.a" />
-                  </AccordionContent>
-                </AccordionItem>
-
-                <AccordionItem value="f2" className={`border-b border-white/10 ${fx}`}>
-                  <AccordionTrigger><T path="contact.faq.question2.q" /></AccordionTrigger>
-                  <AccordionContent className="text-gray-300">
-                    <T path="contact.faq.question2.a" />
-                  </AccordionContent>
-                </AccordionItem>
+                {sd.faq.map((item, i) => (
+                  <AccordionItem key={i} value={`f${i}`} className={`border-b border-white/10 ${fx}`}>
+                    <AccordionTrigger>{item.q}</AccordionTrigger>
+                    <AccordionContent className="text-gray-300">
+                      {item.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
               </Accordion>
             </Reveal>
           </div>
         </section>
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: sd.faq.map(({ q, a }) => ({
+                "@type": "Question",
+                name: q,
+                acceptedAnswer: { "@type": "Answer", text: a },
+              })),
+            }),
+          }}
+        />
 
       </main>
 

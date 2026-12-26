@@ -716,14 +716,6 @@ export const en = {
   contact: {
     faq: {
       title: "Frequently Asked Questions",
-      question1: {
-        q: "How fast do you reply?",
-        a: "We usually answer within 30–60 minutes.",
-      },
-      question2: {
-        q: "Do you offer a demo?",
-        a: "Yes, we can show live demos in Zoom.",
-      },
     },
   },
 

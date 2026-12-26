@@ -582,14 +582,6 @@ export const ro = {
   contact: {
     faq: {
       title: "Întrebări Frecvente",
-      question1: {
-        q: "Cât de rapid răspundeți?",
-        a: "De obicei răspundem în 30–60 minute în timpul programului de lucru.",
-      },
-      question2: {
-        q: "Oferiți o demonstrație?",
-        a: "Da, putem arăta un demo live pentru orice soluție într-un apel Zoom.",
-      },
     },
   },
 
