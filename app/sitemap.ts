@@ -24,31 +24,36 @@ function alternatesFor(path: string) {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date()
-
+  // lastModified per pagina statica = data reala a ultimei modificari de
+  // continut vizibil (verificata din `git log` pe fisierul care randeaza
+  // continutul paginii respective), NU data build-ului. Google trateaza cu
+  // scepticism un lastmod care se schimba la fiecare deploy indiferent daca
+  // pagina chiar s-a schimbat. Actualizeaza manual data de mai jos DOAR cand
+  // continutul vizibil al paginii respective chiar se modifica.
   const staticPages: {
     path: string
     priority: number
     changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"]
+    lastModified: Date
   }[] = [
     // ── Core pages ────────────────────────────────────────────
-    { path: "",             priority: 1.0, changeFrequency: "weekly"  },
-    { path: "/solutions",   priority: 0.9, changeFrequency: "monthly" },
-    { path: "/about",       priority: 0.8, changeFrequency: "monthly" },
-    { path: "/contact",     priority: 0.8, changeFrequency: "monthly" },
-    { path: "/portfolio",   priority: 0.8, changeFrequency: "monthly" },
-    { path: "/case-studies",priority: 0.8, changeFrequency: "monthly" },
-    { path: "/blog",        priority: 0.9, changeFrequency: "weekly"  },
+    { path: "",             priority: 1.0, changeFrequency: "weekly",  lastModified: new Date("2026-09-24") },
+    { path: "/solutions",   priority: 0.9, changeFrequency: "monthly", lastModified: new Date("2026-09-24") },
+    { path: "/about",       priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-11-12") },
+    { path: "/contact",     priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-09-24") },
+    { path: "/portfolio",   priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-12-16") },
+    { path: "/case-studies",priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-11-12") },
+    { path: "/blog",        priority: 0.9, changeFrequency: "weekly",  lastModified: new Date("2026-09-24") },
 
     // ── Tinkora — produse (ascunse temporar din sitemap cât timp TRANSCRIBER_ENABLED === false) ──
     ...(TRANSCRIBER_ENABLED ? [
-      { path: "/download",    priority: 0.9, changeFrequency: "weekly"  } as const,
-      { path: "/cumparare",   priority: 0.9, changeFrequency: "monthly" } as const,
+      { path: "/download",    priority: 0.9, changeFrequency: "weekly",  lastModified: new Date("2026-09-24") } as const,
+      { path: "/cumparare",   priority: 0.9, changeFrequency: "monthly", lastModified: new Date("2026-09-24") } as const,
     ] : []),
 
     // ── Legal ─────────────────────────────────────────────────
-    { path: "/privacy",     priority: 0.4, changeFrequency: "yearly"  },
-    { path: "/terms",       priority: 0.4, changeFrequency: "yearly"  },
+    { path: "/privacy",     priority: 0.4, changeFrequency: "yearly",  lastModified: new Date("2026-09-24") },
+    { path: "/terms",       priority: 0.4, changeFrequency: "yearly",  lastModified: new Date("2026-09-24") },
   ]
 
   // /app-privacy traieste in afara arborelui [locale] (document de
@@ -56,7 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // intrare in sitemap, nu una per limba ca restul paginilor statice.
   const appPrivacyEntry = {
     url: `${baseUrl}/app-privacy`,
-    lastModified: now,
+    lastModified: new Date("2026-12-20"),
     changeFrequency: "yearly" as const,
     priority: 0.3,
   }
@@ -66,7 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // singur URL, la fel ca /app-privacy mai sus.
   const tidurLenaEntry = {
     url: `${baseUrl}/tidur-lena`,
-    lastModified: now,
+    lastModified: new Date("2026-12-26"),
     changeFrequency: "monthly" as const,
     priority: 0.5,
   }
@@ -76,10 +81,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // per limba, cu hreflang catre celelalte variante reale (nu mai e nevoie
   // de comentariul defensiv anterior, care evita exact aceasta situatie cat
   // timp nu existau rute distincte pentru en/ru).
-  const staticEntries = staticPages.flatMap(({ path, priority, changeFrequency }) =>
+  const staticEntries = staticPages.flatMap(({ path, priority, changeFrequency, lastModified }) =>
     LOCALES.map((locale) => ({
       url: urlFor(locale, path),
-      lastModified: now,
+      lastModified,
       changeFrequency,
       priority,
       alternates: alternatesFor(path),
@@ -98,10 +103,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Cele 9 pagini dedicate de servicii (/solutions/<slug>) — vezi
   // app/[locale]/solutions/services-data.ts pentru sursa unica a slug-urilor.
+  // lastModified = data ultimei modificari a template-ului de pagina de
+  // serviciu (app/[locale]/solutions/[service]/page.tsx); actualizeaz-o cand
+  // template-ul sau datele de serviciu chiar se schimba.
   const serviceEntries = SERVICE_SLUGS.flatMap((slug) =>
     LOCALES.map((locale) => ({
       url: urlFor(locale, `/solutions/${slug}`),
-      lastModified: now,
+      lastModified: new Date("2026-10-02"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
       alternates: alternatesFor(`/solutions/${slug}`),
