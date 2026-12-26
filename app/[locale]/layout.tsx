@@ -159,6 +159,7 @@ export default async function LocaleRootLayout({
               sameAs: [
                 "https://www.facebook.com/tinka.ai",
                 "https://www.instagram.com/tinka.ai",
+                "https://clutch.co/profile/tinka-ai",
               ],
               priceRange: "$$",
               areaServed: {
