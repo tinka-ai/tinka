@@ -109,7 +109,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const serviceEntries = SERVICE_SLUGS.flatMap((slug) =>
     LOCALES.map((locale) => ({
       url: urlFor(locale, `/solutions/${slug}`),
-      lastModified: new Date("2026-10-02"),
+      lastModified: new Date("2026-12-26"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
       alternates: alternatesFor(`/solutions/${slug}`),

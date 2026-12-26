@@ -14,6 +14,7 @@ type ServiceData = {
   features?: { title: string; list: string[] }
   pricing?: { title: string; from: string; detail: string; note: string }
   cta?: { primary: string; secondary?: string }
+  faq?: { title: string; items: { q: string; a: string }[] }
 }
 
 /**
@@ -28,12 +29,14 @@ export default function ServiceDetail({
   color,
   borderColor,
   backLabel,
+  suffix,
 }: {
   data: ServiceData
   icon: LucideIcon
   color: string
   borderColor: string
   backLabel: string
+  suffix: string
 }) {
   return (
     <div className="min-h-screen bg-background">
@@ -50,7 +53,7 @@ export default function ServiceDetail({
               </div>
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-foreground text-balance leading-tight">
-              {data.title}
+              {data.title} {suffix}
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
               {data.subtitle}
@@ -140,6 +143,20 @@ export default function ServiceDetail({
                 </div>
               </CardContent>
             </Card>
+          )}
+
+          {data.faq && (
+            <div className="space-y-4 pt-4">
+              <h2 className="text-xl font-bold text-foreground">{data.faq.title}</h2>
+              <div className="space-y-4">
+                {data.faq.items.map((item, i) => (
+                  <div key={i}>
+                    <h3 className="font-semibold text-foreground">{item.q}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{item.a}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
           )}
 
           {data.cta && (

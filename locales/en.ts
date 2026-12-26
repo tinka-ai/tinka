@@ -54,7 +54,7 @@ export const en = {
 
     chatbots: {
       title: "Smart AI Chatbots",
-      subtitle: "24/7 automated support that responds instantly",
+      subtitle: "AI chatbot for businesses in Moldova — instant 24/7 support that convinces customers to buy",
 
       problem: {
         title: "Problem",
@@ -65,7 +65,7 @@ export const en = {
       whereApplies: {
         title: "Where it applies",
         description:
-          "E-commerce, SaaS, beauty services, consulting, logistics, hospitality.",
+          "Perfect for online shops, salons, clinics, professional services and any business in Chișinău or across Moldova that gets repetitive questions.",
         tags: [
           "E-commerce",
           "Customer support",
@@ -78,7 +78,33 @@ export const en = {
       example: {
         title: "Example",
         description:
-          "A shop implements an AI chatbot handling 150+ conversations/day. Response time drops from 4 hours to 30 seconds; sales increase by 28%.",
+          "An online shop in Chișinău implements an AI chatbot handling 150+ conversations/day. Response time drops from 4 hours to 30 seconds; sales increase by 28%.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about AI chatbots",
+        items: [
+          {
+            q: "How much does an AI chatbot cost for a business in Moldova?",
+            a: "Setup and configuration start from €400, trained on your business's real information; optional maintenance starts from €30/month. The final price depends on channels (WhatsApp, Messenger, website) and complexity.",
+          },
+          {
+            q: "Does the chatbot reply in Romanian and Russian?",
+            a: "Yes — our AI chatbots can reply in Romanian, Russian or English, depending on your customers' languages.",
+          },
+          {
+            q: "Which channels can the chatbot work on?",
+            a: "It integrates with your website, WhatsApp and Messenger, and can handle multiple conversations at once, around the clock.",
+          },
+          {
+            q: "How long does it take to set up an AI chatbot?",
+            a: "A standard setup, trained on your business information (products, prices, schedule), usually takes 1 to 3 weeks, depending on complexity and the channels you choose.",
+          },
+          {
+            q: "Can the chatbot take orders, or only answer questions?",
+            a: "It can qualify leads or route orders to your team, and for complex cases it automatically hands the conversation off to a human operator.",
+          },
+        ],
       },
 
       features: {

@@ -115,6 +115,13 @@ function ServiceJSONLD({ locale, slug, data }: { locale: Locale; slug: string; d
         provider: { "@id": "https://tinka.md/#business" },
         areaServed: { "@type": "Country", name: "Republica Moldova" },
       },
+      // Fara FAQPage aici: [locale]/layout.tsx injecteaza deja un FAQPage
+      // generic pe toate paginile (problema semnalata separat in audit — nu
+      // se repara aici ca sa nu amestecam doua schimbari). Un al doilea
+      // FAQPage pe aceeasi pagina ar crea conflict/ambiguitate pentru Google.
+      // FAQ-ul de mai jos ramane ca text vizibil (util oricum pentru
+      // cititori si pentru motoarele AI care citesc continutul randat, nu
+      // doar JSON-LD) pana cand FAQPage-ul global e restructurat per-pagina.
     ],
   }
 
@@ -141,6 +148,7 @@ export default async function ServicePage({ params }: Props) {
         color={service.color}
         borderColor={service.borderColor}
         backLabel={BACK_LABEL[locale]}
+        suffix={SUFFIX[locale]}
       />
     </>
   )

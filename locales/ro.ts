@@ -55,7 +55,7 @@ export const ro = {
     chatbots: {
       title: "Chatbot-uri AI inteligente",
       subtitle:
-        "Asistență automată 24/7 care răspunde instant și convinge clienții să cumpere",
+        "Chatbot AI pentru afaceri din Moldova — răspunde instant, 24/7, și convinge clienții să cumpere",
 
       problem: {
         title: "Problemă",
@@ -66,7 +66,7 @@ export const ro = {
       whereApplies: {
         title: "Unde se aplică",
         description:
-          "Perfecte pentru magazine online, SaaS, servicii profesionale și orice business care primește întrebări repetitive.",
+          "Perfecte pentru magazine online, saloane, clinici, servicii profesionale și orice business din Chișinău sau din toată Moldova care primește întrebări repetitive.",
         tags: [
           "E-commerce",
           "Suport clienți",
@@ -79,7 +79,33 @@ export const ro = {
       example: {
         title: "Exemplu",
         description:
-          "Un magazin online implementează chatbot AI care gestionează 150+ conversații/zi automat. Rezultat: timpul de răspuns scade de la 4 ore la 30 secunde.",
+          "Un magazin online din Chișinău implementează chatbot AI care gestionează 150+ conversații/zi automat. Rezultat: timpul de răspuns scade de la 4 ore la 30 secunde.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre chatbot AI",
+        items: [
+          {
+            q: "Cât costă un chatbot AI pentru o afacere din Moldova?",
+            a: "Instalarea și configurarea pornesc de la 400 €, antrenat pe informațiile reale ale afacerii tale; mentenanța opțională începe de la 30 €/lună. Prețul final depinde de canale (WhatsApp, Messenger, website) și complexitate.",
+          },
+          {
+            q: "Chatbot-ul răspunde în română și rusă?",
+            a: "Da — chatbot-urile AI pe care le construim pot răspunde în română, rusă sau engleză, în funcție de limbile clienților afacerii tale.",
+          },
+          {
+            q: "Pe ce canale poate funcționa chatbot-ul?",
+            a: "Se integrează pe website, WhatsApp și Messenger, și poate prelua simultan mai multe conversații, non-stop.",
+          },
+          {
+            q: "Cât durează implementarea unui chatbot AI?",
+            a: "O implementare standard, antrenată pe informațiile afacerii tale (produse, prețuri, program), durează de obicei între 1 și 3 săptămâni, în funcție de complexitate și de canalele alese.",
+          },
+          {
+            q: "Chatbot-ul poate prelua și comenzi, sau doar răspunde la întrebări?",
+            a: "Poate califica lead-uri sau direcționa comenzi către echipa ta, iar pentru cazurile complexe transferă automat conversația către un operator uman.",
+          },
+        ],
       },
 
       features: {
