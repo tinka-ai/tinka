@@ -1011,7 +1011,13 @@ export default function AiPortraitHero() {
           width: 100%;
           height: 100%;
           border-radius: 28px;
-          background: radial-gradient(ellipse 80% 65% at 50% 40%, #171526 0%, #0d0e17 70%);
+          /* Shows through the canvas (rendered transparent) until the WebGL
+             scene paints its first frame, so the panel reads as "the glowing
+             sphere" from the very first paint instead of a flat dark box. */
+          background:
+            radial-gradient(circle at 50% 46%, #ff9a5633 0%, transparent 32%),
+            radial-gradient(circle at 50% 46%, #8b8ef540 0%, transparent 46%),
+            radial-gradient(ellipse 80% 65% at 50% 40%, #171526 0%, #0d0e17 70%);
           border: 1px solid var(--panel-line);
           overflow: hidden;
         }
