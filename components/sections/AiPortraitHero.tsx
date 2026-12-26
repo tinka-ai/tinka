@@ -1051,8 +1051,7 @@ export default function AiPortraitHero() {
           width: 4.4rem;
           padding: .55rem .3rem .5rem;
           border-radius: 14px;
-          background: linear-gradient(180deg, #171a2acc 0%, #10121dcc 100%);
-          backdrop-filter: blur(7px);
+          background: linear-gradient(180deg, #171a2af2 0%, #10121df2 100%);
           border: 1px solid var(--panel-line);
           box-shadow: 0 0 0 1px #ffffff08 inset, 0 8px 20px -10px #000000aa;
           pointer-events: auto;
