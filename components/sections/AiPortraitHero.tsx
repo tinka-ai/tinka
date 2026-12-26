@@ -638,16 +638,40 @@ export default function AiPortraitHero() {
     const worldPos = new THREE.Vector3();
     let panelRect = panel.getBoundingClientRect();
 
+    // The scene renders continuously for as long as the page stays open, so an
+    // uncapped 60fps WebGL+bloom render on every frame is the single biggest
+    // main-thread cost on the page (confirmed via Lighthouse). None of this is
+    // visible when the tab is backgrounded or the hero has scrolled off
+    // screen, so skip rendering then; otherwise cap to ~30fps, which this
+    // slow idle rotation doesn't need 60fps for.
+    const targetFrameTime = 1 / 30;
+    let frameAccumulator = 0;
+    let isIntersecting = true;
+    const intersectionObserver = new IntersectionObserver(
+      (entries) => { isIntersecting = entries[0]?.isIntersecting ?? true; },
+      { threshold: 0 }
+    );
+    intersectionObserver.observe(panel);
+
     const tick = () => {
       if (disposed) return;
+      rafId = requestAnimationFrame(tick);
+
       const dt = Math.min(clock.getDelta(), 0.05);
-      elapsed += dt;
+      if (document.visibilityState === "hidden" || !isIntersecting) return;
+
+      frameAccumulator += dt;
+      if (frameAccumulator < targetFrameTime) return;
+      const frameDt = frameAccumulator;
+      frameAccumulator = 0;
+
+      elapsed += frameDt;
       const motionScale = prefersReducedMotion ? 0 : 1;
 
       if (hovering && !prefersReducedMotion) {
         const targetYaw = pointer.x * maxYaw;
         const targetPitch = pointer.y * maxPitch;
-        const ease = 1 - Math.exp(-smoothing * dt);
+        const ease = 1 - Math.exp(-smoothing * frameDt);
         // yaw keeps accumulating during idle rotation (never wraps), so once it
         // has drifted several full turns away from 0, easing straight toward a
         // small target value would spin the head through all those turns to
@@ -659,9 +683,9 @@ export default function AiPortraitHero() {
         yaw += yawDelta * ease;
         pitch += (targetPitch - pitch) * ease;
       } else {
-        yaw += idleSpeed * dt * motionScale;
+        yaw += idleSpeed * frameDt * motionScale;
         if (yaw > Math.PI) yaw -= Math.PI * 2;
-        const ease = 1 - Math.exp(-smoothing * dt);
+        const ease = 1 - Math.exp(-smoothing * frameDt);
         pitch += (0 - pitch) * ease;
       }
 
@@ -693,14 +717,13 @@ export default function AiPortraitHero() {
         el.style.opacity = (0.55 + depthFactor * 0.45).toFixed(3);
         el.style.zIndex = String(Math.round(depthFactor * 100) + 1);
       });
-
-      rafId = requestAnimationFrame(tick);
     };
     rafId = requestAnimationFrame(tick);
 
     return () => {
       disposed = true;
       cancelAnimationFrame(rafId);
+      intersectionObserver.disconnect();
       resizeObserver.disconnect();
       panel.removeEventListener("pointermove", onPointerMove);
       panel.removeEventListener("pointerleave", onPointerLeave);
