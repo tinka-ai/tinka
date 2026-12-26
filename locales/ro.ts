@@ -962,6 +962,19 @@ export const ro = {
     intro: "Prin utilizarea site-ului accepți termenii și condițiile. Te rugăm să citești cu atenție.",
   },
 
+  faq: {
+    title: "Întrebări frecvente",
+    subtitle: "Răspunsuri rapide",
+    question1: { q: "Cum începem?", a: "Scrie-ne și vom programa un apel." },
+    question2: { q: "Care este timpul de livrare?", a: "De obicei 2–6 săptămâni, în funcție de complexitatea proiectului." },
+    question3: { q: "Cum funcționează plățile și contractul?", a: "Da: contract + factură; avans de 30%." },
+    question4: { q: "Oferiți mentenanță?", a: "Da, oferim pachete de mentenanță." },
+    question5: { q: "Pot folosi propriul hosting?", a: "Da, este posibil, sau putem găzdui noi proiectul pentru tine." },
+    question6: { q: "Ce stack tehnologic folosiți?", a: "De la clasic la modern, în funcție de nevoile proiectului." },
+    question7: { q: "În ce limbi oferiți suport?", a: "Suport în română, rusă și engleză." },
+    question8: { q: "Cum protejați datele personale?", a: "Respectăm GDPR și bunele practici de securitate." },
+  },
+
 
   // ------------------------------------------------------
   // TINKA AI TRANSCRIBER — Secțiune Homepage

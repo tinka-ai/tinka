@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/portfolio",   priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-12-16") },
     { path: "/case-studies",priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-11-12") },
     { path: "/blog",        priority: 0.9, changeFrequency: "weekly",  lastModified: new Date("2026-09-24") },
+    { path: "/faq",         priority: 0.7, changeFrequency: "monthly", lastModified: new Date("2026-12-26") },
 
     // ── Tinkora — produse (ascunse temporar din sitemap cât timp TRANSCRIBER_ENABLED === false) ──
     ...(TRANSCRIBER_ENABLED ? [

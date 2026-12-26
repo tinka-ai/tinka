@@ -87,7 +87,7 @@ const nextConfig = {
   async rewrites() {
     const serviceSlugs = "chatbot-ai|software-personalizat|website-uri|platforme-saas|automatizari-business|continut-ai-dublaj-avatare|elearning|consultanta-digitala|automatizare-social-media"
     const blogSlugs = BLOG_SLUGS.join("|")
-    const PAGES = ["about", "blog", "case-studies", "contact", "cumparare", "download", "portfolio", "privacy", "solutions", "terms"]
+    const PAGES = ["about", "blog", "case-studies", "contact", "cumparare", "download", "faq", "portfolio", "privacy", "solutions", "terms"]
 
     return {
       beforeFiles: [],
