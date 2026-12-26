@@ -134,7 +134,8 @@ export const en = {
 
     websites: {
       title: "AI-Powered Websites",
-      subtitle: "Fast and modern websites built to convert",
+      subtitle:
+        "AI-powered websites for businesses in Moldova — fast, modern websites built to convert",
 
       problem: {
         title: "Problem",
@@ -145,7 +146,7 @@ export const en = {
       whereApplies: {
         title: "Where it applies",
         description:
-          "Landing pages, corporate websites, product pages, online shops, service providers.",
+          "Landing pages, corporate websites, product pages, online shops, service providers — for any business in Chișinău or across Moldova that wants a fast, SEO-optimized site.",
         tags: [
           "Landing pages",
           "Online stores",
@@ -158,7 +159,33 @@ export const en = {
       example: {
         title: "Example",
         description:
-          "A site loading under 2 seconds with AI recommendations boosts conversions by 40% and reaches Google's first page in 60 days.",
+          "A salon in Chișinău gets a site loading under 2 seconds with AI recommendations — conversions go up by 40% and it reaches Google's first page in 60 days.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about AI-powered websites",
+        items: [
+          {
+            q: "How much does a website cost for a business in Moldova?",
+            a: "A simple presentation site (3-5 pages) starts from €300; an online store starts from €1,500, and a SaaS platform from €5,000. The final price depends on the number of pages and features.",
+          },
+          {
+            q: "What's included in the base price?",
+            a: "Fully responsive design, a 90+ PageSpeed score, local SEO for Moldova, an integrated AI chatbot, and analytics with automated reports.",
+          },
+          {
+            q: "Does the website include an AI chatbot?",
+            a: "Yes — an integrated AI chatbot is part of the standard package, to answer visitors instantly and guide them toward a purchase.",
+          },
+          {
+            q: "How quickly do I get a price quote?",
+            a: "Within 24 hours of a short discussion about your project.",
+          },
+          {
+            q: "Will the site work well on mobile and load fast?",
+            a: "Yes — every website is built responsive and optimized for a 90+ PageSpeed score, on both mobile and desktop.",
+          },
+        ],
       },
 
       features: {
@@ -187,7 +214,8 @@ export const en = {
 
     automation: {
       title: "Smart Automation",
-      subtitle: "Save 20+ hours per week with automated workflows",
+      subtitle:
+        "Business automation for companies in Moldova — save 20+ hours per week with automated workflows",
 
       problem: {
         title: "Problem",
@@ -198,14 +226,40 @@ export const en = {
       whereApplies: {
         title: "Where it applies",
         description:
-          "CRM automation, online shops, internal processes, email workflows, reporting.",
+          "CRM automation, online shops, internal processes, email workflows, reporting — for any business in Chișinău or across Moldova that wants to cut repetitive work.",
         tags: ["Email marketing", "CRM", "Order processing", "Reports", "Workflows"],
       },
 
       example: {
         title: "Example",
         description:
-          "Orders go directly into CRM, customers receive instant confirmations, team gets WhatsApp alerts, invoices generate automatically.",
+          "An online shop in Chișinău automates its order flow: orders go directly into CRM, customers receive instant confirmations, the team gets WhatsApp alerts, invoices generate automatically.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about business automation",
+        items: [
+          {
+            q: "How much does business automation cost?",
+            a: "One automated workflow (e.g. form → CRM → notification) starts from €350; projects with multiple workflows start from €800.",
+          },
+          {
+            q: "What processes can be automated?",
+            a: "Automatic email sequences, CRM–shop synchronization, automatic invoice generation, daily automated reports, and WhatsApp/Telegram notifications.",
+          },
+          {
+            q: "How do I figure out what to automate in my business?",
+            a: "Through a free 30-minute audit, where we analyze your current processes and recommend exactly which automations bring measurable results.",
+          },
+          {
+            q: "What's the starting price for multi-workflow projects?",
+            a: "From €800, depending on the number and complexity of the processes involved.",
+          },
+          {
+            q: "Do I get real-time notifications when something happens?",
+            a: "Yes — you can get automatic notifications via WhatsApp or Telegram every time a new order comes in or an important event occurs.",
+          },
+        ],
       },
 
       features: {
@@ -234,7 +288,8 @@ export const en = {
 
     customSoftware: {
       title: "Custom software",
-      subtitle: "Applications built around your process, not the other way around",
+      subtitle:
+        "Custom software for businesses in Moldova — applications built around your process, not the other way around",
 
       problem: {
         title: "Problem",
@@ -245,14 +300,40 @@ export const en = {
       whereApplies: {
         title: "Where it applies",
         description:
-          "Internal CRMs, management systems, desktop or offline apps, dedicated platforms for one critical business process.",
+          "Internal CRMs, management systems, desktop or offline apps, dedicated platforms for one critical business process — for companies in Chișinău or across Moldova.",
         tags: ["Custom CRM", "Offline software", "Desktop apps", "Internal systems", "API integrations"],
       },
 
       example: {
         title: "Example",
         description:
-          "A local distributor gets a custom CRM that unifies inventory, orders and deliveries in one screen — no monthly fees to third parties.",
+          "A local distributor in Chișinău gets a custom CRM that unifies inventory, orders and deliveries in one screen — no monthly fees to third parties.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about custom software",
+        items: [
+          {
+            q: "How much does custom software cost?",
+            a: "A simple CRM (customers + history) starts from €800; with built-in automations, from €1,500; offline/desktop apps start from €2,000.",
+          },
+          {
+            q: "Why choose custom software instead of an off-the-shelf tool?",
+            a: "Because off-the-shelf tools force you to adapt your business to their workflow, with features you don't need and missing the ones you do. Custom software is built around your exact process.",
+          },
+          {
+            q: "Do I own the code after delivery?",
+            a: "Yes — the code stays yours, with no vendor lock-in, unlike many third-party SaaS solutions.",
+          },
+          {
+            q: "Can it integrate with the tools I already use?",
+            a: "Yes — we build integrations with your existing tools, from accounting to POS and inventory systems.",
+          },
+          {
+            q: "Is the first consultation free?",
+            a: "Yes — the first technical consultation, where we discuss your project's complexity, is free.",
+          },
+        ],
       },
 
       features: {
@@ -281,7 +362,8 @@ export const en = {
 
     saas: {
       title: "SaaS platforms & booking",
-      subtitle: "Your digital product, ready to sell as a subscription",
+      subtitle:
+        "SaaS platforms & booking for businesses in Moldova — your digital product, ready to sell as a subscription",
 
       problem: {
         title: "Problem",
@@ -292,14 +374,40 @@ export const en = {
       whereApplies: {
         title: "Where it applies",
         description:
-          "Online booking platforms, QR digital menus for restaurants, self-service client portals, subscription dashboards.",
+          "Online booking platforms, QR digital menus for restaurants, self-service client portals, subscription dashboards — for businesses in Chișinău or across Moldova that want to turn an internal process into a product.",
         tags: ["Booking & scheduling", "QR digital menus", "Self-service portals", "Client dashboards", "Multi-tenant"],
       },
 
       example: {
         title: "Example",
         description:
-          "TinkaBook — our own online booking platform for salons and freelancers — started as a solution built for a single client, then became a full SaaS product.",
+          "TinkaBook — our own online booking platform for salons and freelancers in Chișinău and across Moldova — started as a solution built for a single client, then became a full SaaS product.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about SaaS platforms & booking",
+        items: [
+          {
+            q: "How much does a SaaS or booking platform cost?",
+            a: "A dedicated booking/reservation platform starts from €1,200; a full multi-tenant SaaS platform starts from €5,000.",
+          },
+          {
+            q: "What is TinkaBook?",
+            a: "TinkaBook is our own online booking platform for salons and freelancers — it started as a solution for a single client and became a full SaaS product.",
+          },
+          {
+            q: "Can the platform support multiple clients (multi-tenant)?",
+            a: "Yes — the architecture is multi-tenant (SaaS), with automated billing and subscriptions, an admin panel, and scaling from 10 to 10,000 users.",
+          },
+          {
+            q: "Do I get maintenance after launch?",
+            a: "Yes — ongoing maintenance and support are included.",
+          },
+          {
+            q: "How long does it take to go from idea to a working product?",
+            a: "Going from idea to a working product takes weeks, not months.",
+          },
+        ],
       },
 
       features: {
@@ -328,7 +436,8 @@ export const en = {
 
     aiContent: {
       title: "AI-generated content & media",
-      subtitle: "Voice, video and AI avatars, ready for any channel",
+      subtitle:
+        "AI content, dubbing and avatars for businesses in Moldova — voice, video and AI avatars, ready for any channel",
 
       problem: {
         title: "Problem",
@@ -339,14 +448,40 @@ export const en = {
       whereApplies: {
         title: "Where it applies",
         description:
-          "Multilingual audio/video dubbing, AI avatars for presentations or customer service, electronic audio menus, voice-over and social media content.",
+          "Multilingual audio/video dubbing, AI avatars for presentations or customer service, electronic audio menus, voice-over and social media content — for businesses in Chișinău or across Moldova that need content in multiple languages.",
         tags: ["AI audio/video dubbing", "AI avatars (digital humans)", "Electronic audio menus", "Multilingual voice-over", "AI social media content"],
       },
 
       example: {
         title: "Example",
         description:
-          "A restaurant gets an AI audio-guided menu, available in Romanian, Russian and English, without recording a single real voice.",
+          "A restaurant in Chișinău gets an AI audio-guided menu, available in Romanian, Russian and English, without recording a single real voice.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about AI content, dubbing and avatars",
+        items: [
+          {
+            q: "How much does AI dubbing or a digital avatar cost?",
+            a: "AI dubbing for a short video, in 2-3 languages, starts from €150; a digital avatar or audio menu starts from €300.",
+          },
+          {
+            q: "What languages can the AI voices use?",
+            a: "We can deliver dubbed or translated content with cloned voices in Romanian, Russian, English, or other languages, depending on your business's needs.",
+          },
+          {
+            q: "What kind of content do you deliver?",
+            a: "Video/audio dubbing with natural AI voices, digital avatars for presentations or a virtual front desk, interactive audio menus and guides, content translation with voice cloning, and AI-generated video/social content.",
+          },
+          {
+            q: "Can I test a sample before paying for the full project?",
+            a: "Yes — we offer a free sample, and the final price is set afterward, based on content length and the number of languages.",
+          },
+          {
+            q: "Can AI avatars replace reception or customer service?",
+            a: "Yes — digital avatars can be used for presentations or as a virtual front desk, available around the clock.",
+          },
+        ],
       },
 
       features: {
@@ -375,7 +510,8 @@ export const en = {
 
     elearning: {
       title: "E-learning platforms",
-      subtitle: "Your courses, structured as a digital product",
+      subtitle:
+        "E-learning platforms for businesses in Moldova — your courses, structured as a digital product",
 
       problem: {
         title: "Problem",
@@ -386,14 +522,40 @@ export const en = {
       whereApplies: {
         title: "Where it applies",
         description:
-          "Custom LMS platforms, certified online courses, automated testing, corporate internal training.",
+          "Custom LMS platforms, certified online courses, automated testing, corporate internal training — for companies and trainers in Chișinău or across Moldova.",
         tags: ["LMS platforms", "Certified courses", "Automated testing", "Corporate training", "Educational video content"],
       },
 
       example: {
         title: "Example",
         description:
-          "A training company moves its courses to its own platform, with automatic progress tracking and instant certificates on completion.",
+          "A training company in Chișinău moves its courses to its own platform, with automatic progress tracking and instant certificates on completion.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about e-learning platforms",
+        items: [
+          {
+            q: "How much does an e-learning platform cost?",
+            a: "A simple LMS (video courses + quizzes) starts from $1,200; with online payments and auto-certificates, from $2,500; a full multi-course platform starts from $4,500.",
+          },
+          {
+            q: "Do learners get certificates automatically?",
+            a: "Yes — testing and certification are automated, generated instantly when a course is completed.",
+          },
+          {
+            q: "Does the platform carry my brand?",
+            a: "Yes — we build the LMS platform with your brand, not a generic one.",
+          },
+          {
+            q: "Can I track learner progress?",
+            a: "Yes — learner progress tracking is included, along with mobile and desktop access.",
+          },
+          {
+            q: "How long does it take to discuss my course platform?",
+            a: "We schedule a short, 30-minute consultation to define the features and number of learners.",
+          },
+        ],
       },
 
       features: {
@@ -422,7 +584,8 @@ export const en = {
 
     consulting: {
       title: "AI & Digital Consulting",
-      subtitle: "A clear strategy for adopting AI in your business",
+      subtitle:
+        "AI & Digital Consulting for businesses in Moldova — a clear strategy for adopting AI in your business",
 
       problem: {
         title: "Problem",
@@ -433,14 +596,40 @@ export const en = {
       whereApplies: {
         title: "Where we help",
         description:
-          "We analyze your actual business processes — not generic solutions — and recommend exactly which automations or AI tools bring measurable results within the first 90 days.",
+          "We analyze your actual business processes — not generic solutions — and recommend exactly which automations or AI tools bring measurable results within the first 90 days, for businesses in Chișinău or across Moldova.",
         tags: ["AI strategy", "Process audit", "Implementation", "Training", "Digital transformation"],
       },
 
       example: {
         title: "Example",
         description:
-          "A beauty salon chain gets a clear plan: an AI chatbot for bookings, automated SMS confirmations and a daily occupancy dashboard — rolled out in stages, without stopping current operations.",
+          "A beauty salon chain in Chișinău gets a clear plan: an AI chatbot for bookings, automated SMS confirmations and a daily occupancy dashboard — rolled out in stages, without stopping current operations.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about AI & Digital Consulting",
+        items: [
+          {
+            q: "How much does AI consulting cost for my business?",
+            a: "A one-off consultation starts from €50/hour; the full audit + strategy + implementation plan package starts from €200.",
+          },
+          {
+            q: "Is the first consultation free?",
+            a: "Yes — we offer a free 60-minute consultation, with full clarity on where AI can apply to your business.",
+          },
+          {
+            q: "What do I get at the end of the consultation?",
+            a: "A complete business audit, a personalized AI strategy, step-by-step implementation, team onboarding, and a focus on ROI rather than hype.",
+          },
+          {
+            q: "Do I get support after implementation?",
+            a: "Yes — support is included for 3 months after implementation.",
+          },
+          {
+            q: "How do I know which automations or AI tools fit my business?",
+            a: "We analyze your actual business processes — not generic solutions — and recommend exactly what brings measurable results within the first 90 days.",
+          },
+        ],
       },
 
       features: {
@@ -471,7 +660,7 @@ export const en = {
     socialMedia: {
       title: "Facebook & Instagram Posting Automation",
       subtitle:
-        "AI-generated content and images, published automatically — no one has to sit at a computer",
+        "Facebook & Instagram posting automation for businesses in Moldova — AI-generated content and images, published automatically",
 
       problem: {
         title: "Problem",
@@ -482,14 +671,40 @@ export const en = {
       whereApplies: {
         title: "Where it applies",
         description:
-          "Facebook and Instagram pages for any business that wants a steady online presence without hiring a full-time social media manager.",
+          "Facebook and Instagram pages for any business in Chișinău or across Moldova that wants a steady online presence without hiring a full-time social media manager.",
         tags: ["Automated Facebook posts", "Automated Instagram posts", "AI-generated images", "Content calendar", "Topic rotation"],
       },
 
       example: {
         title: "Example",
         description:
-          "TINKA AI runs its own pages on this exact system: three times a week, an automated flow generates a matching image, writes the copy and publishes directly to Facebook, rotating between practical tips, industry stats, success stories and audience questions.",
+          "TINKA AI, based in Chișinău, runs its own pages on this exact system: three times a week, an automated flow generates a matching image, writes the copy and publishes directly to Facebook, rotating between practical tips, industry stats, success stories and audience questions.",
+      },
+
+      faq: {
+        title: "Frequently asked questions about Facebook & Instagram posting automation",
+        items: [
+          {
+            q: "How much does Facebook & Instagram posting automation cost?",
+            a: "The standard package, with 3 posts/week on Facebook and Instagram, AI-generated text and image, and automatic publishing, starts from €150/month.",
+          },
+          {
+            q: "Is the copy written specifically for my brand?",
+            a: "Yes — the copy is written in your brand's own voice.",
+          },
+          {
+            q: "Do I have to approve each post manually?",
+            a: "No — once the flow is set up, publishing happens directly, with no manual steps or approval needed.",
+          },
+          {
+            q: "What kind of content gets published?",
+            a: "A rotation of content types — practical tips, industry stats, success stories and audience questions — so the pages don't feel repetitive.",
+          },
+          {
+            q: "Can I choose the days and times it publishes?",
+            a: "Yes — scheduling is set on the fixed days and times you choose.",
+          },
+        ],
       },
 
       features: {

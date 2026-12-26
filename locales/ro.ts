@@ -136,7 +136,8 @@ export const ro = {
 
     websites: {
       title: "Website-uri cu AI",
-      subtitle: "Site-uri moderne care convertesc vizitatori în clienți",
+      subtitle:
+        "Website-uri cu AI pentru afaceri din Moldova — site-uri moderne, rapide, care convertesc vizitatori în clienți",
 
       problem: {
         title: "Problemă",
@@ -147,14 +148,40 @@ export const ro = {
       whereApplies: {
         title: "Unde se aplică",
         description:
-          "Landing pages, magazine online, site-uri corporative, portofolii.",
+          "Landing pages, magazine online, site-uri corporative, portofolii — pentru orice business din Chișinău sau din toată Moldova care vrea un site rapid și optimizat SEO.",
         tags: ["Landing", "E-commerce", "SEO", "Corporate", "Portofoliu"],
       },
 
       example: {
         title: "Exemplu",
         description:
-          "Website optimizat cu încărcare sub 2 secunde și recomandări AI personalizate – crește conversiile cu 40%.",
+          "Un salon din Chișinău primește un website optimizat cu încărcare sub 2 secunde și recomandări AI personalizate – conversiile cresc cu 40%.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre website-uri cu AI",
+        items: [
+          {
+            q: "Cât costă un website pentru o afacere din Moldova?",
+            a: "Un site de prezentare simplu (3-5 pagini) pornește de la 300 €; un magazin online pornește de la 1.500 €, iar o platformă SaaS de la 5.000 €. Prețul final depinde de numărul de pagini și funcționalități.",
+          },
+          {
+            q: "Ce include prețul de bază al unui website?",
+            a: "Design modern și responsive, optimizare de viteză (scor 90+ PageSpeed), SEO local avansat pentru Moldova, chatbot AI integrat și analytics cu rapoarte automate.",
+          },
+          {
+            q: "Site-ul include și un chatbot AI?",
+            a: "Da — chatbot AI integrat face parte din pachetul standard, pentru a răspunde vizitatorilor instant și a-i ghida spre cumpărare.",
+          },
+          {
+            q: "Cât de repede primesc o ofertă de preț?",
+            a: "În 24 de ore de la o discuție scurtă despre proiectul tău.",
+          },
+          {
+            q: "Site-ul va funcționa bine pe mobil și va fi rapid?",
+            a: "Da — fiecare website e construit responsive și optimizat pentru un scor PageSpeed de 90+, atât pe mobil cât și pe desktop.",
+          },
+        ],
       },
 
       features: {
@@ -183,7 +210,8 @@ export const ro = {
 
     automation: {
       title: "Automatizări inteligente",
-      subtitle: "Economisești 20+ ore pe săptămână cu procese automate",
+      subtitle:
+        "Automatizări business pentru afaceri din Moldova — economisești 20+ ore pe săptămână cu procese automate",
 
       problem: {
         title: "Problemă",
@@ -194,14 +222,40 @@ export const ro = {
       whereApplies: {
         title: "Unde se aplică",
         description:
-          "Automatizare email, CRM, comenzi, rapoarte, notificări interne.",
+          "Automatizare email, CRM, comenzi, rapoarte, notificări interne — pentru orice business din Chișinău sau din toată Moldova care vrea să elimine munca repetitivă.",
         tags: ["CRM", "Email", "Comenzi", "Rapoarte", "Workflow-uri"],
       },
 
       example: {
         title: "Exemplu",
         description:
-          "Comenzile noi intră automat în CRM, clientul primește confirmare, iar echipa primește notificare WhatsApp.",
+          "Un magazin online din Chișinău automatizează fluxul de comenzi: acestea intră automat în CRM, clientul primește confirmare, iar echipa primește notificare WhatsApp.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre automatizări business",
+        items: [
+          {
+            q: "Cât costă o automatizare business?",
+            a: "Un flux automatizat (ex: formular → CRM → notificare) pornește de la 350 €; proiectele cu mai multe fluxuri pornesc de la 800 €.",
+          },
+          {
+            q: "Ce procese pot fi automatizate?",
+            a: "Email-uri automate și secvențe, sincronizare CRM–shop, generare facturi, rapoarte zilnice automate și notificări WhatsApp/Telegram.",
+          },
+          {
+            q: "Cum aflu ce ar trebui automatizat în afacerea mea?",
+            a: "Printr-un audit gratuit de 30 de minute, în care analizăm procesele tale actuale și recomandăm exact ce automatizări aduc rezultat măsurabil.",
+          },
+          {
+            q: "De la ce preț pornesc proiectele cu mai multe fluxuri automate?",
+            a: "De la 800 €, în funcție de numărul și complexitatea proceselor implicate.",
+          },
+          {
+            q: "Primesc notificări în timp real când ceva se întâmplă?",
+            a: "Da — poți primi notificări automate prin WhatsApp sau Telegram de fiecare dată când intră o comandă nouă sau apare un eveniment important.",
+          },
+        ],
       },
 
       features: {
@@ -230,7 +284,8 @@ export const ro = {
 
     customSoftware: {
       title: "Software personalizat",
-      subtitle: "Aplicații construite exact pe procesele tale, nu invers",
+      subtitle:
+        "Software personalizat pentru afaceri din Moldova — aplicații construite exact pe procesele tale, nu invers",
 
       problem: {
         title: "Problemă",
@@ -241,14 +296,40 @@ export const ro = {
       whereApplies: {
         title: "Unde se aplică",
         description:
-          "CRM-uri interne, sisteme de gestiune, aplicații desktop sau offline, platforme dedicate pentru un singur proces critic al afacerii tale.",
+          "CRM-uri interne, sisteme de gestiune, aplicații desktop sau offline, platforme dedicate pentru un singur proces critic al afacerii tale — pentru companii din Chișinău sau din toată Moldova.",
         tags: ["CRM personalizat", "Software offline", "Aplicații desktop", "Sisteme interne", "Integrări API"],
       },
 
       example: {
         title: "Exemplu",
         description:
-          "Un distribuitor local primește un CRM personalizat care unifică stocul, comenzile și livrările într-un singur ecran — fără abonamente lunare către terți.",
+          "Un distribuitor local din Chișinău primește un CRM personalizat care unifică stocul, comenzile și livrările într-un singur ecran — fără abonamente lunare către terți.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre software personalizat",
+        items: [
+          {
+            q: "Cât costă un software personalizat?",
+            a: "Un CRM simplu (clienți + istoric) pornește de la 800 €; cu automatizări incluse, de la 1.500 €; aplicațiile offline/desktop pornesc de la 2.000 €.",
+          },
+          {
+            q: "De ce să aleg software personalizat în loc de o soluție standard?",
+            a: "Pentru că soluțiile standard te obligă să-ți adaptezi businessul la programul lor, cu module de care nu ai nevoie și fără cele de care chiar ai nevoie. Software-ul personalizat se construiește exact pe procesele tale.",
+          },
+          {
+            q: "Codul rămâne al meu după livrare?",
+            a: "Da — codul rămâne al tău, fără vendor lock-in, spre deosebire de multe soluții SaaS terțe.",
+          },
+          {
+            q: "Se poate integra cu sistemele pe care le folosesc deja?",
+            a: "Da — construim integrări cu sistemele existente, de la contabilitate la POS și gestiune de stoc.",
+          },
+          {
+            q: "Prima consultație este gratuită?",
+            a: "Da — prima consultație tehnică, în care discutăm complexitatea proiectului tău, este gratuită.",
+          },
+        ],
       },
 
       features: {
@@ -277,7 +358,8 @@ export const ro = {
 
     saas: {
       title: "Platforme SaaS & booking",
-      subtitle: "Produsul tău digital, gata să fie vândut ca abonament",
+      subtitle:
+        "Platforme SaaS & booking pentru afaceri din Moldova — produsul tău digital, gata să fie vândut ca abonament",
 
       problem: {
         title: "Problemă",
@@ -288,14 +370,40 @@ export const ro = {
       whereApplies: {
         title: "Unde se aplică",
         description:
-          "Platforme de rezervări online, meniuri digitale QR pentru restaurante, portaluri self-service pentru clienți, dashboard-uri cu abonament.",
+          "Platforme de rezervări online, meniuri digitale QR pentru restaurante, portaluri self-service pentru clienți, dashboard-uri cu abonament — pentru afaceri din Chișinău sau din toată Moldova care vor să-și transforme un proces intern într-un produs.",
         tags: ["Booking & programări", "Meniuri digitale QR", "Portaluri self-service", "Dashboard-uri client", "Multi-tenant"],
       },
 
       example: {
         title: "Exemplu",
         description:
-          "TinkaBook — platforma noastră proprie de programări online pentru saloane și liber-profesioniști — a pornit ca soluție construită pentru un singur client, apoi a devenit produs SaaS complet.",
+          "TinkaBook — platforma noastră proprie de programări online pentru saloane și liber-profesioniști din Chișinău și din toată Moldova — a pornit ca soluție construită pentru un singur client, apoi a devenit produs SaaS complet.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre platforme SaaS & booking",
+        items: [
+          {
+            q: "Cât costă o platformă SaaS sau de rezervări?",
+            a: "O platformă de rezervări/booking dedicată pornește de la 1.200 €; o platformă SaaS multi-tenant completă pornește de la 5.000 €.",
+          },
+          {
+            q: "Ce este TinkaBook?",
+            a: "TinkaBook este platforma noastră proprie de programări online pentru saloane și liber-profesioniști — a pornit ca soluție pentru un singur client și a devenit produs SaaS complet.",
+          },
+          {
+            q: "Platforma poate avea mai mulți clienți (multi-tenant)?",
+            a: "Da — arhitectura e multi-client (SaaS), cu facturare și abonamente automate, panou de administrare și scalabilitate de la 10 la 10.000 de utilizatori.",
+          },
+          {
+            q: "Primesc mentenanță după lansare?",
+            a: "Da — mentenanța și suportul continuu sunt incluse.",
+          },
+          {
+            q: "Cât durează până trec de la idee la un produs funcțional?",
+            a: "De la idee la produs funcțional durează câteva săptămâni, nu luni.",
+          },
+        ],
       },
 
       features: {
@@ -324,7 +432,8 @@ export const ro = {
 
     aiContent: {
       title: "Conținut & media generate cu AI",
-      subtitle: "Voce, video și avatare AI, gata pentru orice canal",
+      subtitle:
+        "Conținut AI, dublaj și avatare pentru afaceri din Moldova — voce, video și avatare AI, gata pentru orice canal",
 
       problem: {
         title: "Problemă",
@@ -335,14 +444,40 @@ export const ro = {
       whereApplies: {
         title: "Unde se aplică",
         description:
-          "Dublaj audio/video multilingv, avatare AI pentru prezentări sau customer service, meniuri audio electronice, voce-over și conținut pentru social media.",
+          "Dublaj audio/video multilingv, avatare AI pentru prezentări sau customer service, meniuri audio electronice, voce-over și conținut pentru social media — pentru afaceri din Chișinău sau din toată Moldova care au nevoie de conținut în mai multe limbi.",
         tags: ["Dublaj AI audio/video", "Avatare AI (digital humans)", "Meniuri audio electronice", "Voce-over multilingv", "Conținut social media AI"],
       },
 
       example: {
         title: "Exemplu",
         description:
-          "Un restaurant primește un meniu cu ghid audio AI, disponibil în română, rusă și engleză, fără să înregistreze o singură voce reală.",
+          "Un restaurant din Chișinău primește un meniu cu ghid audio AI, disponibil în română, rusă și engleză, fără să înregistreze o singură voce reală.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre conținut AI, dublaj și avatare",
+        items: [
+          {
+            q: "Cât costă dublajul AI sau un avatar digital?",
+            a: "Dublajul AI pentru un video scurt, în 2-3 limbi, pornește de la 150 €; un avatar digital sau un meniu audio pornesc de la 300 €.",
+          },
+          {
+            q: "În ce limbi pot fi vocile AI?",
+            a: "Putem livra conținut dublat sau tradus cu voce clonată în română, rusă, engleză sau alte limbi, în funcție de nevoile afacerii tale.",
+          },
+          {
+            q: "Ce tip de conținut livrați?",
+            a: "Dublaj video/audio cu voci AI naturale, avatare digitale pentru prezentări sau recepție virtuală, meniuri și ghiduri audio interactive, traduceri cu voce clonată și conținut video/social generat cu AI.",
+          },
+          {
+            q: "Pot testa un exemplu înainte să plătesc proiectul complet?",
+            a: "Da — oferim o mostră gratuită, iar prețul final se stabilește după aceasta, în funcție de durata conținutului și numărul de limbi.",
+          },
+          {
+            q: "Avatarele AI pot înlocui recepția sau customer service-ul?",
+            a: "Da — avatarele digitale pot fi folosite pentru prezentări sau ca recepție virtuală, disponibile non-stop.",
+          },
+        ],
       },
 
       features: {
@@ -371,7 +506,8 @@ export const ro = {
 
     elearning: {
       title: "Platforme de e-learning",
-      subtitle: "Cursurile tale, structurate ca produs digital",
+      subtitle:
+        "Platforme de e-learning pentru afaceri din Moldova — cursurile tale, structurate ca produs digital",
 
       problem: {
         title: "Problemă",
@@ -382,14 +518,40 @@ export const ro = {
       whereApplies: {
         title: "Unde se aplică",
         description:
-          "Platforme LMS personalizate, cursuri online cu certificare, teste automate, training intern pentru companii.",
+          "Platforme LMS personalizate, cursuri online cu certificare, teste automate, training intern pentru companii — pentru companii și traineri din Chișinău sau din toată Moldova.",
         tags: ["Platforme LMS", "Cursuri cu certificare", "Teste automate", "Training corporate", "Conținut video educațional"],
       },
 
       example: {
         title: "Exemplu",
         description:
-          "O companie de training își mută cursurile într-o platformă proprie, cu progres urmărit automat și certificate generate instant la finalizare.",
+          "O companie de training din Chișinău își mută cursurile într-o platformă proprie, cu progres urmărit automat și certificate generate instant la finalizare.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre platformele de e-learning",
+        items: [
+          {
+            q: "Cât costă o platformă de e-learning?",
+            a: "Un LMS simplu (cursuri video + quiz) pornește de la 1.200 $; cu plăți online și certificate automate, de la 2.500 $; o platformă completă multi-curs pornește de la 4.500 $.",
+          },
+          {
+            q: "Cursanții primesc certificate automat?",
+            a: "Da — testele și certificările sunt automate, generate instant la finalizarea cursului.",
+          },
+          {
+            q: "Platforma poartă brandul meu?",
+            a: "Da — construim platforma LMS cu brandul tău, nu o soluție generică.",
+          },
+          {
+            q: "Pot urmări progresul cursanților?",
+            a: "Da — urmărirea progresului cursanților este inclusă, alături de acces pe mobil și desktop.",
+          },
+          {
+            q: "Cât durează să discutăm despre platforma mea de cursuri?",
+            a: "Programăm o consultație scurtă, de 30 de minute, pentru a stabili funcționalitățile și numărul de cursanți.",
+          },
+        ],
       },
 
       features: {
@@ -418,7 +580,8 @@ export const ro = {
 
     consulting: {
       title: "Consultanță AI & Digital",
-      subtitle: "Strategie clară pentru adoptarea AI în business",
+      subtitle:
+        "Consultanță AI & Digital pentru afaceri din Moldova — strategie clară pentru adoptarea AI în business",
 
       problem: {
         title: "Problemă",
@@ -429,14 +592,40 @@ export const ro = {
       whereApplies: {
         title: "Unde ajutăm",
         description:
-          "Analizăm procesele reale ale afacerii tale — nu soluții generice — și recomandăm exact ce automatizări sau instrumente AI aduc rezultat măsurabil în primele 90 de zile.",
+          "Analizăm procesele reale ale afacerii tale — nu soluții generice — și recomandăm exact ce automatizări sau instrumente AI aduc rezultat măsurabil în primele 90 de zile, pentru afaceri din Chișinău sau din toată Moldova.",
         tags: ["AI Strategy", "Audit procese", "Implementare", "Training", "Optimizare"],
       },
 
       example: {
         title: "Exemplu",
         description:
-          "Un lanț de saloane de înfrumusețare primește un plan clar: chatbot pentru programări, confirmări automate prin SMS și un dashboard cu ocuparea zilnică — implementat în etape, fără să oprească activitatea curentă.",
+          "Un lanț de saloane de înfrumusețare din Chișinău primește un plan clar: chatbot pentru programări, confirmări automate prin SMS și un dashboard cu ocuparea zilnică — implementat în etape, fără să oprească activitatea curentă.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre consultanța AI & Digital",
+        items: [
+          {
+            q: "Cât costă o consultanță AI pentru afacerea mea?",
+            a: "Consultanța punctuală pornește de la 50 €/oră; pachetul complet de audit + strategie + plan de implementare pornește de la 200 €.",
+          },
+          {
+            q: "Prima consultație este gratuită?",
+            a: "Da — oferim 60 de minute de consultanță gratuită, cu claritate totală despre unde se poate aplica AI în afacerea ta.",
+          },
+          {
+            q: "Ce primesc la finalul consultanței?",
+            a: "Un audit complet, o strategie personalizată, implementare ghidată, training pentru echipă și prioritizare pe ROI, nu pe hype.",
+          },
+          {
+            q: "Primesc suport și după implementare?",
+            a: "Da — suportul este inclus timp de 3 luni după implementare.",
+          },
+          {
+            q: "Cum știu ce automatizări sau instrumente AI mi se potrivesc?",
+            a: "Analizăm procesele reale ale afacerii tale — nu soluții generice — și recomandăm exact ce aduce rezultat măsurabil în primele 90 de zile.",
+          },
+        ],
       },
 
       features: {
@@ -467,7 +656,7 @@ export const ro = {
     socialMedia: {
       title: "Automatizare postări Facebook & Instagram cu AI",
       subtitle:
-        "Conținut și imagini generate cu AI, publicate automat, fără să stai tu în fața calculatorului",
+        "Automatizare postări Facebook & Instagram cu AI pentru afaceri din Moldova — conținut și imagini generate automat, fără să stai tu în fața calculatorului",
 
       problem: {
         title: "Problemă",
@@ -478,14 +667,40 @@ export const ro = {
       whereApplies: {
         title: "Unde se aplică",
         description:
-          "Pagini de Facebook și Instagram pentru orice afacere care vrea prezență constantă online, fără să angajeze un social media manager full-time.",
+          "Pagini de Facebook și Instagram pentru orice afacere din Chișinău sau din toată Moldova care vrea prezență constantă online, fără să angajeze un social media manager full-time.",
         tags: ["Postări automate Facebook", "Postări automate Instagram", "Imagini generate cu AI", "Calendar de conținut", "Rotație de subiecte"],
       },
 
       example: {
         title: "Exemplu",
         description:
-          "TINKA AI folosește exact acest sistem pentru propriile pagini: de 3 ori pe săptămână, un flux automat generează o imagine potrivită temei, scrie textul și publică direct pe Facebook, alternând între sfaturi practice, statistici din domeniu, povești de succes și întrebări către audiență.",
+          "TINKA AI, din Chișinău, folosește exact acest sistem pentru propriile pagini: de 3 ori pe săptămână, un flux automat generează o imagine potrivită temei, scrie textul și publică direct pe Facebook, alternând între sfaturi practice, statistici din domeniu, povești de succes și întrebări către audiență.",
+      },
+
+      faq: {
+        title: "Întrebări frecvente despre automatizarea postărilor Facebook & Instagram",
+        items: [
+          {
+            q: "Cât costă automatizarea postărilor pe Facebook și Instagram?",
+            a: "Pachetul standard, cu 3 postări/săptămână pe Facebook și Instagram, text și imagine generate cu AI și publicare automată, pornește de la 150 €/lună.",
+          },
+          {
+            q: "Textul este scris în română sau generic?",
+            a: "Textul este scris în tonul brandului tău, în română.",
+          },
+          {
+            q: "Trebuie să aprob fiecare postare manual?",
+            a: "Nu — publicarea este directă, fără pași manuali sau aprobare, odată ce fluxul este configurat.",
+          },
+          {
+            q: "Ce tip de conținut se publică?",
+            a: "O rotație de tipuri de conținut — sfaturi practice, statistici din domeniu, povești de succes și întrebări către audiență — ca paginile să nu pară repetitive.",
+          },
+          {
+            q: "Pot alege zilele și orele la care se publică?",
+            a: "Da — programarea se face pe zile și ore fixe, stabilite de tine.",
+          },
+        ],
       },
 
       features: {
