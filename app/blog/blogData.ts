@@ -4304,6 +4304,292 @@ If you recognize your business in at least two of the points above, a <a href="/
       },
     },
   },
+
+  // ─────────────────────────────────────────────────────────────────────────
+  // ARTICOL 17
+  // ─────────────────────────────────────────────────────────────────────────
+  {
+    slug: "automatizare-whatsapp-business-comenzi-suport-moldova",
+    date: "2026-12-28",
+    readTime: 7,
+    category: "automation",
+    image: "https://pub-bc5d8e0529324fd4a08614212ba4438b.r2.dev/6a48c98a-ede1-43e0-8f32-7e3bde956339.jpg",
+    translations: {
+      ro: {
+        title: "Automatizare WhatsApp Business — câte ore pierzi zilnic răspunzând manual la aceleași întrebări",
+        description: "Cum automatizezi comenzile, programările și întrebările frecvente pe WhatsApp Business, ca afacerea ta să răspundă instant, 24/7, fără să angajezi pe cineva doar pentru asta.",
+        content: `
+## Ai 47 de mesaje necitite pe WhatsApp Business chiar acum. Câte dintre ele sunt deja clienți la concurent?
+
+Pentru majoritatea afacerilor mici din Moldova, WhatsApp nu mai e doar o aplicație de chat — e canalul principal de vânzări și suport. Comenzi, întrebări despre preț, programări, "mai aveți pe stoc?" — totul vine pe WhatsApp, non-stop, inclusiv seara și în weekend.
+
+Problema: un om nu poate răspunde instant 24/7. Iar pe WhatsApp, concurentul care răspunde în 2 minute câștigă clientul care ar fi așteptat 2 ore la tine.
+
+## De ce WhatsApp a devenit canalul #1 pentru afaceri mici în Moldova
+
+WhatsApp e, de departe, cea mai folosită aplicație de mesagerie în Moldova — mult înaintea email-ului sau a formularelor de pe site. Pentru clienți e simplu: scriu o întrebare și așteaptă un răspuns, exact ca într-o conversație cu un prieten.
+
+Pentru afacere, însă, volumul devine rapid ingestibil:
+
+- Aceleași 5-6 întrebări repetate de zeci de ori pe zi (program, preț, stoc, adresă, livrare)
+- Mesaje care vin în afara programului și rămân fără răspuns până a doua zi
+- Comenzi notate manual, într-un caiet sau în capul cuiva, cu risc mare de greșeală
+- Follow-up-ul pentru clienții care "au întrebat dar nu au mai răspuns" — aproape niciodată făcut, din lipsă de timp
+
+Rezultatul: conform estimărilor din comerțul online și servicii, o afacere mică poate pierde **20–40% din clienții potențiali** doar pentru că răspunsul a venit prea târziu sau nu a venit deloc.
+
+## Ce înseamnă, concret, automatizarea WhatsApp Business
+
+Nu vorbim despre un robot rigid cu meniu "scrie 1 pentru...". Vorbim despre un sistem care preia partea repetitivă și lasă echipa ta liberă pentru ce contează.
+
+### Răspunde instant la întrebările frecvente
+Program de lucru, adresă, metode de plată, costuri de livrare, politica de retur — răspunsuri corecte, în secunde, oricât de multe mesaje vin simultan.
+
+### Preia și confirmă comenzi direct din chat
+Clientul alege produsul sau serviciul, primește confirmarea comenzii și, dacă vrei, link de plată — fără ca cineva din echipă să scrie manual fiecare confirmare.
+
+### Programează și trimite reminder-e automate
+Pentru saloane, clinici sau service-uri auto: clientul își alege ora liberă direct din WhatsApp, iar sistemul trimite automat un reminder cu o zi înainte, ca să reducă neprezentările.
+
+### Arată catalogul de produse direct în conversație
+Clientul vede poze, prețuri și disponibilitate fără să mai iasă din WhatsApp și fără ca cineva să trimită poze una câte una.
+
+### Trimite actualizări automate de status
+"Comanda ta a fost expediată", "Mașina e gata de ridicare", "Programarea ta e confirmată pentru mâine, ora 11:00" — mesaje trimise automat, fără intervenție manuală.
+
+### Transferă către un om exact când e nevoie
+Dacă întrebarea e complexă, clientul e nemulțumit sau vrea să negocieze, conversația trece instant la o persoană din echipă, cu tot istoricul discuției deja vizibil.
+
+Acest tip de automatizare se poate conecta direct la <a href="/solutions/automatizari-business" class="text-sky-400 hover:text-sky-300 underline">pachetul complet de automatizări pentru business</a> pe care îl construim la TINKA AI, alături de facturare automată, rapoarte și follow-up pentru clienți.
+
+## Unde funcționează cel mai bine, în Moldova
+
+- **Magazine online** — confirmare comandă, status livrare, întrebări despre produse, fără apeluri telefonice repetate
+- **Saloane de înfrumusețare și clinici stomatologice** — programări și reminder-e automate, mai puține neprezentări
+- **Firme de curierat și mutări** — oferte rapide, status colet, întrebări frecvente despre zone acoperite
+- **Service auto** — programare diagnoză, status reparație, notificare "mașina e gata"
+- **Restaurante cu livrare** — meniu, comandă și confirmare direct din chat, fără linie telefonică ocupată
+
+## Exemplu concret, cu rezultate
+
+**Magazin online de haine, Chișinău, livrare în toată țara:**
+
+- Înainte: 3-4 ore/zi dedicate manual răspunsurilor pe WhatsApp, multe comenzi pierdute peste noapte
+- După implementare: răspuns instant la 100% din întrebările frecvente, indiferent de oră
+- Comenzi confirmate automat în afara programului: în medie 8-12 pe săptămână, care înainte se pierdeau
+- Timp eliberat în echipă: aproximativ 2,5 ore/zi, redirecționat spre comenzi complexe și clienți care chiar au nevoie de o persoană
+
+## Costuri orientative
+
+| Pachet | Preț | Ce include |
+|--------|------|-----------|
+| Starter | 100–180 USD/lună | Răspunsuri automate la întrebări frecvente, program de lucru, catalog de bază |
+| Business | 180–350 USD/lună | Confirmare comenzi, programări automate cu reminder-e, integrare cu stocul |
+| Pro | 350–600 USD/lună | Integrare completă cu CRM/magazin online, rapoarte lunare, follow-up automat pentru clienți inactivi |
+
+Pentru comparație, un angajat dedicat exclusiv conversațiilor pe WhatsApp costă în jur de 8.000–10.000 lei/lună, doar în programul normal de lucru, fără acoperire pe timp de noapte sau weekend.
+
+## Ai nevoie de automatizare WhatsApp dacă:
+
+- Primești zilnic aceleași întrebări, de la clienți diferiți
+- Pierzi comenzi pentru că răspunsul a venit prea târziu
+- Vrei programări și confirmări și în afara orelor de program
+- Echipa ta pierde ore întregi scriind manual confirmări și actualizări de status
+
+## Cum începi
+
+1. Ne scrii la office@tinka.md cu numărul tău de WhatsApp Business și cele mai frecvente 5 întrebări primite
+2. Analizăm gratuit volumul de mesaje și fluxul actual de comenzi/programări
+3. Configurăm automatizarea cu răspunsurile, catalogul și fluxul potrivit afacerii tale
+4. Primele conversații automate pornesc în 5-7 zile lucrătoare
+
+**Sună acum:** +373 68 333 899
+        `,
+      },
+      ru: {
+        title: "Автоматизация WhatsApp Business — сколько часов в день вы теряете, отвечая вручную на одни и те же вопросы",
+        description: "Как автоматизировать заказы, записи и частые вопросы в WhatsApp Business, чтобы бизнес отвечал мгновенно, 24/7, без найма отдельного сотрудника только для этого.",
+        content: `
+## У вас сейчас 47 непрочитанных сообщений в WhatsApp Business. Сколько из них уже клиенты конкурента?
+
+Для большинства малых предприятий в Молдове WhatsApp — это уже не просто приложение для переписки, а основной канал продаж и поддержки. Заказы, вопросы о цене, записи, «есть ли ещё на складе?» — всё приходит в WhatsApp круглосуточно, включая вечер и выходные.
+
+Проблема в том, что человек не может отвечать мгновенно 24/7. А в WhatsApp конкурент, ответивший за 2 минуты, забирает клиента, который ждал бы у вас 2 часа.
+
+## Почему WhatsApp стал каналом №1 для малого бизнеса в Молдове
+
+WhatsApp — безусловно самое используемое приложение для переписки в Молдове, значительно опережающее email или формы на сайте. Для клиента всё просто: он пишет вопрос и ждёт ответа, как в разговоре с другом.
+
+Для бизнеса же объём быстро становится неуправляемым:
+
+- Одни и те же 5-6 вопросов повторяются десятки раз в день (график, цена, наличие, адрес, доставка)
+- Сообщения, пришедшие вне рабочего времени, остаются без ответа до следующего дня
+- Заказы записываются вручную, в блокноте или «в голове», с высоким риском ошибки
+- Follow-up для клиентов, которые «спросили, но больше не ответили», почти никогда не делается — не хватает времени
+
+Результат: по оценкам из сферы онлайн-торговли и услуг, малый бизнес может терять **20–40% потенциальных клиентов** только из-за того, что ответ пришёл слишком поздно или не пришёл вовсе.
+
+## Что конкретно означает автоматизация WhatsApp Business
+
+Речь не о жёстком роботе с меню «напишите 1 для...». Речь о системе, которая берёт на себя повторяющуюся часть работы и освобождает команду для того, что действительно важно.
+
+### Мгновенно отвечает на частые вопросы
+Рабочие часы, адрес, способы оплаты, стоимость доставки, политика возврата — корректные ответы за секунды, сколько бы сообщений ни пришло одновременно.
+
+### Принимает и подтверждает заказы прямо в чате
+Клиент выбирает товар или услугу, получает подтверждение заказа и, при необходимости, ссылку на оплату — без того, чтобы кто-то из команды вручную писал каждое подтверждение.
+
+### Записывает на приём и отправляет автоматические напоминания
+Для салонов, клиник или автосервисов: клиент сам выбирает свободное время прямо в WhatsApp, а система автоматически отправляет напоминание за день до визита, снижая количество неявок.
+
+### Показывает каталог товаров прямо в переписке
+Клиент видит фото, цены и наличие, не выходя из WhatsApp, а команде не нужно отправлять фото по одному.
+
+### Отправляет автоматические обновления статуса
+«Ваш заказ отправлен», «Машина готова к выдаче», «Ваша запись подтверждена на завтра, 11:00» — сообщения отправляются автоматически, без ручного вмешательства.
+
+### Переводит на человека именно тогда, когда нужно
+Если вопрос сложный, клиент недоволен или хочет что-то обсудить, разговор мгновенно переходит к сотруднику команды, уже с видимой историей переписки.
+
+Такую автоматизацию можно подключить к <a href="/ru/solutions/automatizari-business" class="text-sky-400 hover:text-sky-300 underline">полному пакету бизнес-автоматизации</a>, который мы строим в TINKA AI, вместе с автоматическим выставлением счетов, отчётами и follow-up для клиентов.
+
+## Где это лучше всего работает в Молдове
+
+- **Интернет-магазины** — подтверждение заказа, статус доставки, вопросы о товарах без повторных телефонных звонков
+- **Салоны красоты и стоматологические клиники** — автоматические записи и напоминания, меньше неявок
+- **Курьерские компании и службы переезда** — быстрые расчёты, статус посылки, частые вопросы о зонах доставки
+- **Автосервисы** — запись на диагностику, статус ремонта, уведомление «машина готова»
+- **Рестораны с доставкой** — меню, заказ и подтверждение прямо в чате, без занятой телефонной линии
+
+## Реальный пример с результатами
+
+**Интернет-магазин одежды, Кишинёв, доставка по всей стране:**
+
+- До: 3-4 часа в день вручную уходило на ответы в WhatsApp, многие заказы терялись за ночь
+- После внедрения: мгновенный ответ на 100% частых вопросов, в любое время
+- Заказы, подтверждённые автоматически вне рабочего времени: в среднем 8-12 в неделю, которые раньше терялись
+- Высвобождённое время команды: примерно 2,5 часа в день, перенаправленное на сложные заказы и клиентов, которым действительно нужен человек
+
+## Ориентировочная стоимость
+
+| Пакет | Цена | Что включает |
+|--------|------|-----------|
+| Starter | 100–180 USD/мес | Автоответы на частые вопросы, рабочие часы, базовый каталог |
+| Business | 180–350 USD/мес | Подтверждение заказов, автоматические записи с напоминаниями, интеграция со складом |
+| Pro | 350–600 USD/мес | Полная интеграция с CRM/интернет-магазином, ежемесячные отчёты, автоматический follow-up для неактивных клиентов |
+
+Для сравнения, сотрудник, занятый исключительно перепиской в WhatsApp, стоит около 8 000–10 000 лей/месяц, только в рамках обычного рабочего графика, без покрытия ночью или в выходные.
+
+## Вам нужна автоматизация WhatsApp, если:
+
+- Вы ежедневно получаете одни и те же вопросы от разных клиентов
+- Вы теряете заказы, потому что ответ пришёл слишком поздно
+- Вы хотите записи и подтверждения и вне рабочего времени
+- Ваша команда тратит часы на ручное написание подтверждений и обновлений статуса
+
+## Как начать
+
+1. Напишите нам на office@tinka.md, указав номер вашего WhatsApp Business и 5 самых частых вопросов от клиентов
+2. Мы бесплатно анализируем объём сообщений и текущий поток заказов/записей
+3. Настраиваем автоматизацию с ответами, каталогом и потоком, подходящим вашему бизнесу
+4. Первые автоматические переписки запускаются через 5-7 рабочих дней
+
+**Звоните сейчас:** +373 68 333 899
+        `,
+      },
+      en: {
+        title: "WhatsApp Business automation — how many hours a day you're losing answering the same questions manually",
+        description: "How to automate orders, bookings and frequently asked questions on WhatsApp Business, so your business replies instantly, 24/7, without hiring someone just for that.",
+        content: `
+## You have 47 unread WhatsApp Business messages right now. How many of them are already a competitor's customer?
+
+For most small businesses in Moldova, WhatsApp is no longer just a chat app — it's the main sales and support channel. Orders, pricing questions, bookings, "do you still have this in stock?" — it all comes in through WhatsApp, around the clock, including evenings and weekends.
+
+The problem: a person can't reply instantly, 24/7. And on WhatsApp, the competitor who answers in 2 minutes wins the customer who would have waited 2 hours for you.
+
+## Why WhatsApp became the #1 channel for small businesses in Moldova
+
+WhatsApp is by far the most used messaging app in Moldova, well ahead of email or website contact forms. For the customer, it's simple: they type a question and expect an answer, just like chatting with a friend.
+
+For the business, though, the volume quickly becomes unmanageable:
+
+- The same 5-6 questions repeated dozens of times a day (hours, price, stock, address, delivery)
+- Messages that arrive outside business hours and sit unanswered until the next day
+- Orders jotted down manually, in a notebook or from memory, with a high risk of mistakes
+- Follow-up for customers who "asked but never replied again" — almost never done, for lack of time
+
+The result: by estimates from online retail and services, a small business can lose **20–40% of potential customers** simply because the reply came too late or never came at all.
+
+## What WhatsApp Business automation actually means
+
+This isn't a rigid robot with a "type 1 for..." menu. It's a system that takes over the repetitive part and frees your team for what actually matters.
+
+### Answers frequent questions instantly
+Business hours, address, payment methods, delivery costs, return policy — correct answers in seconds, no matter how many messages arrive at once.
+
+### Takes and confirms orders directly in the chat
+The customer picks a product or service, gets the order confirmation and, if you want, a payment link — without anyone on the team typing out each confirmation manually.
+
+### Books appointments and sends automatic reminders
+For salons, clinics or auto shops: the customer picks an open time slot directly in WhatsApp, and the system automatically sends a reminder the day before, cutting down no-shows.
+
+### Shows the product catalog right inside the conversation
+The customer sees photos, prices and availability without leaving WhatsApp, and no one has to send pictures one by one.
+
+### Sends automatic status updates
+"Your order has shipped," "Your car is ready for pickup," "Your appointment is confirmed for tomorrow at 11:00" — messages sent automatically, with no manual work.
+
+### Hands off to a human exactly when needed
+If the question is complex, the customer is upset, or they want to negotiate, the conversation instantly moves to a team member, with the full chat history already visible.
+
+This kind of automation can connect directly to the <a href="/en/solutions/automatizari-business" class="text-sky-400 hover:text-sky-300 underline">full business automation package</a> we build at TINKA AI, alongside automatic invoicing, reporting and customer follow-up.
+
+## Where it works best in Moldova
+
+- **Online stores** — order confirmation, delivery status, product questions, without repeated phone calls
+- **Beauty salons and dental clinics** — automatic bookings and reminders, fewer no-shows
+- **Courier and moving companies** — fast quotes, package status, frequent questions about coverage areas
+- **Auto repair shops** — diagnostic booking, repair status, "your car is ready" notifications
+- **Restaurants with delivery** — menu, order and confirmation directly in the chat, with no phone line tied up
+
+## A concrete example, with results
+
+**Online clothing store, Chișinău, nationwide delivery:**
+
+- Before: 3-4 hours/day spent manually answering WhatsApp messages, many orders lost overnight
+- After implementation: instant replies to 100% of frequent questions, at any hour
+- Orders confirmed automatically outside business hours: an average of 8-12 per week, which used to be lost
+- Team time freed up: around 2.5 hours/day, redirected to complex orders and customers who genuinely need a person
+
+## Ballpark pricing
+
+| Package | Price | What's included |
+|--------|------|-----------|
+| Starter | 100–180 USD/month | Automatic answers to frequent questions, business hours, basic catalog |
+| Business | 180–350 USD/month | Order confirmation, automatic bookings with reminders, stock integration |
+| Pro | 350–600 USD/month | Full integration with CRM/online store, monthly reports, automatic follow-up for inactive customers |
+
+For comparison, an employee dedicated solely to WhatsApp conversations costs around 8,000–10,000 MDL/month, only during regular business hours, with no coverage at night or on weekends.
+
+## You need WhatsApp automation if:
+
+- You get the same questions every day, from different customers
+- You're losing orders because the reply came too late
+- You want bookings and confirmations outside business hours too
+- Your team loses hours manually typing confirmations and status updates
+
+## How to get started
+
+1. Email us at office@tinka.md with your WhatsApp Business number and the top 5 questions you receive most often
+2. We'll analyze your message volume and current order/booking flow for free
+3. We configure the automation with the answers, catalog and flow that fit your business
+4. The first automated conversations go live within 5-7 business days
+
+**Call now:** +373 68 333 899
+        `,
+      },
+    },
+  },
 ]
 
 export const categories = {
