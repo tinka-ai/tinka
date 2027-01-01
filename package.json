@@ -50,7 +50,6 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "1.0.4",
-    "critters": "^0.0.24",
     "date-fns": "4.1.0",
     "embla-carousel-react": "8.5.1",
     "framer-motion": "latest",
@@ -91,9 +90,6 @@
     "next": {
       "postcss": "8.5.28"
     },
-    "source-map-js": "^1.2.2",
-    "critters": {
-      "css-select": "^7.0.0"
-    }
+    "source-map-js": "^1.2.2"
   }
 }
