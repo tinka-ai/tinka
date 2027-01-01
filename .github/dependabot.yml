@@ -1,0 +1,18 @@
+# Weekly dependency updates for the TINKA site.
+# Dependabot opens pull requests only; nothing reaches tinka.md until a PR is merged.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Europe/Chisinau"
+    open-pull-requests-limit: 5
+    groups:
+      # One PR per week for all minor and patch updates, to keep the noise low.
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
