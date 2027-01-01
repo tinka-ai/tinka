@@ -59,7 +59,7 @@
     "lucide-react": "^0.454.0",
     "next": "15.5.31",
     "next-themes": "^0.4.6",
-    "nodemailer": "^10.6.8",
+    "nodemailer": "^11.4.1",
     "react": "^18.3.1",
     "react-day-picker": "9.8.0",
     "react-dom": "^18.3.1",
@@ -94,6 +94,7 @@
     "source-map-js": "^1.2.2",
     "critters": {
       "css-select": "^7.0.0"
-    }
+    },
+    "domutils": "^4.1.0"
   }
 }
